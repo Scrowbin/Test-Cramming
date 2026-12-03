@@ -1,0 +1,25 @@
+{
+  "name": "jlpt-n2-cram",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/validate-content.mjs && tsc --noEmit && vite build",
+    "preview": "vite preview --host",
+    "test": "vitest run",
+    "validate-content": "node scripts/validate-content.mjs"
+  },
+  "dependencies": {
+    "idb-keyval": "^6.3.0",
+    "preact": "^11.2.0",
+    "ts-fsrs": "^6.0.1"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.6",
+    "fake-indexeddb": "^6.2.8",
+    "typescript": "~5.9",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}

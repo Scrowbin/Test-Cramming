@@ -1,0 +1,97 @@
+# N2 Cram: personal JLPT N2 revision app
+
+A mobile-first study app (it can also be installed as an offline web app):
+
+- **Review**: active recall. You see a sentence with a gap, type the answer, then reveal it.
+  The answer is graded, explained (including why similar patterns don't fit), and scheduled
+  with **FSRS** ([ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs)).
+- **Test**: exam-style quizzes. Choose the number of questions, categories, levels, difficulty,
+  format (free recall / multiple choice / mixed), random or **weak spots**, and an optional timer.
+- **Stats**: accuracy by category, most-missed items, "what you confuse" pairs, and the last 7 days.
+- **Browse**: every grammar point, collocation and word, with comparisons.
+- **Add**: your own vocabulary, grammar, notes, examples and confusable pairs. They join Review and Tests.
+
+## Content (in `/content`, separate from the app code)
+
+| Category | Items | Questions |
+|---|---|---|
+| Grammar (contrast sets) | 85 | 112 |
+| Collocations | 41 | 41 |
+| Similar words / homophones | 19 | 30 |
+| Long/short vowels, っ, spelling | 48 | 48 |
+| Word formation | 7 | 45 |
+
+Each `content/*.json` file is an array of items. **New files are picked up automatically.**
+`npm run validate-content` checks ids, gap markers and cross-references, and runs on every build.
+See `src/types.ts` for the schema, and `content/SOURCES.md` for where content came from.
+
+## How grading works
+
+1. The answer is normalized: full-width/half-width, spaces, punctuation and 〜 are ignored, and katakana is folded to hiragana.
+   **Vowel length, っ and voicing are never loosened.**
+2. Matched against the expected answer, or its kana reading → **Correct**.
+3. Matched against listed valid alternatives → **Correct (alternative)**, with a note.
+4. Matched against a "valid but different nuance" answer → shown in purple with an explanation.
+5. Matched against a known wrong answer (usually a similar pattern) → **Incorrect**, with "why not".
+   It's also logged as a confusion.
+6. Anything else → **"not in the answer key"**. You compare it with the explanation and judge it yourself.
+   The app doesn't pretend to grade everything objectively.
+
+Pronunciation items (`strict: true`) accept only the exact kana reading.
+
+## Scheduling
+
+FSRS with learning steps (1 min, 10 min) and relearning (10 min). **Exam cap:** no interval is longer than
+the number of days left until the exam date in Settings (6 Dec 2026), so everything comes back
+before the exam. Turn the cap off in Settings after the exam.
+
+- Wrong answers in **Tests** are sent to FSRS as "Again", which pulls the card back into Review.
+- Correct test answers don't change the schedule.
+- Due cards are ordered by a weakness score: lapses, recent mistakes and confusions.
+- New cards are introduced in your weakness order: grammar → collocations → similar words → vowels → formation.
+
+## Your data: read this
+
+- Progress is stored **only in the browser you use** (IndexedDB). **Phone and computer have separate
+  progress. Nothing syncs.**
+- To move or back up progress, use **Settings → Export backup**. Import it on the other device
+  (this *replaces* that device's data).
+- Clearing the browser's site data deletes progress. Export now and then.
+- **iPhone:** add the app to the Home Screen (Share → Add to Home Screen). Safari may delete storage for
+  websites that haven't been used for a few weeks; Home Screen apps are exempt.
+
+## Offline
+
+After the first visit, the app (with all built-in content) works offline. Updates download
+automatically the next time you're online.
+
+## Develop
+
+```bash
+npm install
+npm run dev          # local dev server
+npm test             # unit tests (grader, scheduler)
+npx playwright install chromium   # once
+npm run build && npm run e2e      # mobile-viewport end-to-end tests (390×844)
+npm run preview      # serve the build on your LAN — open http://<PC-IP>:4173 on your phone
+```
+
+## Deploy (GitHub Pages, free)
+
+1. Create an **empty** repository on github.com, e.g. `jlpt-n2-cram`. It can be private
+   only on a paid plan; public is fine because there are no personal data in the repo.
+2. From this folder:
+   ```bash
+   git remote add origin https://github.com/<you>/jlpt-n2-cram.git
+   git push -u origin main
+   ```
+3. On GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+4. The workflow in `.github/workflows/deploy.yml` runs the tests, builds and publishes.
+   The site appears at `https://<you>.github.io/jlpt-n2-cram/`. Every push to `main` redeploys.
+
+## Limitations
+
+- No cross-device sync. Export/import is manual.
+- The answer key isn't exhaustive. Unlisted valid answers fall back to self-judgement.
+- Content is a focused starter set, not a complete N2 syllabus. Add your own items via **Add**,
+  or add JSON files to `/content`.

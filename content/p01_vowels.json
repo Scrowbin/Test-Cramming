@@ -1,0 +1,1457 @@
+[
+ {
+  "id": "p-01",
+  "category": "vowel",
+  "level": "N3",
+  "title": "お祖母さん",
+  "reading": "おばあさん",
+  "meaning": "grandmother",
+  "nuance": "ばあ (long) = grandmother; ば (short) = aunt.",
+  "questions": [
+   {
+    "id": "p-01-1",
+    "sentence": "【お祖母さん】は今年で九十歳になる。　読み：（　　）",
+    "hint": "Reading of お祖母さん (grandmother) — exact kana",
+    "answer": "おばあさん",
+    "reading": "おばあさん",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "おばさん",
+      "why": "おばさん (short ば) = aunt."
+     }
+    ],
+    "explanation": "お祖母さん = おばあさん. ばあ (long) = grandmother; ば (short) = aunt.",
+    "distractors": [
+     "おばさん"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-02",
+  "category": "vowel",
+  "level": "N3",
+  "title": "叔母",
+  "reading": "おば",
+  "meaning": "aunt",
+  "nuance": "Aunt is short: おば.",
+  "questions": [
+   {
+    "id": "p-02-1",
+    "sentence": "【叔母】は母の妹で、近所に住んでいる。　読み：（　　）",
+    "hint": "Reading of 叔母 (aunt) — exact kana",
+    "answer": "おば",
+    "reading": "おば",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "おばあ",
+      "why": "おばあ(さん) = grandmother."
+     }
+    ],
+    "explanation": "叔母 = おば. Aunt is short: おば.",
+    "distractors": [
+     "おばあ"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-03",
+  "category": "vowel",
+  "level": "N3",
+  "title": "お祖父さん",
+  "reading": "おじいさん",
+  "meaning": "grandfather",
+  "nuance": "じい (long) = grandfather; じ (short) = uncle.",
+  "questions": [
+   {
+    "id": "p-03-1",
+    "sentence": "【お祖父さん】は毎朝散歩をしている。　読み：（　　）",
+    "hint": "Reading of お祖父さん (grandfather) — exact kana",
+    "answer": "おじいさん",
+    "reading": "おじいさん",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "おじさん",
+      "why": "おじさん = uncle (short じ)."
+     }
+    ],
+    "explanation": "お祖父さん = おじいさん. じい (long) = grandfather; じ (short) = uncle.",
+    "distractors": [
+     "おじさん"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-04",
+  "category": "vowel",
+  "level": "N3",
+  "title": "ビール",
+  "reading": "びーる",
+  "meaning": "beer",
+  "nuance": "ビール (long) vs ビル (short).",
+  "questions": [
+   {
+    "id": "p-04-1",
+    "sentence": "とりあえず【ビール】を二つお願いします。　読み：（　　）",
+    "hint": "Reading of ビール (beer) — exact kana",
+    "answer": "びーる",
+    "reading": "びーる",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "びる",
+      "why": "ビル = building."
+     }
+    ],
+    "explanation": "ビール = びーる. ビール (long) vs ビル (short).",
+    "distractors": [
+     "びる"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-05",
+  "category": "vowel",
+  "level": "N3",
+  "title": "通り",
+  "reading": "とおり",
+  "meaning": "street",
+  "nuance": "Words written with おお: 大きい, 通る, 遠い, 多い, 氷, 十(とお).",
+  "questions": [
+   {
+    "id": "p-05-1",
+    "sentence": "この【通り】は夜になると車が多い。　読み：（　　）",
+    "hint": "Reading of 通り (street) — exact kana",
+    "answer": "とおり",
+    "reading": "とおり",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "とうり",
+      "why": "Spelling trap: 通り is written とおり (historical お), not とうり."
+     },
+     {
+      "answer": "とり",
+      "why": "とり = bird."
+     }
+    ],
+    "explanation": "通り = とおり. Words written with おお: 大きい, 通る, 遠い, 多い, 氷, 十(とお).",
+    "distractors": [
+     "とうり",
+     "とり"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-06",
+  "category": "vowel",
+  "level": "N3",
+  "title": "大きい",
+  "reading": "おおきい",
+  "meaning": "big",
+  "nuance": "Written おおきい — one of the お-extended exceptions.",
+  "questions": [
+   {
+    "id": "p-06-1",
+    "sentence": "【大きい】荷物はロッカーに預けてください。　読み：（　　）",
+    "hint": "Reading of 大きい (big) — exact kana",
+    "answer": "おおきい",
+    "reading": "おおきい",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "おうきい",
+      "why": "Spelling trap: おおきい, not おうきい."
+     }
+    ],
+    "explanation": "大きい = おおきい. Written おおきい — one of the お-extended exceptions.",
+    "distractors": [
+     "おうきい"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-07",
+  "category": "vowel",
+  "level": "N3",
+  "title": "氷",
+  "reading": "こおり",
+  "meaning": "ice",
+  "nuance": "こおり — another お-extended word.",
+  "questions": [
+   {
+    "id": "p-07-1",
+    "sentence": "飲み物に【氷】を入れますか。　読み：（　　）",
+    "hint": "Reading of 氷 (ice) — exact kana",
+    "answer": "こおり",
+    "reading": "こおり",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "こうり",
+      "why": "Spelling trap: こおり, not こうり."
+     }
+    ],
+    "explanation": "氷 = こおり. こおり — another お-extended word.",
+    "distractors": [
+     "こうり"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-08",
+  "category": "vowel",
+  "level": "N3",
+  "title": "遠い",
+  "reading": "とおい",
+  "meaning": "far",
+  "nuance": "とおい — お-extended.",
+  "questions": [
+   {
+    "id": "p-08-1",
+    "sentence": "駅から【遠い】部屋は家賃が安い。　読み：（　　）",
+    "hint": "Reading of 遠い (far) — exact kana",
+    "answer": "とおい",
+    "reading": "とおい",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "とうい",
+      "why": "Spelling trap: とおい."
+     }
+    ],
+    "explanation": "遠い = とおい. とおい — お-extended.",
+    "distractors": [
+     "とうい"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-09",
+  "category": "vowel",
+  "level": "N3",
+  "title": "来て",
+  "reading": "きて",
+  "meaning": "come (te-form)",
+  "nuance": "Sokuon (っ) changes the word: きて (come) / きって (cut/stamp).",
+  "questions": [
+   {
+    "id": "p-09-1",
+    "sentence": "明日の朝、八時にここへ【来て】ください。　読み：（　　）",
+    "hint": "Reading of 来て (come (te-form)) — exact kana",
+    "answer": "きて",
+    "reading": "きて",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "きって",
+      "why": "きって = 切って/切手."
+     }
+    ],
+    "explanation": "来て = きて. Sokuon (っ) changes the word: きて (come) / きって (cut/stamp).",
+    "distractors": [
+     "きって"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-10",
+  "category": "vowel",
+  "level": "N3",
+  "title": "切手",
+  "reading": "きって",
+  "meaning": "postage stamp",
+  "nuance": "きって has っ.",
+  "questions": [
+   {
+    "id": "p-10-1",
+    "sentence": "はがきに【切手】を貼るのを忘れた。　読み：（　　）",
+    "hint": "Reading of 切手 (postage stamp) — exact kana",
+    "answer": "きって",
+    "reading": "きって",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "きて",
+      "why": "きて = come (te-form)."
+     }
+    ],
+    "explanation": "切手 = きって. きって has っ.",
+    "distractors": [
+     "きて"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-11",
+  "category": "vowel",
+  "level": "N3",
+  "title": "夫",
+  "reading": "おっと",
+  "meaning": "husband",
+  "nuance": "おっと (husband) vs おと (sound).",
+  "questions": [
+   {
+    "id": "p-11-1",
+    "sentence": "【夫】は料理が得意だ。　読み：（　　）",
+    "hint": "Reading of 夫 (husband) — exact kana",
+    "answer": "おっと",
+    "reading": "おっと",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "おと",
+      "why": "おと = 音 (sound)."
+     }
+    ],
+    "explanation": "夫 = おっと. おっと (husband) vs おと (sound).",
+    "distractors": [
+     "おと"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-12",
+  "category": "vowel",
+  "level": "N3",
+  "title": "作家",
+  "reading": "さっか",
+  "meaning": "author",
+  "nuance": "さっか vs さか.",
+  "questions": [
+   {
+    "id": "p-12-1",
+    "sentence": "好きな【作家】の新しい小説が出た。　読み：（　　）",
+    "hint": "Reading of 作家 (author) — exact kana",
+    "answer": "さっか",
+    "reading": "さっか",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "さか",
+      "why": "さか = 坂 (slope)."
+     }
+    ],
+    "explanation": "作家 = さっか. さっか vs さか.",
+    "distractors": [
+     "さか"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-13",
+  "category": "vowel",
+  "level": "N2",
+  "title": "一生",
+  "reading": "いっしょう",
+  "meaning": "whole life",
+  "nuance": "いっしょう (long) vs いっしょ (short).",
+  "questions": [
+   {
+    "id": "p-13-1",
+    "sentence": "この景色は【一生】忘れないだろう。　読み：（　　）",
+    "hint": "Reading of 一生 (whole life) — exact kana",
+    "answer": "いっしょう",
+    "reading": "いっしょう",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "いっしょ",
+      "why": "いっしょ = 一緒 (together)."
+     }
+    ],
+    "explanation": "一生 = いっしょう. いっしょう (long) vs いっしょ (short).",
+    "distractors": [
+     "いっしょ"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-14",
+  "category": "vowel",
+  "level": "N3",
+  "title": "交番",
+  "reading": "こうばん",
+  "meaning": "police box",
+  "nuance": "Voicing: こうばん vs こうはん.",
+  "questions": [
+   {
+    "id": "p-14-1",
+    "sentence": "道に迷ったら、【交番】で聞くといい。　読み：（　　）",
+    "hint": "Reading of 交番 (police box) — exact kana",
+    "answer": "こうばん",
+    "reading": "こうばん",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "こうはん",
+      "why": "こうはん = 後半 (second half)."
+     }
+    ],
+    "explanation": "交番 = こうばん. Voicing: こうばん vs こうはん.",
+    "distractors": [
+     "こうはん"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-15",
+  "category": "vowel",
+  "level": "N3",
+  "title": "勇気",
+  "reading": "ゆうき",
+  "meaning": "courage",
+  "nuance": "ゆうき (long) vs ゆき.",
+  "questions": [
+   {
+    "id": "p-15-1",
+    "sentence": "【勇気】を出して、自分の意見を言った。　読み：（　　）",
+    "hint": "Reading of 勇気 (courage) — exact kana",
+    "answer": "ゆうき",
+    "reading": "ゆうき",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "ゆき",
+      "why": "ゆき = 雪 (snow)."
+     }
+    ],
+    "explanation": "勇気 = ゆうき. ゆうき (long) vs ゆき.",
+    "distractors": [
+     "ゆき"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-16",
+  "category": "vowel",
+  "level": "N3",
+  "title": "自由",
+  "reading": "じゆう",
+  "meaning": "freedom / freely",
+  "nuance": "じゆう (じ + ゆう) vs じゅう (one syllable).",
+  "questions": [
+   {
+    "id": "p-16-1",
+    "sentence": "この部屋は【自由】に使ってかまいません。　読み：（　　）",
+    "hint": "Reading of 自由 (freedom / freely) — exact kana",
+    "answer": "じゆう",
+    "reading": "じゆう",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "じゅう",
+      "why": "じゅう = 十 (ten) / 銃. じゆう is three morae: じ・ゆ・う."
+     }
+    ],
+    "explanation": "自由 = じゆう. じゆう (じ + ゆう) vs じゅう (one syllable).",
+    "distractors": [
+     "じゅう"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-17",
+  "category": "vowel",
+  "level": "N1",
+  "title": "囚人",
+  "reading": "しゅうじん",
+  "meaning": "prisoner",
+  "nuance": "しゅうじん (long) vs しゅじん.",
+  "questions": [
+   {
+    "id": "p-17-1",
+    "sentence": "その【囚人】は二十年ぶりに釈放された。　読み：（　　）",
+    "hint": "Reading of 囚人 (prisoner) — exact kana",
+    "answer": "しゅうじん",
+    "reading": "しゅうじん",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "しゅじん",
+      "why": "しゅじん = 主人 (husband/master)."
+     }
+    ],
+    "explanation": "囚人 = しゅうじん. しゅうじん (long) vs しゅじん.",
+    "distractors": [
+     "しゅじん"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-18",
+  "category": "vowel",
+  "level": "N3",
+  "title": "病院",
+  "reading": "びょういん",
+  "meaning": "hospital",
+  "nuance": "びょういん (びょ one syllable) vs びよういん (び・よう).",
+  "questions": [
+   {
+    "id": "p-18-1",
+    "sentence": "熱が下がらないので【病院】に行った。　読み：（　　）",
+    "hint": "Reading of 病院 (hospital) — exact kana",
+    "answer": "びょういん",
+    "reading": "びょういん",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "びよういん",
+      "why": "びよういん = 美容院 (hair salon)."
+     }
+    ],
+    "explanation": "病院 = びょういん. びょういん (びょ one syllable) vs びよういん (び・よう).",
+    "distractors": [
+     "びよういん"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-19",
+  "category": "vowel",
+  "level": "N3",
+  "title": "美容院",
+  "reading": "びよういん",
+  "meaning": "hair salon",
+  "nuance": "び・よう・いん.",
+  "questions": [
+   {
+    "id": "p-19-1",
+    "sentence": "【美容院】で髪を短く切ってもらった。　読み：（　　）",
+    "hint": "Reading of 美容院 (hair salon) — exact kana",
+    "answer": "びよういん",
+    "reading": "びよういん",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "びょういん",
+      "why": "びょういん = 病院 (hospital)."
+     }
+    ],
+    "explanation": "美容院 = びよういん. び・よう・いん.",
+    "distractors": [
+     "びょういん"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-20",
+  "category": "vowel",
+  "level": "N2",
+  "title": "雰囲気",
+  "reading": "ふんいき",
+  "meaning": "atmosphere",
+  "nuance": "ふんいき (from 雰 ふん + 囲気 いき).",
+  "questions": [
+   {
+    "id": "p-20-1",
+    "sentence": "この店は【雰囲気】がいい。　読み：（　　）",
+    "hint": "Reading of 雰囲気 (atmosphere) — exact kana",
+    "answer": "ふんいき",
+    "reading": "ふんいき",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "ふいんき",
+      "why": "Very common mistake — the correct reading is ふん・い・き."
+     }
+    ],
+    "explanation": "雰囲気 = ふんいき. ふんいき (from 雰 ふん + 囲気 いき).",
+    "distractors": [
+     "ふいんき"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-21",
+  "category": "vowel",
+  "level": "N2",
+  "title": "手術",
+  "reading": "しゅじゅつ",
+  "meaning": "surgery",
+  "nuance": "しゅ・じゅ・つ.",
+  "questions": [
+   {
+    "id": "p-21-1",
+    "sentence": "父は来週、膝の【手術】を受ける。　読み：（　　）",
+    "hint": "Reading of 手術 (surgery) — exact kana",
+    "answer": "しゅじゅつ",
+    "reading": "しゅじゅつ",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "しゅじつ",
+      "why": "Common slip: it's しゅじゅつ (both small ゅ)."
+     }
+    ],
+    "explanation": "手術 = しゅじゅつ. しゅ・じゅ・つ.",
+    "distractors": [
+     "しゅじつ"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-22",
+  "category": "vowel",
+  "level": "N3",
+  "title": "体育",
+  "reading": "たいいく",
+  "meaning": "physical education",
+  "nuance": "たい・いく.",
+  "questions": [
+   {
+    "id": "p-22-1",
+    "sentence": "【体育】の授業でマラソンを走った。　読み：（　　）",
+    "hint": "Reading of 体育 (physical education) — exact kana",
+    "answer": "たいいく",
+    "reading": "たいいく",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "たいく",
+      "why": "たいいく — don't drop the second い."
+     }
+    ],
+    "explanation": "体育 = たいいく. たい・いく.",
+    "distractors": [
+     "たいく"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-23",
+  "category": "vowel",
+  "level": "N3",
+  "title": "原因",
+  "reading": "げんいん",
+  "meaning": "cause",
+  "nuance": "げん・いん.",
+  "questions": [
+   {
+    "id": "p-23-1",
+    "sentence": "事故の【原因】はまだ分かっていない。　読み：（　　）",
+    "hint": "Reading of 原因 (cause) — exact kana",
+    "answer": "げんいん",
+    "reading": "げんいん",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "げいいん",
+      "why": "げんいん — ん + いん."
+     }
+    ],
+    "explanation": "原因 = げんいん. げん・いん.",
+    "distractors": [
+     "げいいん"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-24",
+  "category": "vowel",
+  "level": "N2",
+  "title": "女王",
+  "reading": "じょおう",
+  "meaning": "queen",
+  "nuance": "じょ・おう.",
+  "questions": [
+   {
+    "id": "p-24-1",
+    "sentence": "彼女はテニス界の【女王】と呼ばれた。　読み：（　　）",
+    "hint": "Reading of 女王 (queen) — exact kana",
+    "answer": "じょおう",
+    "reading": "じょおう",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "じょうおう",
+      "why": "じょおう — じょ (short) + おう."
+     }
+    ],
+    "explanation": "女王 = じょおう. じょ・おう.",
+    "distractors": [
+     "じょうおう"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-25",
+  "category": "vowel",
+  "level": "N2",
+  "title": "通訳",
+  "reading": "つうやく",
+  "meaning": "interpreting / interpreter",
+  "nuance": "つう・やく.",
+  "questions": [
+   {
+    "id": "p-25-1",
+    "sentence": "会議では【通訳】を通して話した。　読み：（　　）",
+    "hint": "Reading of 通訳 (interpreting / interpreter) — exact kana",
+    "answer": "つうやく",
+    "reading": "つうやく",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "つやく",
+      "why": "つうやく — long つう."
+     }
+    ],
+    "explanation": "通訳 = つうやく. つう・やく.",
+    "distractors": [
+     "つやく"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-26",
+  "category": "vowel",
+  "level": "N2",
+  "title": "経由",
+  "reading": "けいゆ",
+  "meaning": "via",
+  "nuance": "けい・ゆ (cf. 理由 りゆう, 自由 じゆう have long ゆう).",
+  "questions": [
+   {
+    "id": "p-26-1",
+    "sentence": "大阪を【経由】して広島へ行った。　読み：（　　）",
+    "hint": "Reading of 経由 (via) — exact kana",
+    "answer": "けいゆ",
+    "reading": "けいゆ",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "けいゆう",
+      "why": "けいゆ — short ゆ at the end."
+     }
+    ],
+    "explanation": "経由 = けいゆ. けい・ゆ (cf. 理由 りゆう, 自由 じゆう have long ゆう).",
+    "distractors": [
+     "けいゆう"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-27",
+  "category": "vowel",
+  "level": "N2",
+  "title": "規模",
+  "reading": "きぼ",
+  "meaning": "scale",
+  "nuance": "きぼ (short) vs きぼう.",
+  "questions": [
+   {
+    "id": "p-27-1",
+    "sentence": "今回の調査は全国【規模】で行われた。　読み：（　　）",
+    "hint": "Reading of 規模 (scale) — exact kana",
+    "answer": "きぼ",
+    "reading": "きぼ",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "きぼう",
+      "why": "きぼう = 希望 (hope)."
+     }
+    ],
+    "explanation": "規模 = きぼ. きぼ (short) vs きぼう.",
+    "distractors": [
+     "きぼう"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-28",
+  "category": "vowel",
+  "level": "N2",
+  "title": "容易",
+  "reading": "ようい",
+  "meaning": "easy",
+  "nuance": "よう・い.",
+  "questions": [
+   {
+    "id": "p-28-1",
+    "sentence": "この問題を解決するのは【容易】ではない。　読み：（　　）",
+    "hint": "Reading of 容易 (easy) — exact kana",
+    "answer": "ようい",
+    "reading": "ようい",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "よい",
+      "why": "よい = good."
+     }
+    ],
+    "explanation": "容易 = ようい. よう・い.",
+    "distractors": [
+     "よい"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-29",
+  "category": "vowel",
+  "level": "N3",
+  "title": "情報",
+  "reading": "じょうほう",
+  "meaning": "information",
+  "nuance": "じょう・ほう.",
+  "questions": [
+   {
+    "id": "p-29-1",
+    "sentence": "最新の【情報】はホームページで確認してください。　読み：（　　）",
+    "hint": "Reading of 情報 (information) — exact kana",
+    "answer": "じょうほう",
+    "reading": "じょうほう",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "じょほう",
+      "why": "じょうほう — both long."
+     }
+    ],
+    "explanation": "情報 = じょうほう. じょう・ほう.",
+    "distractors": [
+     "じょほう"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-30",
+  "category": "vowel",
+  "level": "N3",
+  "title": "留守",
+  "reading": "るす",
+  "meaning": "absence (from home)",
+  "nuance": "る・す.",
+  "questions": [
+   {
+    "id": "p-30-1",
+    "sentence": "【留守】の間に荷物が届いていた。　読み：（　　）",
+    "hint": "Reading of 留守 (absence (from home)) — exact kana",
+    "answer": "るす",
+    "reading": "るす",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "るうす",
+      "why": "るす — both short."
+     }
+    ],
+    "explanation": "留守 = るす. る・す.",
+    "distractors": [
+     "るうす"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-31",
+  "category": "vowel",
+  "level": "N3",
+  "title": "予想",
+  "reading": "よそう",
+  "meaning": "expectation / forecast",
+  "nuance": "よ・そう. (cf. 要素 ようそ).",
+  "questions": [
+   {
+    "id": "p-31-1",
+    "sentence": "試合の結果は【予想】どおりだった。　読み：（　　）",
+    "hint": "Reading of 予想 (expectation / forecast) — exact kana",
+    "answer": "よそう",
+    "reading": "よそう",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "ようそう",
+      "why": "よそう — short よ."
+     }
+    ],
+    "explanation": "予想 = よそう. よ・そう. (cf. 要素 ようそ).",
+    "distractors": [
+     "ようそう"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-32",
+  "category": "vowel",
+  "level": "N3",
+  "title": "普通",
+  "reading": "ふつう",
+  "meaning": "usually / ordinary",
+  "nuance": "ふ・つう.",
+  "questions": [
+   {
+    "id": "p-32-1",
+    "sentence": "この時間は【普通】、電車がすいている。　読み：（　　）",
+    "hint": "Reading of 普通 (usually / ordinary) — exact kana",
+    "answer": "ふつう",
+    "reading": "ふつう",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "ふつ",
+      "why": "ふつう — long つう."
+     }
+    ],
+    "explanation": "普通 = ふつう. ふ・つう.",
+    "distractors": [
+     "ふつ"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-33",
+  "category": "vowel",
+  "level": "N2",
+  "title": "応募",
+  "reading": "おうぼ",
+  "meaning": "apply / entry",
+  "nuance": "おう・ぼ.",
+  "questions": [
+   {
+    "id": "p-33-1",
+    "sentence": "コンテストに作品を【応募】した。　読み：（　　）",
+    "hint": "Reading of 応募 (apply / entry) — exact kana",
+    "answer": "おうぼ",
+    "reading": "おうぼ",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "おぼ",
+      "why": "おうぼ — long おう."
+     }
+    ],
+    "explanation": "応募 = おうぼ. おう・ぼ.",
+    "distractors": [
+     "おぼ"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-34",
+  "category": "vowel",
+  "level": "N2",
+  "title": "主張",
+  "reading": "しゅちょう",
+  "meaning": "claim / assert",
+  "nuance": "しゅ・ちょう.",
+  "questions": [
+   {
+    "id": "p-34-1",
+    "sentence": "彼は自分の無実を【主張】した。　読み：（　　）",
+    "hint": "Reading of 主張 (claim / assert) — exact kana",
+    "answer": "しゅちょう",
+    "reading": "しゅちょう",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "しゅうちょう",
+      "why": "しゅちょう — short しゅ."
+     }
+    ],
+    "explanation": "主張 = しゅちょう. しゅ・ちょう.",
+    "distractors": [
+     "しゅうちょう"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-35",
+  "category": "vowel",
+  "level": "N2",
+  "title": "処分",
+  "reading": "しょぶん",
+  "meaning": "dispose of",
+  "nuance": "しょ・ぶん.",
+  "questions": [
+   {
+    "id": "p-35-1",
+    "sentence": "古い家具を【処分】した。　読み：（　　）",
+    "hint": "Reading of 処分 (dispose of) — exact kana",
+    "answer": "しょぶん",
+    "reading": "しょぶん",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "しょうぶん",
+      "why": "しょぶん — short しょ."
+     }
+    ],
+    "explanation": "処分 = しょぶん. しょ・ぶん.",
+    "distractors": [
+     "しょうぶん"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-36",
+  "category": "vowel",
+  "level": "N2",
+  "title": "収集",
+  "reading": "しゅうしゅう",
+  "meaning": "collection",
+  "nuance": "しゅう・しゅう.",
+  "questions": [
+   {
+    "id": "p-36-1",
+    "sentence": "ごみの【収集】は火曜日と金曜日だ。　読み：（　　）",
+    "hint": "Reading of 収集 (collection) — exact kana",
+    "answer": "しゅうしゅう",
+    "reading": "しゅうしゅう",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "しゅしゅう",
+      "why": "しゅうしゅう — both long."
+     }
+    ],
+    "explanation": "収集 = しゅうしゅう. しゅう・しゅう.",
+    "distractors": [
+     "しゅしゅう"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-37",
+  "category": "vowel",
+  "level": "N3",
+  "title": "郵便",
+  "reading": "ゆうびん",
+  "meaning": "post / mail",
+  "nuance": "ゆう・びん.",
+  "questions": [
+   {
+    "id": "p-37-1",
+    "sentence": "【郵便】局で荷物を送った。　読み：（　　）",
+    "hint": "Reading of 郵便 (post / mail) — exact kana",
+    "answer": "ゆうびん",
+    "reading": "ゆうびん",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "ゆびん",
+      "why": "ゆうびん — long ゆう."
+     }
+    ],
+    "explanation": "郵便 = ゆうびん. ゆう・びん.",
+    "distractors": [
+     "ゆびん"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-38",
+  "category": "vowel",
+  "level": "N3",
+  "title": "努力",
+  "reading": "どりょく",
+  "meaning": "effort",
+  "nuance": "ど・りょく.",
+  "questions": [
+   {
+    "id": "p-38-1",
+    "sentence": "毎日の【努力】が合格につながった。　読み：（　　）",
+    "hint": "Reading of 努力 (effort) — exact kana",
+    "answer": "どりょく",
+    "reading": "どりょく",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "どうりょく",
+      "why": "どうりょく = 動力 (motive power)."
+     }
+    ],
+    "explanation": "努力 = どりょく. ど・りょく.",
+    "distractors": [
+     "どうりょく"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-39",
+  "category": "vowel",
+  "level": "N3",
+  "title": "緊張",
+  "reading": "きんちょう",
+  "meaning": "nervousness",
+  "nuance": "きん・ちょう.",
+  "questions": [
+   {
+    "id": "p-39-1",
+    "sentence": "面接では【緊張】して、うまく話せなかった。　読み：（　　）",
+    "hint": "Reading of 緊張 (nervousness) — exact kana",
+    "answer": "きんちょう",
+    "reading": "きんちょう",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "きんちょ",
+      "why": "きんちょう — long ちょう."
+     }
+    ],
+    "explanation": "緊張 = きんちょう. きん・ちょう.",
+    "distractors": [
+     "きんちょ"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-40",
+  "category": "vowel",
+  "level": "N2",
+  "title": "証拠",
+  "reading": "しょうこ",
+  "meaning": "evidence",
+  "nuance": "しょう・こ.",
+  "questions": [
+   {
+    "id": "p-40-1",
+    "sentence": "彼が犯人だという【証拠】はない。　読み：（　　）",
+    "hint": "Reading of 証拠 (evidence) — exact kana",
+    "answer": "しょうこ",
+    "reading": "しょうこ",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "しょこ",
+      "why": "しょうこ — long しょう."
+     }
+    ],
+    "explanation": "証拠 = しょうこ. しょう・こ.",
+    "distractors": [
+     "しょこ"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-41",
+  "category": "vowel",
+  "level": "N2",
+  "title": "興奮",
+  "reading": "こうふん",
+  "meaning": "excitement",
+  "nuance": "こう・ふん.",
+  "questions": [
+   {
+    "id": "p-41-1",
+    "sentence": "試合に勝って、みんな【興奮】していた。　読み：（　　）",
+    "hint": "Reading of 興奮 (excitement) — exact kana",
+    "answer": "こうふん",
+    "reading": "こうふん",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "こふん",
+      "why": "こふん = 古墳 (ancient burial mound)."
+     }
+    ],
+    "explanation": "興奮 = こうふん. こう・ふん.",
+    "distractors": [
+     "こふん"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-42",
+  "category": "vowel",
+  "level": "N3",
+  "title": "貯金",
+  "reading": "ちょきん",
+  "meaning": "savings",
+  "nuance": "ちょ・きん.",
+  "questions": [
+   {
+    "id": "p-42-1",
+    "sentence": "旅行のために毎月【貯金】している。　読み：（　　）",
+    "hint": "Reading of 貯金 (savings) — exact kana",
+    "answer": "ちょきん",
+    "reading": "ちょきん",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "ちょうきん",
+      "why": "ちょきん — short ちょ."
+     }
+    ],
+    "explanation": "貯金 = ちょきん. ちょ・きん.",
+    "distractors": [
+     "ちょうきん"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-43",
+  "category": "vowel",
+  "level": "N2",
+  "title": "秘書",
+  "reading": "ひしょ",
+  "meaning": "secretary",
+  "nuance": "ひ・しょ.",
+  "questions": [
+   {
+    "id": "p-43-1",
+    "sentence": "社長の【秘書】が電話に出た。　読み：（　　）",
+    "hint": "Reading of 秘書 (secretary) — exact kana",
+    "answer": "ひしょ",
+    "reading": "ひしょ",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "ひしょう",
+      "why": "ひしょ — short しょ."
+     }
+    ],
+    "explanation": "秘書 = ひしょ. ひ・しょ.",
+    "distractors": [
+     "ひしょう"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-44",
+  "category": "vowel",
+  "level": "N3",
+  "title": "結構",
+  "reading": "けっこう",
+  "meaning": "fine / no thank you",
+  "nuance": "けっ・こう.",
+  "questions": [
+   {
+    "id": "p-44-1",
+    "sentence": "お茶は【結構】です。ありがとうございます。　読み：（　　）",
+    "hint": "Reading of 結構 (fine / no thank you) — exact kana",
+    "answer": "けっこう",
+    "reading": "けっこう",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "けっこ",
+      "why": "けっこう — long こう."
+     },
+     {
+      "answer": "けこう",
+      "why": "けっこう — needs っ."
+     }
+    ],
+    "explanation": "結構 = けっこう. けっ・こう.",
+    "distractors": [
+     "けっこ",
+     "けこう"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-45",
+  "category": "vowel",
+  "level": "N3",
+  "title": "学校",
+  "reading": "がっこう",
+  "meaning": "school",
+  "nuance": "がっ・こう.",
+  "questions": [
+   {
+    "id": "p-45-1",
+    "sentence": "【学校】まで歩いて十分だ。　読み：（　　）",
+    "hint": "Reading of 学校 (school) — exact kana",
+    "answer": "がっこう",
+    "reading": "がっこう",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "がこう",
+      "why": "がっこう — needs っ."
+     },
+     {
+      "answer": "かっこう",
+      "why": "かっこう = 格好 (appearance)."
+     }
+    ],
+    "explanation": "学校 = がっこう. がっ・こう.",
+    "distractors": [
+     "がこう",
+     "かっこう"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-46",
+  "category": "vowel",
+  "level": "N3",
+  "title": "一緒",
+  "reading": "いっしょ",
+  "meaning": "together",
+  "nuance": "いっ・しょ (short しょ).",
+  "questions": [
+   {
+    "id": "p-46-1",
+    "sentence": "週末、【一緒】に映画を見に行かない？　読み：（　　）",
+    "hint": "Reading of 一緒 (together) — exact kana",
+    "answer": "いっしょ",
+    "reading": "いっしょ",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "いっしょう",
+      "why": "いっしょう = 一生 (lifetime)."
+     }
+    ],
+    "explanation": "一緒 = いっしょ. いっ・しょ (short しょ).",
+    "distractors": [
+     "いっしょう"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-47",
+  "category": "vowel",
+  "level": "N3",
+  "title": "映画",
+  "reading": "えいが",
+  "meaning": "film",
+  "nuance": "えい is pronounced ee but written えい: 先生 せんせい, 時計 とけい.",
+  "questions": [
+   {
+    "id": "p-47-1",
+    "sentence": "昨日、友達と【映画】を見た。　読み：（　　）",
+    "hint": "Reading of 映画 (film) — exact kana",
+    "answer": "えいが",
+    "reading": "えいが",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "ええが",
+      "why": "Spoken sounds like ええが, but it's spelled えいが."
+     }
+    ],
+    "explanation": "映画 = えいが. えい is pronounced ee but written えい: 先生 せんせい, 時計 とけい.",
+    "distractors": [
+     "ええが"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "p-48",
+  "category": "vowel",
+  "level": "N3",
+  "title": "時計",
+  "reading": "とけい",
+  "meaning": "clock / watch",
+  "nuance": "えい spelling.",
+  "questions": [
+   {
+    "id": "p-48-1",
+    "sentence": "駅の【時計】は五分進んでいる。　読み：（　　）",
+    "hint": "Reading of 時計 (clock / watch) — exact kana",
+    "answer": "とけい",
+    "reading": "とけい",
+    "strict": true,
+    "wrong": [
+     {
+      "answer": "とけえ",
+      "why": "Spelled とけい."
+     }
+    ],
+    "explanation": "時計 = とけい. えい spelling.",
+    "distractors": [
+     "とけえ"
+    ],
+    "difficulty": 1
+   }
+  ]
+ }
+]

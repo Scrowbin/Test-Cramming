@@ -1,0 +1,1671 @@
+[
+ {
+  "id": "c-sekinin-ou",
+  "category": "collocation",
+  "level": "N2",
+  "title": "責任を負う",
+  "reading": "せきにんをおう",
+  "meaning": "bear / take on responsibility",
+  "questions": [
+   {
+    "id": "c-sekinin-ou-1",
+    "sentence": "事故の原因が会社側にある以上、会社が責任を（　　）べきだ。",
+    "hint": "bear (responsibility) — formal verb",
+    "answer": "負う",
+    "reading": "おう",
+    "explanation": "責任を負う (bear liability) / 責任を取る (take the blame/consequences) / 責任を持つ (take charge of).",
+    "translation": "Since the cause lies with the company, the company should bear the responsibility.",
+    "distractors": [
+     "払う",
+     "かける",
+     "積む"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "取る",
+      "note": "責任を取る = take responsibility (by accepting consequences, e.g. resigning). Natural here."
+     },
+     {
+      "answer": "持つ",
+      "note": "責任を持つ = be responsible for (ongoing). Acceptable."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "かける",
+      "why": "責任をかける ✗ — not a collocation."
+     },
+     {
+      "answer": "払う",
+      "why": "責任を払う ✗ — 払う goes with 注意・敬意・犠牲."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-keiken-tsumu",
+  "category": "collocation",
+  "level": "N2",
+  "title": "経験を積む",
+  "reading": "けいけんをつむ",
+  "meaning": "gain/accumulate experience",
+  "questions": [
+   {
+    "id": "c-keiken-tsumu-1",
+    "sentence": "海外の支社で経験を（　　）、将来は自分の会社を作りたい。",
+    "hint": "accumulate (experience) — te-form",
+    "answer": "積んで",
+    "reading": "つんで",
+    "explanation": "経験を積む = build up experience. Also: 実績を積む, 練習を積む.",
+    "translation": "I want to gain experience at an overseas branch and start my own company in the future.",
+    "distractors": [
+     "取って",
+     "集めて",
+     "作って"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "重ねて",
+      "note": "経験を重ねる — also used (repeat experiences)."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "取って",
+      "why": "経験を取る ✗."
+     },
+     {
+      "answer": "増やして",
+      "why": "経験を増やす is understandable but not the set phrase."
+     },
+     {
+      "answer": "集めて",
+      "why": "経験を集める ✗."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-tema-kakaru",
+  "category": "collocation",
+  "level": "N2",
+  "title": "手間がかかる",
+  "reading": "てまがかかる",
+  "meaning": "take effort/trouble; be time-consuming",
+  "questions": [
+   {
+    "id": "c-tema-kakaru-1",
+    "sentence": "手作りのパンはおいしいが、とても手間が（　　）。",
+    "hint": "takes (effort/trouble)",
+    "answer": "かかる",
+    "reading": "かかる",
+    "explanation": "Intransitive が＋かかる: 手間がかかる / 時間がかかる / お金がかかる. Transitive: 手間をかける.",
+    "translation": "Homemade bread is delicious, but it takes a lot of effort.",
+    "distractors": [
+     "かける",
+     "つく",
+     "たつ"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "かかります",
+      "note": "Polite form — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "かける",
+      "why": "手間をかける (transitive, with を) — with が you need かかる."
+     },
+     {
+      "answer": "つく",
+      "why": "手間がつく ✗."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-ki-ga-sumu",
+  "category": "collocation",
+  "level": "N2",
+  "title": "気が済む",
+  "reading": "きがすむ",
+  "meaning": "be satisfied; feel at ease (after doing everything)",
+  "questions": [
+   {
+    "id": "c-ki-ga-sumu-1",
+    "sentence": "彼は自分で全部確認しないと気が（　　）性格だ。",
+    "hint": "(not) feel satisfied — negative",
+    "answer": "済まない",
+    "reading": "すまない",
+    "explanation": "気が済む = to feel satisfied/at peace (often negative: 〜ないと気が済まない).",
+    "translation": "He's the type who can't rest unless he checks everything himself.",
+    "distractors": [
+     "つかない",
+     "きかない",
+     "進まない"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "つかない",
+      "why": "気がつかない = not notice."
+     },
+     {
+      "answer": "きかない",
+      "why": "気が利かない = not thoughtful."
+     },
+     {
+      "answer": "進まない",
+      "why": "気が進まない = not feel like doing."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-ki-ga-kiku",
+  "category": "collocation",
+  "level": "N2",
+  "title": "気が利く",
+  "reading": "きがきく",
+  "meaning": "be thoughtful/considerate (notice what others need)",
+  "questions": [
+   {
+    "id": "c-ki-ga-kiku-1",
+    "sentence": "頼む前にお茶を出してくれるなんて、本当に気が（　　）人だ。",
+    "hint": "thoughtful (notices what's needed)",
+    "answer": "利く",
+    "reading": "きく",
+    "explanation": "気が利く = considerate, quick to help. Negative: 気が利かない.",
+    "translation": "Bringing tea before I even asked — she's really thoughtful.",
+    "distractors": [
+     "済む",
+     "付く",
+     "強い"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "きく",
+      "note": "Kana — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "済む",
+      "why": "気が済む = be satisfied."
+     },
+     {
+      "answer": "付く",
+      "why": "気が付く = notice (one thing); 気が利く is the trait of being considerate."
+     },
+     {
+      "answer": "強い",
+      "why": "気が強い = strong-willed."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-ki-ga-susumanai",
+  "category": "collocation",
+  "level": "N2",
+  "title": "気が進まない",
+  "reading": "きがすすまない",
+  "meaning": "not feel like (doing); reluctant",
+  "questions": [
+   {
+    "id": "c-ki-ga-susumanai-1",
+    "sentence": "誘われたが、どうも気が（　　）ので断った。",
+    "hint": "not in the mood; reluctant",
+    "answer": "進まない",
+    "reading": "すすまない",
+    "explanation": "気が進まない / 気が乗らない / 気が向かない = not feel like it.",
+    "translation": "I was invited, but I just didn't feel like it, so I declined.",
+    "distractors": [
+     "済まない",
+     "利かない",
+     "付かない"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "乗らない",
+      "note": "気が乗らない — synonym, correct."
+     },
+     {
+      "answer": "向かない",
+      "note": "気が向かない — also natural (not in the mood)."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "済まない",
+      "why": "気が済まない = not satisfied."
+     },
+     {
+      "answer": "利かない",
+      "why": "気が利かない = not thoughtful."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-ki-wo-kubaru",
+  "category": "collocation",
+  "level": "N2",
+  "title": "気を配る",
+  "reading": "きをくばる",
+  "meaning": "pay attention to; be attentive to",
+  "questions": [
+   {
+    "id": "c-ki-wo-kubaru-1",
+    "sentence": "店長は客一人一人に気を（　　）、丁寧に接客している。",
+    "hint": "be attentive to — te-form",
+    "answer": "配って",
+    "reading": "くばって",
+    "explanation": "気を配る = attend to all around (e.g. each customer). 気を遣う = be considerate (sometimes too much).",
+    "translation": "The manager is attentive to each customer and serves them carefully.",
+    "distractors": [
+     "付けて",
+     "取って",
+     "かけて"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "遣って",
+      "note": "気を遣う = be considerate (worry about others' feelings). Natural."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "付けて",
+      "why": "気を付ける = be careful (of danger)."
+     },
+     {
+      "answer": "取って",
+      "why": "気を取る ✗ (気を取られる = be distracted)."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-hara-ga-tatsu",
+  "category": "collocation",
+  "level": "N2",
+  "title": "腹が立つ / 腹を立てる",
+  "reading": "はらがたつ",
+  "meaning": "get angry",
+  "questions": [
+   {
+    "id": "c-hara-ga-tatsu-1",
+    "sentence": "約束を破られて、本当に腹が（　　）。",
+    "hint": "got angry (intransitive)",
+    "answer": "立った",
+    "reading": "たった",
+    "explanation": "腹が立つ (intrans.) / 腹を立てる (trans.) / 頭に来る (colloquial).",
+    "translation": "I was really angry that he broke his promise.",
+    "distractors": [
+     "立てた",
+     "上がった",
+     "出た"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "立てた",
+      "why": "腹を立てる (with を) — with が you need 立つ."
+     },
+     {
+      "answer": "切れた",
+      "why": "切れる is slang for snapping, not with 腹."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-kuchi-ga-katai",
+  "category": "collocation",
+  "level": "N2",
+  "title": "口が堅い",
+  "reading": "くちがかたい",
+  "meaning": "good at keeping secrets",
+  "questions": [
+   {
+    "id": "c-kuchi-ga-katai-1",
+    "sentence": "彼女は口が（　　）から、秘密を話しても大丈夫だ。",
+    "hint": "can keep a secret",
+    "answer": "堅い",
+    "reading": "かたい",
+    "explanation": "口が堅い (keeps secrets) ⇔ 口が軽い (can't keep secrets). 口が重い = reticent.",
+    "translation": "She can keep a secret, so it's fine to tell her.",
+    "distractors": [
+     "軽い",
+     "重い",
+     "悪い"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "固い",
+      "note": "Alternate kanji — accepted."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "軽い",
+      "why": "口が軽い = blabbermouth (opposite)."
+     },
+     {
+      "answer": "重い",
+      "why": "口が重い = taciturn, doesn't talk much — different meaning."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-kao-ga-hiroi",
+  "category": "collocation",
+  "level": "N2",
+  "title": "顔が広い",
+  "reading": "かおがひろい",
+  "meaning": "know a lot of people; well-connected",
+  "questions": [
+   {
+    "id": "c-kao-ga-hiroi-1",
+    "sentence": "父は顔が（　　）ので、困ったときはいつも誰かを紹介してくれる。",
+    "hint": "well-connected",
+    "answer": "広い",
+    "reading": "ひろい",
+    "explanation": "顔が広い = has a wide circle of acquaintances.",
+    "translation": "My father knows lots of people, so he always introduces someone when I'm in trouble.",
+    "distractors": [
+     "大きい",
+     "高い",
+     "長い"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "大きい",
+      "why": "顔が大きい ✗ (literal: big face)."
+     },
+     {
+      "answer": "高い",
+      "why": "鼻が高い = proud (different body part)."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-te-wo-nuku",
+  "category": "collocation",
+  "level": "N2",
+  "title": "手を抜く",
+  "reading": "てをぬく",
+  "meaning": "cut corners; slack off",
+  "questions": [
+   {
+    "id": "c-te-wo-nuku-1",
+    "sentence": "忙しいからといって、仕事の手を（　　）はいけない。",
+    "hint": "cut corners",
+    "answer": "抜いて",
+    "reading": "ぬいて",
+    "explanation": "手を抜く = skimp, do sloppy work. 手を引く = pull out of. 手を出す = meddle / start dabbling.",
+    "translation": "Being busy is no excuse for cutting corners at work.",
+    "distractors": [
+     "引いて",
+     "出して",
+     "離して"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "引いて",
+      "why": "手を引く = withdraw (from a business/deal)."
+     },
+     {
+      "answer": "出して",
+      "why": "手を出す = get involved/meddle."
+     },
+     {
+      "answer": "離して",
+      "why": "手を離す = let go."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-ashi-wo-hipparu",
+  "category": "collocation",
+  "level": "N2",
+  "title": "足を引っ張る",
+  "reading": "あしをひっぱる",
+  "meaning": "hold (someone) back; be a drag on",
+  "questions": [
+   {
+    "id": "c-ashi-wo-hipparu-1",
+    "sentence": "練習不足の私がチームの足を（　　）しまった。",
+    "hint": "held back (the team)",
+    "answer": "引っ張って",
+    "reading": "ひっぱって",
+    "explanation": "足を引っ張る = be a hindrance. 足を洗う = go straight / quit.",
+    "translation": "Being under-practised, I ended up holding the team back.",
+    "distractors": [
+     "取られて",
+     "洗って",
+     "運んで"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "取られて",
+      "why": "足を取られる = trip / get stuck."
+     },
+     {
+      "answer": "洗って",
+      "why": "足を洗う = quit (a shady business)."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-mimi-wo-katamukeru",
+  "category": "collocation",
+  "level": "N2",
+  "title": "耳を傾ける",
+  "reading": "みみをかたむける",
+  "meaning": "listen attentively",
+  "questions": [
+   {
+    "id": "c-mimi-wo-katamukeru-1",
+    "sentence": "リーダーは部下の意見にも耳を（　　）べきだ。",
+    "hint": "listen carefully to",
+    "answer": "傾ける",
+    "reading": "かたむける",
+    "explanation": "耳を傾ける = listen closely. 耳を疑う = can't believe what one hears.",
+    "translation": "A leader should listen attentively to subordinates' opinions too.",
+    "distractors": [
+     "立てる",
+     "疑う",
+     "澄ます"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "貸す",
+      "note": "耳を貸す = lend an ear (often negative: 耳を貸さない). Acceptable."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "立てる",
+      "why": "耳を立てる = prick up ears (eavesdrop) — different."
+     },
+     {
+      "answer": "疑う",
+      "why": "耳を疑う = can't believe one's ears."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-kubi-wo-kashigeru",
+  "category": "collocation",
+  "level": "N2",
+  "title": "首をかしげる",
+  "reading": "くびをかしげる",
+  "meaning": "tilt one's head (in doubt); be puzzled",
+  "questions": [
+   {
+    "id": "c-kubi-wo-kashigeru-1",
+    "sentence": "説明を聞いても、みんな首を（　　）いた。",
+    "hint": "tilted their heads (puzzled)",
+    "answer": "かしげて",
+    "reading": "かしげて",
+    "explanation": "首をかしげる / 首をひねる = be puzzled. 首を長くして待つ = wait eagerly.",
+    "translation": "Even after the explanation, everyone looked puzzled.",
+    "distractors": [
+     "振って",
+     "長くして",
+     "切って"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "傾げて",
+      "note": "Kanji — correct."
+     },
+     {
+      "answer": "ひねって",
+      "note": "首をひねる = puzzle over. Correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "振って",
+      "why": "首を振る = shake head (no)."
+     },
+     {
+      "answer": "長くして",
+      "why": "首を長くする = wait eagerly."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-hone-ga-oreru",
+  "category": "collocation",
+  "level": "N2",
+  "title": "骨が折れる",
+  "reading": "ほねがおれる",
+  "meaning": "be hard work; laborious",
+  "questions": [
+   {
+    "id": "c-hone-ga-oreru-1",
+    "sentence": "この量の資料を一人で翻訳するのは骨が（　　）仕事だ。",
+    "hint": "laborious",
+    "answer": "折れる",
+    "reading": "おれる",
+    "explanation": "骨が折れる = arduous. 骨を折る = make efforts (for someone).",
+    "translation": "Translating this amount of material alone is backbreaking work.",
+    "distractors": [
+     "かかる",
+     "折る",
+     "痛い"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "かかる",
+      "why": "骨がかかる ✗ — 手間がかかる is the かかる one."
+     },
+     {
+      "answer": "折る",
+      "why": "骨を折る = take pains (transitive, with を)."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-hana-ga-takai",
+  "category": "collocation",
+  "level": "N2",
+  "title": "鼻が高い",
+  "reading": "はながたかい",
+  "meaning": "proud (of someone/something)",
+  "questions": [
+   {
+    "id": "c-hana-ga-takai-1",
+    "sentence": "息子が全国大会で優勝して、親として鼻が（　　）。",
+    "hint": "proud",
+    "answer": "高い",
+    "reading": "たかい",
+    "explanation": "鼻が高い = proud. 鼻にかける = boast about.",
+    "translation": "My son won the national championship — I'm so proud as a parent.",
+    "distractors": [
+     "広い",
+     "長い",
+     "大きい"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "広い",
+      "why": "顔が広い is the 広い one."
+     },
+     {
+      "answer": "長い",
+      "why": "鼻が長い ✗ (no idiom)."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-ha-ga-tatanai",
+  "category": "collocation",
+  "level": "N2",
+  "title": "歯が立たない",
+  "reading": "はがたたない",
+  "meaning": "be no match for; can't handle",
+  "questions": [
+   {
+    "id": "c-ha-ga-tatanai-1",
+    "sentence": "この問題は難しすぎて、私には全く歯が（　　）。",
+    "hint": "be no match for",
+    "answer": "立たない",
+    "reading": "たたない",
+    "explanation": "歯が立たない = (opponent/problem) too tough. 手が出ない = too expensive / can't tackle.",
+    "translation": "This problem is far too hard — I'm no match for it.",
+    "distractors": [
+     "合わない",
+     "出ない",
+     "届かない"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "合わない",
+      "why": "歯が合わない ✗; 話が合わない = can't get along in conversation."
+     },
+     {
+      "answer": "出ない",
+      "why": "手が出ない = can't afford / can't tackle — different body part."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-yoyaku-toru",
+  "category": "collocation",
+  "level": "N3",
+  "title": "予約を取る / 連絡を取る",
+  "reading": "よやくをとる",
+  "meaning": "make a reservation / get in touch",
+  "questions": [
+   {
+    "id": "c-yoyaku-toru-1",
+    "sentence": "大学を卒業してから、高校の友達とはほとんど連絡を（　　）いない。",
+    "hint": "keep in touch (te-form + いない)",
+    "answer": "取って",
+    "reading": "とって",
+    "explanation": "連絡を取る = get/stay in touch. 予約を取る = secure a booking.",
+    "translation": "Since graduating, I've hardly been in touch with my high-school friends.",
+    "distractors": [
+     "かけて",
+     "つけて",
+     "出して"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "して",
+      "note": "連絡をしていない — natural too; 連絡を取る is the set phrase for keeping in touch."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "かけて",
+      "why": "電話をかける — not 連絡."
+     },
+     {
+      "answer": "つけて",
+      "why": "連絡をつける = manage to reach someone (one-off), not keep in touch."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-kaze-hiku",
+  "category": "collocation",
+  "level": "N3",
+  "title": "風邪を引く / 辞書を引く",
+  "reading": "かぜをひく",
+  "meaning": "catch a cold / look up in a dictionary",
+  "questions": [
+   {
+    "id": "c-kaze-hiku-1",
+    "sentence": "分からない言葉があったら、すぐ辞書を（　　）習慣をつけよう。",
+    "hint": "look up (in a dictionary)",
+    "answer": "引く",
+    "reading": "ひく",
+    "explanation": "引く collocations: 辞書を引く, 風邪を引く, 線を引く, くじを引く, 注意を引く.",
+    "translation": "Let's make a habit of looking up unknown words in the dictionary right away.",
+    "distractors": [
+     "見る",
+     "読む",
+     "開く"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "見る",
+      "why": "辞書を見る is understandable but the set phrase is 引く."
+     },
+     {
+      "answer": "読む",
+      "why": "辞書を読む = read the dictionary (cover to cover)."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-ketsushin-tsuku",
+  "category": "collocation",
+  "level": "N2",
+  "title": "決心がつく / 見当がつく / 区別がつく",
+  "reading": "けっしんがつく",
+  "meaning": "be able to decide / guess / tell apart",
+  "questions": [
+   {
+    "id": "c-ketsushin-tsuku-1",
+    "sentence": "双子の兄弟はそっくりで、私には区別が（　　）。",
+    "hint": "can't tell apart",
+    "answer": "つかない",
+    "reading": "つかない",
+    "explanation": "〜がつく: 区別がつく, 見当がつく (can guess), 決心がつく (make up one's mind), 想像がつく (can imagine), 差がつく (gap opens).",
+    "translation": "The twins are identical — I can't tell them apart.",
+    "distractors": [
+     "立たない",
+     "出ない",
+     "かからない"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "できない",
+      "note": "区別ができない — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "立たない",
+      "why": "区別が立たない ✗ — 見通し・目処が立つ use 立つ."
+     },
+     {
+      "answer": "出ない",
+      "why": "区別が出ない ✗."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-kentou-tsuku",
+  "category": "collocation",
+  "level": "N2",
+  "title": "見当がつく",
+  "reading": "けんとうがつく",
+  "meaning": "be able to guess; have an idea",
+  "questions": [
+   {
+    "id": "c-kentou-tsuku-1",
+    "sentence": "犯人が誰なのか、全く見当が（　　）。",
+    "hint": "have no idea (negative)",
+    "answer": "つかない",
+    "reading": "つかない",
+    "explanation": "見当がつく = can guess. 見当違い = off the mark.",
+    "translation": "I have absolutely no idea who the culprit is.",
+    "distractors": [
+     "立たない",
+     "出ない",
+     "かからない"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "つきません",
+      "note": "Polite — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "立たない",
+      "why": "見当が立たない ✗ (見通しが立たない is the 立つ one)."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-medo-tatsu",
+  "category": "collocation",
+  "level": "N2",
+  "title": "目処が立つ / 計画を立てる",
+  "reading": "めどがたつ",
+  "meaning": "have a prospect / make a plan",
+  "questions": [
+   {
+    "id": "c-medo-tatsu-1",
+    "sentence": "工事はようやく完成の目処が（　　）。",
+    "hint": "the prospect (of completion) is now in sight",
+    "answer": "立った",
+    "reading": "たった",
+    "explanation": "目処が立つ/つく = a prospect becomes clear. 計画を立てる = make a plan. 予定を立てる.",
+    "translation": "The construction finally has completion in sight.",
+    "distractors": [
+     "立てた",
+     "できた",
+     "見えた"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "ついた",
+      "note": "目処がつく — also used. Correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "立てた",
+      "why": "目処を立てる with を; with が you need 立つ."
+     },
+     {
+      "answer": "できた",
+      "why": "目処ができた is unnatural."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-chuui-harau",
+  "category": "collocation",
+  "level": "N2",
+  "title": "注意を払う / 敬意を払う / 犠牲を払う",
+  "reading": "ちゅういをはらう",
+  "meaning": "pay attention / respect / sacrifice",
+  "questions": [
+   {
+    "id": "c-chuui-harau-1",
+    "sentence": "運転中は歩行者に十分な注意を（　　）必要がある。",
+    "hint": "pay (attention)",
+    "answer": "払う",
+    "reading": "はらう",
+    "explanation": "払う: 注意を払う, 敬意を払う, 犠牲を払う, 関心を払う.",
+    "translation": "While driving, you need to pay full attention to pedestrians.",
+    "distractors": [
+     "かける",
+     "つける",
+     "取る"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "向ける",
+      "note": "注意を向ける = turn one's attention to. Natural."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "かける",
+      "why": "注意をかける ✗."
+     },
+     {
+      "answer": "する",
+      "why": "注意する alone is fine, but 注意をする means 'warn/scold'."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-meiwaku-kakeru",
+  "category": "collocation",
+  "level": "N3",
+  "title": "迷惑をかける / 心配をかける",
+  "reading": "めいわくをかける",
+  "meaning": "cause trouble / worry (to someone)",
+  "questions": [
+   {
+    "id": "c-meiwaku-kakeru-1",
+    "sentence": "子どものころ、両親にはずいぶん心配を（　　）。",
+    "hint": "caused (worry) — past",
+    "answer": "かけた",
+    "reading": "かけた",
+    "explanation": "かける: 迷惑をかける, 心配をかける, 手間をかける, 声をかける, 保険をかける.",
+    "translation": "As a child, I caused my parents a lot of worry.",
+    "distractors": [
+     "与えた",
+     "出した",
+     "払った"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "させた",
+      "note": "心配させた — causative, correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "与えた",
+      "why": "心配を与える is unnatural; 影響を与える is the 与える one."
+     },
+     {
+      "answer": "出した",
+      "why": "心配を出す ✗."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-eikyou-ataeru",
+  "category": "collocation",
+  "level": "N2",
+  "title": "影響を与える / 被害を受ける",
+  "reading": "えいきょうをあたえる",
+  "meaning": "have an influence / suffer damage",
+  "questions": [
+   {
+    "id": "c-eikyou-ataeru-1",
+    "sentence": "この映画は、若者の考え方に大きな影響を（　　）。",
+    "hint": "had (an influence on) — past",
+    "answer": "与えた",
+    "reading": "あたえた",
+    "explanation": "影響を与える/及ぼす (exert) ⇔ 影響を受ける (receive). 被害を受ける, 損害を与える.",
+    "translation": "This film had a big influence on how young people think.",
+    "distractors": [
+     "かけた",
+     "受けた",
+     "出した"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "及ぼした",
+      "note": "影響を及ぼす — formal, correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "かけた",
+      "why": "影響をかける ✗ (迷惑をかける is the かける one)."
+     },
+     {
+      "answer": "受けた",
+      "why": "影響を受けた = was influenced — wrong direction here (the film influences)."
+     },
+     {
+      "answer": "出した",
+      "why": "影響を出す ✗."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-kitai-kotaeru",
+  "category": "collocation",
+  "level": "N2",
+  "title": "期待に応える",
+  "reading": "きたいにこたえる",
+  "meaning": "live up to expectations",
+  "questions": [
+   {
+    "id": "c-kitai-kotaeru-1",
+    "sentence": "監督の期待に（　　）ように、毎日練習を続けた。",
+    "hint": "live up to (expectations)",
+    "answer": "応える",
+    "reading": "こたえる",
+    "explanation": "期待に応える / 期待に沿う / 要望に応える. Note 応える (respond) ≠ 答える (answer).",
+    "translation": "I kept practising every day to live up to the coach's expectations.",
+    "distractors": [
+     "答える",
+     "受ける",
+     "満たす"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "こたえる",
+      "note": "Kana — correct."
+     },
+     {
+      "answer": "沿える",
+      "note": "期待に沿えるように — also natural."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "答える",
+      "why": "答える = answer (a question) — wrong kanji/meaning."
+     },
+     {
+      "answer": "添える",
+      "why": "添える = attach/add — wrong kanji (沿う = go along with)."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-jouken-mitasu",
+  "category": "collocation",
+  "level": "N2",
+  "title": "条件を満たす",
+  "reading": "じょうけんをみたす",
+  "meaning": "meet/satisfy conditions",
+  "questions": [
+   {
+    "id": "c-jouken-mitasu-1",
+    "sentence": "この奨学金は、成績などの条件を（　　）学生なら誰でも申し込める。",
+    "hint": "satisfy (conditions)",
+    "answer": "満たす",
+    "reading": "みたす",
+    "explanation": "条件・基準・要求を満たす. 夢を叶える. 役割を果たす. 目標を達成する.",
+    "translation": "Any student who meets the conditions, such as grades, can apply for this scholarship.",
+    "distractors": [
+     "満ちる",
+     "叶える",
+     "果たす"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "満たした",
+      "note": "Past attributive — correct."
+     },
+     {
+      "answer": "クリアした",
+      "note": "Loan-word, casual — understood."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "満ちる",
+      "why": "満ちる is intransitive (be full) — can't take を."
+     },
+     {
+      "answer": "叶える",
+      "why": "叶える goes with 夢・願い."
+     },
+     {
+      "answer": "果たす",
+      "why": "果たす goes with 役割・責任・約束."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-yakuwari-hatasu",
+  "category": "collocation",
+  "level": "N2",
+  "title": "役割を果たす / 約束を果たす",
+  "reading": "やくわりをはたす",
+  "meaning": "fulfil a role / keep a promise",
+  "questions": [
+   {
+    "id": "c-yakuwari-hatasu-1",
+    "sentence": "インターネットは情報共有に大きな役割を（　　）。",
+    "hint": "play (a role)",
+    "answer": "果たしている",
+    "reading": "はたしている",
+    "explanation": "果たす: 役割・責任・使命・約束を果たす.",
+    "translation": "The internet plays a major role in sharing information.",
+    "distractors": [
+     "満たしている",
+     "叶えている",
+     "済ませている"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "担っている",
+      "note": "役割を担う — 'carry' a role. Correct."
+     },
+     {
+      "answer": "果たす",
+      "note": "Dictionary form — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "満たしている",
+      "why": "満たす = satisfy conditions."
+     },
+     {
+      "answer": "持っている",
+      "why": "役割を持つ is understood but not the set phrase."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-yume-kanaeru",
+  "category": "collocation",
+  "level": "N2",
+  "title": "夢を叶える",
+  "reading": "ゆめをかなえる",
+  "meaning": "make a dream come true",
+  "questions": [
+   {
+    "id": "c-yume-kanaeru-1",
+    "sentence": "パン屋を開くという長年の夢を、ついに（　　）。",
+    "hint": "made (a dream) come true — past",
+    "answer": "叶えた",
+    "reading": "かなえた",
+    "explanation": "夢を叶える (trans.) / 夢が叶う (intrans.). 夢を実現する.",
+    "translation": "I finally realised my long-held dream of opening a bakery.",
+    "distractors": [
+     "叶った",
+     "満たした",
+     "果たした"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "かなえた",
+      "note": "Kana — correct."
+     },
+     {
+      "answer": "実現した",
+      "note": "夢を実現する — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "叶った",
+      "why": "叶う is intransitive (夢が叶った) — with を you need 叶える."
+     },
+     {
+      "answer": "満たした",
+      "why": "夢を満たす ✗."
+     },
+     {
+      "answer": "果たした",
+      "why": "夢を果たす ✗ (unnatural)."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-ayamachi-okasu",
+  "category": "collocation",
+  "level": "N2",
+  "title": "ミス・罪を犯す / 危険を冒す",
+  "reading": "つみをおかす",
+  "meaning": "commit (a crime/error) / take (a risk)",
+  "questions": [
+   {
+    "id": "c-ayamachi-okasu-1",
+    "sentence": "人は誰でも間違いを（　　）ものだ。",
+    "hint": "commit (an error)",
+    "answer": "犯す",
+    "reading": "おかす",
+    "explanation": "犯す: 罪・過ち・ミス・法を犯す. 冒す: 危険を冒す. 侵す: 権利・領土を侵す.",
+    "translation": "Everyone makes mistakes.",
+    "distractors": [
+     "冒す",
+     "起こす",
+     "作る"
+    ],
+    "difficulty": 3,
+    "accept": [
+     {
+      "answer": "おかす",
+      "note": "Kana — correct."
+     },
+     {
+      "answer": "する",
+      "note": "間違いをする — conversational, correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "冒す",
+      "why": "冒す is for 危険を冒す (brave a risk) — wrong kanji here."
+     },
+     {
+      "answer": "起こす",
+      "why": "事故を起こす uses 起こす, not 間違い."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-shinpai-mune",
+  "category": "collocation",
+  "level": "N2",
+  "title": "胸を張る",
+  "reading": "むねをはる",
+  "meaning": "be proud; hold one's head high",
+  "questions": [
+   {
+    "id": "c-shinpai-mune-1",
+    "sentence": "君は何も悪いことはしていないんだから、胸を（　　）いればいい。",
+    "hint": "stand proud (te-form)",
+    "answer": "張って",
+    "reading": "はって",
+    "explanation": "胸を張る = hold head high. 胸を打つ = move (emotionally). 胸をなで下ろす = be relieved.",
+    "translation": "You've done nothing wrong, so just hold your head high.",
+    "distractors": [
+     "打たれて",
+     "なで下ろして",
+     "痛めて"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "打たれて",
+      "why": "胸を打たれる = be moved."
+     },
+     {
+      "answer": "なで下ろして",
+      "why": "胸をなで下ろす = feel relieved."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-me-wo-toosu",
+  "category": "collocation",
+  "level": "N2",
+  "title": "目を通す",
+  "reading": "めをとおす",
+  "meaning": "look over; skim through",
+  "questions": [
+   {
+    "id": "c-me-wo-toosu-1",
+    "sentence": "会議の前に、この資料に目を（　　）おいてください。",
+    "hint": "look over (te-form)",
+    "answer": "通して",
+    "reading": "とおして",
+    "explanation": "目を通す = skim/look over. 目を引く = attract attention. 目を付ける = single out.",
+    "translation": "Please look over these materials before the meeting.",
+    "distractors": [
+     "向けて",
+     "付けて",
+     "引いて"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "向けて",
+      "why": "目を向ける = turn one's eyes/attention to."
+     },
+     {
+      "answer": "付けて",
+      "why": "目を付ける = have one's eye on."
+     },
+     {
+      "answer": "引いて",
+      "why": "目を引く = catch the eye."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-kuchi-wo-hasamu",
+  "category": "collocation",
+  "level": "N2",
+  "title": "口を挟む / 口を出す",
+  "reading": "くちをはさむ",
+  "meaning": "butt in; interrupt",
+  "questions": [
+   {
+    "id": "c-kuchi-wo-hasamu-1",
+    "sentence": "人が話している最中に口を（　　）のは失礼だ。",
+    "hint": "butt in",
+    "answer": "挟む",
+    "reading": "はさむ",
+    "explanation": "口を挟む = cut in. 口を出す = meddle. 口を開く = open one's mouth (start talking).",
+    "translation": "It's rude to butt in while someone is speaking.",
+    "distractors": [
+     "開く",
+     "閉じる",
+     "割る"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "出す",
+      "note": "口を出す = interfere/meddle. Close, accepted."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "開く",
+      "why": "口を開く = start speaking (neutral)."
+     },
+     {
+      "answer": "閉じる",
+      "why": "口を閉じる = close mouth."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-te-ga-hanasenai",
+  "category": "collocation",
+  "level": "N2",
+  "title": "手が離せない",
+  "reading": "てがはなせない",
+  "meaning": "be tied up; can't leave what one is doing",
+  "questions": [
+   {
+    "id": "c-te-ga-hanasenai-1",
+    "sentence": "今ちょっと手が（　　）ので、後でかけ直します。",
+    "hint": "be tied up (negative potential)",
+    "answer": "離せない",
+    "reading": "はなせない",
+    "explanation": "手が離せない = busy at the moment. 手が空く = become free. 手が出ない = beyond reach.",
+    "translation": "I'm tied up right now, so I'll call you back later.",
+    "distractors": [
+     "出ない",
+     "届かない",
+     "足りない"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "ふさがっている",
+      "note": "手がふさがっている — my hands are full; natural."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "出ない",
+      "why": "手が出ない = can't afford / can't tackle."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-kigen-toru",
+  "category": "collocation",
+  "level": "N2",
+  "title": "機嫌を取る",
+  "reading": "きげんをとる",
+  "meaning": "curry favour; humour someone",
+  "questions": [
+   {
+    "id": "c-kigen-toru-1",
+    "sentence": "部長の機嫌を（　　）ために、彼はいつもお世辞を言う。",
+    "hint": "humour (someone's mood)",
+    "answer": "取る",
+    "reading": "とる",
+    "explanation": "機嫌を取る = flatter. 機嫌を損ねる = offend. 機嫌が直る = cheer up again.",
+    "translation": "He always flatters the department head to keep him in a good mood.",
+    "distractors": [
+     "直す",
+     "損ねる",
+     "見る"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "とる",
+      "note": "Kana — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "直す",
+      "why": "機嫌を直す = get over a bad mood (one's own)."
+     },
+     {
+      "answer": "損ねる",
+      "why": "機嫌を損ねる = upset someone."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-eiyou-toru",
+  "category": "collocation",
+  "level": "N2",
+  "title": "栄養をとる / 睡眠をとる",
+  "reading": "えいようをとる",
+  "meaning": "get nourishment / sleep",
+  "questions": [
+   {
+    "id": "c-eiyou-toru-1",
+    "sentence": "試験前こそ、しっかり睡眠を（　　）ことが大切だ。",
+    "hint": "get (sleep)",
+    "answer": "とる",
+    "reading": "とる",
+    "explanation": "とる: 栄養・睡眠・休憩・休み・食事をとる.",
+    "translation": "It's precisely before an exam that getting enough sleep matters.",
+    "distractors": [
+     "する",
+     "寝る",
+     "受ける"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "取る",
+      "note": "Kanji — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "する",
+      "why": "睡眠をする ✗ (睡眠する is rare)."
+     },
+     {
+      "answer": "寝る",
+      "why": "睡眠を寝る ✗."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-netsu-sagaru",
+  "category": "collocation",
+  "level": "N3",
+  "title": "熱が下がる / 熱を出す",
+  "reading": "ねつがさがる",
+  "meaning": "fever goes down / run a fever",
+  "questions": [
+   {
+    "id": "c-netsu-sagaru-1",
+    "sentence": "薬を飲んだら、ようやく熱が（　　）。",
+    "hint": "(fever) went down",
+    "answer": "下がった",
+    "reading": "さがった",
+    "explanation": "熱が下がる/引く; 熱を出す; 熱が出る.",
+    "translation": "After I took the medicine, my fever finally went down.",
+    "distractors": [
+     "下げた",
+     "落ちた",
+     "減った"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "引いた",
+      "note": "熱が引く — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "下げた",
+      "why": "熱を下げる with を — with が you need 下がる."
+     },
+     {
+      "answer": "落ちた",
+      "why": "熱が落ちる ✗."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-utagai-hareru",
+  "category": "collocation",
+  "level": "N1",
+  "title": "疑いが晴れる",
+  "reading": "うたがいがはれる",
+  "meaning": "be cleared of suspicion",
+  "questions": [
+   {
+    "id": "c-utagai-hareru-1",
+    "sentence": "防犯カメラの映像のおかげで、彼の疑いが（　　）。",
+    "hint": "(suspicion) was cleared",
+    "answer": "晴れた",
+    "reading": "はれた",
+    "explanation": "疑いが晴れる = be cleared. 誤解が解ける = misunderstanding is cleared up.",
+    "translation": "Thanks to the security camera footage, he was cleared of suspicion.",
+    "distractors": [
+     "消えた",
+     "取れた",
+     "抜けた"
+    ],
+    "difficulty": 3,
+    "accept": [
+     {
+      "answer": "解けた",
+      "note": "疑いが解ける — also used."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "消えた",
+      "why": "疑いが消える is understandable but less idiomatic."
+     },
+     {
+      "answer": "取れた",
+      "why": "疑いが取れる ✗."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-koe-kakeru",
+  "category": "collocation",
+  "level": "N3",
+  "title": "声をかける",
+  "reading": "こえをかける",
+  "meaning": "call out to; speak to; invite",
+  "questions": [
+   {
+    "id": "c-koe-kakeru-1",
+    "sentence": "困っている様子の観光客に、思い切って声を（　　）。",
+    "hint": "spoke to (approached)",
+    "answer": "かけた",
+    "reading": "かけた",
+    "explanation": "声をかける = approach and talk to. 声を出す = vocalize. 声を上げる = cry out / protest.",
+    "translation": "I plucked up the courage to speak to a tourist who looked lost.",
+    "distractors": [
+     "出した",
+     "上げた",
+     "聞いた"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "出した",
+      "why": "声を出す = make a sound / raise voice."
+     },
+     {
+      "answer": "上げた",
+      "why": "声を上げる = raise one's voice / speak out."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-kuse-tsuku",
+  "category": "collocation",
+  "level": "N2",
+  "title": "癖がつく / 癖が直る",
+  "reading": "くせがつく",
+  "meaning": "get into a habit / break a habit",
+  "questions": [
+   {
+    "id": "c-kuse-tsuku-1",
+    "sentence": "スマホを見ながら食事する悪い癖が（　　）しまった。",
+    "hint": "(a habit) formed (te-form)",
+    "answer": "ついて",
+    "reading": "ついて",
+    "explanation": "癖がつく / 癖をつける / 癖が直る / 癖を直す. 癖になる = become hooked.",
+    "translation": "I've got into the bad habit of eating while looking at my phone.",
+    "distractors": [
+     "なって",
+     "できて",
+     "入って"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "付いて",
+      "note": "Kanji — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "なって",
+      "why": "癖になる = become addictive/habit — but 癖が(なる) ✗ with が."
+     },
+     {
+      "answer": "できて",
+      "why": "癖ができる is understandable, but 癖がつく is the set phrase."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c-sa-ga-tsuku",
+  "category": "collocation",
+  "level": "N2",
+  "title": "差がつく / 差をつける",
+  "reading": "さがつく",
+  "meaning": "a gap opens / pull ahead",
+  "questions": [
+   {
+    "id": "c-sa-ga-tsuku-1",
+    "sentence": "毎日少しずつ勉強するかどうかで、一年後には大きな差が（　　）。",
+    "hint": "(a gap) opens",
+    "answer": "つく",
+    "reading": "つく",
+    "explanation": "差がつく (intr.) / 差をつける (trans., pull ahead).",
+    "translation": "Whether or not you study a little each day makes a big difference after a year.",
+    "distractors": [
+     "かかる",
+     "立つ",
+     "払う"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "生まれる",
+      "note": "差が生まれる — natural."
+     },
+     {
+      "answer": "出る",
+      "note": "差が出る — natural."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "かかる",
+      "why": "差がかかる ✗."
+     },
+     {
+      "answer": "立つ",
+      "why": "差が立つ ✗."
+     }
+    ]
+   }
+  ]
+ }
+]

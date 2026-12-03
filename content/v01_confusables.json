@@ -1,0 +1,869 @@
+[
+ {
+  "id": "v-irui-irai",
+  "category": "confusable",
+  "level": "N2",
+  "title": "衣類 / 依頼",
+  "meaning": "衣類（いるい）= clothing (collective) ・ 依頼（いらい）= request",
+  "comparisonNotes": "Long vs. short is not the issue here — it's い・る・い vs い・ら・い. Think 衣 (clothes) + 類 (kinds) = 'kinds of clothing'. 依 (rely) + 頼 (ask) = 'request'.",
+  "questions": [
+   {
+    "id": "v-irui-irai-1",
+    "sentence": "冬物の（　　）をまとめてクリーニングに出した。",
+    "hint": "clothing (collective)",
+    "answer": "衣類",
+    "explanation": "衣類（いるい） — 衣類（いるい）= clothing (collective) ・ 依頼（いらい）= request. Long vs. short is not the issue here — it's い・る・い vs い・ら・い. Think 衣 (clothes) + 類 (kinds) = 'kinds of clothing'. 依 (rely) + 頼 (ask) = 'request'.",
+    "translation": "I took all the winter clothing to the dry cleaner's.",
+    "difficulty": 2,
+    "reading": "いるい",
+    "wrong": [
+     {
+      "answer": "依頼",
+      "reading": "いらい",
+      "why": "依頼 = request — 冬物の依頼 makes no sense."
+     }
+    ],
+    "distractors": [
+     "依頼"
+    ]
+   },
+   {
+    "id": "v-irui-irai-2",
+    "sentence": "取引先から新しい仕事の（　　）があった。",
+    "hint": "request (for work)",
+    "answer": "依頼",
+    "explanation": "依頼（いらい） — 衣類（いるい）= clothing (collective) ・ 依頼（いらい）= request. Long vs. short is not the issue here — it's い・る・い vs い・ら・い. Think 衣 (clothes) + 類 (kinds) = 'kinds of clothing'. 依 (rely) + 頼 (ask) = 'request'.",
+    "translation": "A client sent us a request for new work.",
+    "difficulty": 2,
+    "reading": "いらい",
+    "wrong": [
+     {
+      "answer": "衣類",
+      "reading": "いるい",
+      "why": "衣類 = clothing."
+     }
+    ],
+    "distractors": [
+     "衣類"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "v-yoyaku-youyaku",
+  "category": "confusable",
+  "level": "N2",
+  "title": "予約 / 要約",
+  "meaning": "予約（よやく）= reservation ・ 要約（ようやく）= summary",
+  "comparisonNotes": "よやく (short よ) vs ようやく (long よう). ようやく is also an adverb: 'finally'.",
+  "questions": [
+   {
+    "id": "v-yoyaku-youyaku-1",
+    "sentence": "人気の店なので、一か月前に（　　）を入れた。",
+    "hint": "reservation",
+    "answer": "予約",
+    "explanation": "予約（よやく） — 予約（よやく）= reservation ・ 要約（ようやく）= summary. よやく (short よ) vs ようやく (long よう). ようやく is also an adverb: 'finally'.",
+    "translation": "It's a popular restaurant, so I booked a month ahead.",
+    "difficulty": 2,
+    "reading": "よやく",
+    "wrong": [
+     {
+      "answer": "要約",
+      "reading": "ようやく",
+      "why": "要約 = summary."
+     }
+    ],
+    "distractors": [
+     "要約"
+    ]
+   },
+   {
+    "id": "v-yoyaku-youyaku-2",
+    "sentence": "この記事の内容を200字で（　　）しなさい。",
+    "hint": "summarize",
+    "answer": "要約",
+    "explanation": "要約（ようやく） — 予約（よやく）= reservation ・ 要約（ようやく）= summary. よやく (short よ) vs ようやく (long よう). ようやく is also an adverb: 'finally'.",
+    "translation": "Summarize this article in 200 characters.",
+    "difficulty": 2,
+    "reading": "ようやく",
+    "wrong": [
+     {
+      "answer": "予約",
+      "reading": "よやく",
+      "why": "予約 = reservation."
+     }
+    ],
+    "distractors": [
+     "予約"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "v-shujin-shuujin",
+  "category": "confusable",
+  "level": "N2",
+  "title": "主人 / 囚人",
+  "meaning": "主人（しゅじん）= husband / master ・ 囚人（しゅうじん）= prisoner",
+  "comparisonNotes": "しゅ (short) vs しゅう (long). A classic vowel-length trap.",
+  "questions": [
+   {
+    "id": "v-shujin-shuujin-1",
+    "sentence": "（　　）は今、出張で大阪に行っております。",
+    "hint": "my husband (humble, to outsiders)",
+    "answer": "主人",
+    "explanation": "主人（しゅじん） — 主人（しゅじん）= husband / master ・ 囚人（しゅうじん）= prisoner. しゅ (short) vs しゅう (long). A classic vowel-length trap.",
+    "translation": "My husband is currently away on business in Osaka.",
+    "difficulty": 2,
+    "reading": "しゅじん",
+    "wrong": [
+     {
+      "answer": "囚人",
+      "reading": "しゅうじん",
+      "why": "囚人 = prisoner!"
+     }
+    ],
+    "distractors": [
+     "囚人"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "v-byouin-biyouin",
+  "category": "confusable",
+  "level": "N3",
+  "title": "病院 / 美容院",
+  "meaning": "病院（びょういん）= hospital ・ 美容院（びよういん）= hair salon",
+  "comparisonNotes": "びょう (one syllable, ゃゅょ-small) vs び・よう (two syllables).",
+  "questions": [
+   {
+    "id": "v-byouin-biyouin-1",
+    "sentence": "髪が伸びたので、週末（　　）に行くつもりだ。",
+    "hint": "hair salon",
+    "answer": "美容院",
+    "explanation": "美容院（びよういん） — 病院（びょういん）= hospital ・ 美容院（びよういん）= hair salon. びょう (one syllable, ゃゅょ-small) vs び・よう (two syllables).",
+    "translation": "My hair's grown, so I'm going to the hairdresser at the weekend.",
+    "difficulty": 2,
+    "reading": "びよういん",
+    "wrong": [
+     {
+      "answer": "病院",
+      "reading": "びょういん",
+      "why": "病院 = hospital — you don't get a haircut there."
+     }
+    ],
+    "distractors": [
+     "病院"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "v-shorui-shurui",
+  "category": "confusable",
+  "level": "N3",
+  "title": "書類 / 種類",
+  "meaning": "書類（しょるい）= documents ・ 種類（しゅるい）= kind/type",
+  "comparisonNotes": "しょ vs しゅ — small ょ vs small ゅ.",
+  "questions": [
+   {
+    "id": "v-shorui-shurui-1",
+    "sentence": "申請に必要な（　　）を窓口に提出した。",
+    "hint": "documents",
+    "answer": "書類",
+    "explanation": "書類（しょるい） — 書類（しょるい）= documents ・ 種類（しゅるい）= kind/type. しょ vs しゅ — small ょ vs small ゅ.",
+    "translation": "I submitted the documents needed for the application at the counter.",
+    "difficulty": 2,
+    "reading": "しょるい",
+    "wrong": [
+     {
+      "answer": "種類",
+      "reading": "しゅるい",
+      "why": "種類 = types."
+     }
+    ],
+    "distractors": [
+     "種類"
+    ]
+   },
+   {
+    "id": "v-shorui-shurui-2",
+    "sentence": "この店には100（　　）以上のパンがある。",
+    "hint": "kinds / varieties",
+    "answer": "種類",
+    "explanation": "種類（しゅるい） — 書類（しょるい）= documents ・ 種類（しゅるい）= kind/type. しょ vs しゅ — small ょ vs small ゅ.",
+    "translation": "This shop has over 100 kinds of bread.",
+    "difficulty": 2,
+    "reading": "しゅるい",
+    "wrong": [
+     {
+      "answer": "書類",
+      "reading": "しょるい",
+      "why": "書類 = documents."
+     }
+    ],
+    "distractors": [
+     "書類"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "v-kibo-kibou",
+  "category": "confusable",
+  "level": "N2",
+  "title": "規模 / 希望",
+  "meaning": "規模（きぼ）= scale ・ 希望（きぼう）= hope/wish",
+  "comparisonNotes": "きぼ (short) vs きぼう (long).",
+  "questions": [
+   {
+    "id": "v-kibo-kibou-1",
+    "sentence": "今回の地震は、予想よりもはるかに大きな（　　）だった。",
+    "hint": "scale / magnitude",
+    "answer": "規模",
+    "explanation": "規模（きぼ） — 規模（きぼ）= scale ・ 希望（きぼう）= hope/wish. きぼ (short) vs きぼう (long).",
+    "translation": "This earthquake was on a far larger scale than expected.",
+    "difficulty": 2,
+    "reading": "きぼ",
+    "wrong": [
+     {
+      "answer": "希望",
+      "reading": "きぼう",
+      "why": "希望 = hope."
+     }
+    ],
+    "distractors": [
+     "希望"
+    ]
+   },
+   {
+    "id": "v-kibo-kibou-2",
+    "sentence": "面接で、（　　）する部署を聞かれた。",
+    "hint": "wish / preference",
+    "answer": "希望",
+    "explanation": "希望（きぼう） — 規模（きぼ）= scale ・ 希望（きぼう）= hope/wish. きぼ (short) vs きぼう (long).",
+    "translation": "At the interview I was asked which department I'd like.",
+    "difficulty": 2,
+    "reading": "きぼう",
+    "wrong": [
+     {
+      "answer": "規模",
+      "reading": "きぼ",
+      "why": "規模 = scale."
+     }
+    ],
+    "distractors": [
+     "規模"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "v-koyou-kouyou",
+  "category": "confusable",
+  "level": "N2",
+  "title": "雇用 / 効用",
+  "meaning": "雇用（こよう）= employment ・ 効用（こうよう）= utility/benefit ・ 紅葉（こうよう）= autumn leaves",
+  "comparisonNotes": "こよう vs こうよう — the こう is long.",
+  "questions": [
+   {
+    "id": "v-koyou-kouyou-1",
+    "sentence": "政府は若者の（　　）を増やす政策を発表した。",
+    "hint": "employment",
+    "answer": "雇用",
+    "explanation": "雇用（こよう） — 雇用（こよう）= employment ・ 効用（こうよう）= utility/benefit ・ 紅葉（こうよう）= autumn leaves. こよう vs こうよう — the こう is long.",
+    "translation": "The government announced a policy to increase youth employment.",
+    "difficulty": 2,
+    "reading": "こよう",
+    "wrong": [
+     {
+      "answer": "効用",
+      "reading": "こうよう",
+      "why": "効用 = efficacy/utility."
+     }
+    ],
+    "distractors": [
+     "効用"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "v-shori-shouri",
+  "category": "confusable",
+  "level": "N2",
+  "title": "処理 / 勝利",
+  "meaning": "処理（しょり）= processing/handling ・ 勝利（しょうり）= victory",
+  "comparisonNotes": "しょ vs しょう.",
+  "questions": [
+   {
+    "id": "v-shori-shouri-1",
+    "sentence": "大量のデータを短時間で（　　）できるソフトだ。",
+    "hint": "process / handle",
+    "answer": "処理",
+    "explanation": "処理（しょり） — 処理（しょり）= processing/handling ・ 勝利（しょうり）= victory. しょ vs しょう.",
+    "translation": "It's software that can process large amounts of data quickly.",
+    "difficulty": 2,
+    "reading": "しょり",
+    "wrong": [
+     {
+      "answer": "勝利",
+      "reading": "しょうり",
+      "why": "勝利 = victory."
+     }
+    ],
+    "distractors": [
+     "勝利"
+    ]
+   },
+   {
+    "id": "v-shori-shouri-2",
+    "sentence": "最後まで諦めなかったチームが（　　）をつかんだ。",
+    "hint": "victory",
+    "answer": "勝利",
+    "explanation": "勝利（しょうり） — 処理（しょり）= processing/handling ・ 勝利（しょうり）= victory. しょ vs しょう.",
+    "translation": "The team that never gave up seized victory.",
+    "difficulty": 2,
+    "reading": "しょうり",
+    "wrong": [
+     {
+      "answer": "処理",
+      "reading": "しょり",
+      "why": "処理 = processing."
+     }
+    ],
+    "distractors": [
+     "処理"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "v-shuyou-shuuyou",
+  "category": "confusable",
+  "level": "N2",
+  "title": "主要 / 収容",
+  "meaning": "主要（しゅよう）= main ・ 収容（しゅうよう）= accommodation, capacity",
+  "comparisonNotes": "しゅ vs しゅう.",
+  "questions": [
+   {
+    "id": "v-shuyou-shuuyou-1",
+    "sentence": "このホールは2000人を（　　）できる。",
+    "hint": "hold / accommodate (capacity)",
+    "answer": "収容",
+    "explanation": "収容（しゅうよう） — 主要（しゅよう）= main ・ 収容（しゅうよう）= accommodation, capacity. しゅ vs しゅう.",
+    "translation": "This hall can accommodate 2,000 people.",
+    "difficulty": 2,
+    "reading": "しゅうよう",
+    "wrong": [
+     {
+      "answer": "主要",
+      "reading": "しゅよう",
+      "why": "主要 = main/principal."
+     }
+    ],
+    "distractors": [
+     "主要"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "v-kanshin",
+  "category": "confusable",
+  "level": "N2",
+  "title": "関心 / 感心",
+  "meaning": "関心 = interest ・ 感心 = admiration (both かんしん)",
+  "comparisonNotes": "Homophones — choose by meaning. 関心がある/関心を持つ (interested in). 感心する (be impressed by).",
+  "questions": [
+   {
+    "id": "v-kanshin-1",
+    "sentence": "若者の政治への（　　）が低いと言われている。",
+    "hint": "interest (in) — type the KANJI",
+    "answer": "関心",
+    "explanation": "関心 — 関心 = interest ・ 感心 = admiration (both かんしん). Homophones — choose by meaning. 関心がある/関心を持つ (interested in). 感心する (be impressed by).",
+    "translation": "It's said that young people have little interest in politics.",
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "感心",
+      "why": "感心 = being impressed/admiration."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "かんしん",
+      "note": "Right reading — but this is a homophone item, so the point is the kanji. Check which one you meant."
+     }
+    ],
+    "distractors": [
+     "感心"
+    ]
+   },
+   {
+    "id": "v-kanshin-2",
+    "sentence": "小学生なのに毎朝家事を手伝っていて、（　　）した。",
+    "hint": "was impressed — type the KANJI",
+    "answer": "感心",
+    "explanation": "感心 — 関心 = interest ・ 感心 = admiration (both かんしん). Homophones — choose by meaning. 関心がある/関心を持つ (interested in). 感心する (be impressed by).",
+    "translation": "He's only in primary school but helps with chores every morning — I was impressed.",
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "関心",
+      "why": "関心 = interest."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "かんしん",
+      "note": "Right reading — but this is a homophone item, so the point is the kanji. Check which one you meant."
+     }
+    ],
+    "distractors": [
+     "関心"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "v-igai",
+  "category": "confusable",
+  "level": "N2",
+  "title": "意外 / 以外",
+  "meaning": "意外 = unexpected ・ 以外 = other than/except (both いがい)",
+  "comparisonNotes": "Homophones. 意外な結果 (surprising). 関係者以外立入禁止 (except those concerned).",
+  "questions": [
+   {
+    "id": "v-igai-1",
+    "sentence": "簡単だと思っていたが、（　　）に時間がかかった。",
+    "hint": "unexpectedly — KANJI",
+    "answer": "意外",
+    "explanation": "意外 — 意外 = unexpected ・ 以外 = other than/except (both いがい). Homophones. 意外な結果 (surprising). 関係者以外立入禁止 (except those concerned).",
+    "translation": "I thought it'd be easy, but it took unexpectedly long.",
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "以外",
+      "why": "以外 = except."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "いがい",
+      "note": "Right reading — but this is a homophone item, so the point is the kanji. Check which one you meant."
+     }
+    ],
+    "distractors": [
+     "以外"
+    ]
+   },
+   {
+    "id": "v-igai-2",
+    "sentence": "関係者（　　）立ち入り禁止",
+    "hint": "except — KANJI",
+    "answer": "以外",
+    "explanation": "以外 — 意外 = unexpected ・ 以外 = other than/except (both いがい). Homophones. 意外な結果 (surprising). 関係者以外立入禁止 (except those concerned).",
+    "translation": "No entry except for authorized persons.",
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "意外",
+      "why": "意外 = unexpected."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "いがい",
+      "note": "Right reading — but this is a homophone item, so the point is the kanji. Check which one you meant."
+     }
+    ],
+    "distractors": [
+     "意外"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "v-hoshou",
+  "category": "confusable",
+  "level": "N1",
+  "title": "保証 / 保障 / 補償",
+  "meaning": "保証 = guarantee ・ 保障 = security/protection (social) ・ 補償 = compensation (all ほしょう)",
+  "comparisonNotes": "保証書 (warranty), 社会保障 (social security), 損害を補償する (compensate for damages).",
+  "questions": [
+   {
+    "id": "v-hoshou-1",
+    "sentence": "この時計には一年間の（　　）が付いている。",
+    "hint": "warranty — KANJI",
+    "answer": "保証",
+    "explanation": "保証 — 保証 = guarantee ・ 保障 = security/protection (social) ・ 補償 = compensation (all ほしょう). 保証書 (warranty), 社会保障 (social security), 損害を補償する (compensate for damages).",
+    "translation": "This watch comes with a one-year warranty.",
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "保障",
+      "why": "保障 = protection (rights, social security)."
+     },
+     {
+      "answer": "補償",
+      "why": "補償 = compensation for loss."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "ほしょう",
+      "note": "Right reading — but this is a homophone item, so the point is the kanji. Check which one you meant."
+     }
+    ],
+    "distractors": [
+     "保障",
+     "補償"
+    ]
+   },
+   {
+    "id": "v-hoshou-2",
+    "sentence": "事故の被害者に対して、会社は十分な（　　）を行った。",
+    "hint": "compensation — KANJI",
+    "answer": "補償",
+    "explanation": "補償 — 保証 = guarantee ・ 保障 = security/protection (social) ・ 補償 = compensation (all ほしょう). 保証書 (warranty), 社会保障 (social security), 損害を補償する (compensate for damages).",
+    "translation": "The company paid adequate compensation to the accident victims.",
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "保証",
+      "why": "保証 = guarantee."
+     },
+     {
+      "answer": "保障",
+      "why": "保障 = security."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "ほしょう",
+      "note": "Right reading — but this is a homophone item, so the point is the kanji. Check which one you meant."
+     }
+    ],
+    "distractors": [
+     "保証",
+     "保障"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "v-kaitou",
+  "category": "confusable",
+  "level": "N2",
+  "title": "回答 / 解答",
+  "meaning": "回答 = reply (to a question/survey) ・ 解答 = solution/answer (to a problem/exam) (both かいとう)",
+  "comparisonNotes": "アンケートの回答 vs 試験の解答.",
+  "questions": [
+   {
+    "id": "v-kaitou-1",
+    "sentence": "アンケートへのご（　　）、ありがとうございました。",
+    "hint": "response (to a survey) — KANJI",
+    "answer": "回答",
+    "explanation": "回答 — 回答 = reply (to a question/survey) ・ 解答 = solution/answer (to a problem/exam) (both かいとう). アンケートの回答 vs 試験の解答.",
+    "translation": "Thank you for responding to the survey.",
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "解答",
+      "why": "解答 = solution to an exam problem."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "かいとう",
+      "note": "Right reading — but this is a homophone item, so the point is the kanji. Check which one you meant."
+     }
+    ],
+    "distractors": [
+     "解答"
+    ]
+   },
+   {
+    "id": "v-kaitou-2",
+    "sentence": "試験が終わったら、（　　）用紙を回収します。",
+    "hint": "answer (exam) — KANJI",
+    "answer": "解答",
+    "explanation": "解答 — 回答 = reply (to a question/survey) ・ 解答 = solution/answer (to a problem/exam) (both かいとう). アンケートの回答 vs 試験の解答.",
+    "translation": "When the exam ends, we'll collect the answer sheets.",
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "回答",
+      "why": "回答 = a reply to an inquiry."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "かいとう",
+      "note": "Right reading — but this is a homophone item, so the point is the kanji. Check which one you meant."
+     }
+    ],
+    "distractors": [
+     "回答"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "v-idou",
+  "category": "confusable",
+  "level": "N2",
+  "title": "移動 / 異動",
+  "meaning": "移動 = moving (location) ・ 異動 = personnel transfer (both いどう)",
+  "comparisonNotes": "移動 = physical movement. 異動 = change of post within an organization.",
+  "questions": [
+   {
+    "id": "v-idou-1",
+    "sentence": "四月の人事（　　）で、営業部に移ることになった。",
+    "hint": "(personnel) transfer — KANJI",
+    "answer": "異動",
+    "explanation": "異動 — 移動 = moving (location) ・ 異動 = personnel transfer (both いどう). 移動 = physical movement. 異動 = change of post within an organization.",
+    "translation": "In the April personnel reshuffle, I'm moving to the sales department.",
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "移動",
+      "why": "移動 = physical movement."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "いどう",
+      "note": "Right reading — but this is a homophone item, so the point is the kanji. Check which one you meant."
+     }
+    ],
+    "distractors": [
+     "移動"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "v-tsuikyuu",
+  "category": "confusable",
+  "level": "N1",
+  "title": "追求 / 追及 / 追究",
+  "meaning": "追求 = pursue (profit/happiness) ・ 追及 = press/question (responsibility) ・ 追究 = investigate (truth) (all ついきゅう)",
+  "comparisonNotes": "利益を追求 / 責任を追及 / 真理を追究.",
+  "questions": [
+   {
+    "id": "v-tsuikyuu-1",
+    "sentence": "記者たちは大臣の責任を厳しく（　　）した。",
+    "hint": "pressed (about responsibility) — KANJI",
+    "answer": "追及",
+    "explanation": "追及 — 追求 = pursue (profit/happiness) ・ 追及 = press/question (responsibility) ・ 追究 = investigate (truth) (all ついきゅう). 利益を追求 / 責任を追及 / 真理を追究.",
+    "translation": "Reporters pressed the minister hard about his responsibility.",
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "追求",
+      "why": "追求 = pursue (goals)."
+     },
+     {
+      "answer": "追究",
+      "why": "追究 = investigate (truth)."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "ついきゅう",
+      "note": "Right reading — but this is a homophone item, so the point is the kanji. Check which one you meant."
+     }
+    ],
+    "distractors": [
+     "追求",
+     "追究"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "v-taishou",
+  "category": "confusable",
+  "level": "N2",
+  "title": "対象 / 対照 / 対称",
+  "meaning": "対象 = target/subject ・ 対照 = contrast ・ 対称 = symmetry (all たいしょう)",
+  "comparisonNotes": "調査の対象 / 対照的な性格 / 左右対称.",
+  "questions": [
+   {
+    "id": "v-taishou-1",
+    "sentence": "このセールは会員のみが（　　）です。",
+    "hint": "eligible (target) — KANJI",
+    "answer": "対象",
+    "explanation": "対象 — 対象 = target/subject ・ 対照 = contrast ・ 対称 = symmetry (all たいしょう). 調査の対象 / 対照的な性格 / 左右対称.",
+    "translation": "Only members are eligible for this sale.",
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "対照",
+      "why": "対照 = contrast."
+     },
+     {
+      "answer": "対称",
+      "why": "対称 = symmetry."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "たいしょう",
+      "note": "Right reading — but this is a homophone item, so the point is the kanji. Check which one you meant."
+     }
+    ],
+    "distractors": [
+     "対照",
+     "対称"
+    ]
+   },
+   {
+    "id": "v-taishou-2",
+    "sentence": "姉は明るく、妹はおとなしい。二人は（　　）的な性格だ。",
+    "hint": "contrasting — KANJI",
+    "answer": "対照",
+    "explanation": "対照 — 対象 = target/subject ・ 対照 = contrast ・ 対称 = symmetry (all たいしょう). 調査の対象 / 対照的な性格 / 左右対称.",
+    "translation": "The older sister is outgoing and the younger one quiet — they have contrasting personalities.",
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "対象",
+      "why": "対象 = target."
+     },
+     {
+      "answer": "対称",
+      "why": "対称 = symmetry."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "たいしょう",
+      "note": "Right reading — but this is a homophone item, so the point is the kanji. Check which one you meant."
+     }
+    ],
+    "distractors": [
+     "対象",
+     "対称"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "v-kyouryoku",
+  "category": "confusable",
+  "level": "N2",
+  "title": "協力 / 強力",
+  "meaning": "協力 = cooperation ・ 強力 = powerful (both きょうりょく)",
+  "comparisonNotes": "協力する (cooperate) vs 強力な (powerful).",
+  "questions": [
+   {
+    "id": "v-kyouryoku-1",
+    "sentence": "皆様のご（　　）のおかげで、イベントは成功しました。",
+    "hint": "cooperation — KANJI",
+    "answer": "協力",
+    "explanation": "協力 — 協力 = cooperation ・ 強力 = powerful (both きょうりょく). 協力する (cooperate) vs 強力な (powerful).",
+    "translation": "Thanks to everyone's cooperation, the event was a success.",
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "強力",
+      "why": "強力 = powerful."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "きょうりょく",
+      "note": "Right reading — but this is a homophone item, so the point is the kanji. Check which one you meant."
+     }
+    ],
+    "distractors": [
+     "強力"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "v-fuman-fuan",
+  "category": "confusable",
+  "level": "N2",
+  "title": "不満 / 不安",
+  "meaning": "不満（ふまん）= dissatisfaction ・ 不安（ふあん）= anxiety",
+  "comparisonNotes": "Near-sound: ま vs あ. 不満 = complaint about something received. 不安 = worry about the future.",
+  "questions": [
+   {
+    "id": "v-fuman-fuan-1",
+    "sentence": "初めての海外生活で、言葉が通じるか（　　）だ。",
+    "hint": "anxious / uneasy",
+    "answer": "不安",
+    "explanation": "不安（ふあん） — 不満（ふまん）= dissatisfaction ・ 不安（ふあん）= anxiety. Near-sound: ま vs あ. 不満 = complaint about something received. 不安 = worry about the future.",
+    "translation": "It's my first time living abroad, and I'm anxious whether I'll be understood.",
+    "difficulty": 2,
+    "reading": "ふあん",
+    "wrong": [
+     {
+      "answer": "不満",
+      "reading": "ふまん",
+      "why": "不満 = dissatisfaction/complaint."
+     }
+    ],
+    "distractors": [
+     "不満"
+    ]
+   },
+   {
+    "id": "v-fuman-fuan-2",
+    "sentence": "給料が上がらないことに、社員の（　　）が高まっている。",
+    "hint": "dissatisfaction",
+    "answer": "不満",
+    "explanation": "不満（ふまん） — 不満（ふまん）= dissatisfaction ・ 不安（ふあん）= anxiety. Near-sound: ま vs あ. 不満 = complaint about something received. 不安 = worry about the future.",
+    "translation": "Employee dissatisfaction is growing because wages aren't rising.",
+    "difficulty": 2,
+    "reading": "ふまん",
+    "wrong": [
+     {
+      "answer": "不安",
+      "reading": "ふあん",
+      "why": "不安 = anxiety."
+     }
+    ],
+    "distractors": [
+     "不安"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "v-kisoku-kizoku",
+  "category": "confusable",
+  "level": "N2",
+  "title": "規則 / 貴族",
+  "meaning": "規則（きそく）= rule ・ 貴族（きぞく）= aristocrat",
+  "comparisonNotes": "Voicing: そ vs ぞ.",
+  "questions": [
+   {
+    "id": "v-kisoku-kizoku-1",
+    "sentence": "寮の（　　）で、夜10時以降は外出できない。",
+    "hint": "rules",
+    "answer": "規則",
+    "explanation": "規則（きそく） — 規則（きそく）= rule ・ 貴族（きぞく）= aristocrat. Voicing: そ vs ぞ.",
+    "translation": "Under the dorm rules, you can't go out after 10 p.m.",
+    "difficulty": 2,
+    "reading": "きそく",
+    "wrong": [
+     {
+      "answer": "貴族",
+      "reading": "きぞく",
+      "why": "貴族 = nobility."
+     }
+    ],
+    "distractors": [
+     "貴族"
+    ]
+   }
+  ]
+ }
+]

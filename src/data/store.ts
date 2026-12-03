@@ -15,6 +15,14 @@ export interface DB {
 
 const KEYS = ['cards', 'logs', 'tests', 'personal', 'settings'] as const
 
+/** Fill defaults; the short-lived ☆ "starred" list meant "I know this", so fold it into `known`. */
+function migrateSettings(raw: (Partial<Settings> & { starred?: string[] }) | undefined): Settings {
+  const { starred, ...rest } = raw ?? {}
+  const s: Settings = { ...DEFAULT_SETTINGS, ...rest }
+  if (starred?.length) s.known = [...new Set([...(s.known ?? []), ...starred])]
+  return s
+}
+
 export async function loadDB(): Promise<DB> {
   const [cards, logs, tests, personal, settings] = await Promise.all(KEYS.map((k) => get(k)))
   return {
@@ -22,7 +30,7 @@ export async function loadDB(): Promise<DB> {
     logs: logs ?? [],
     tests: tests ?? [],
     personal: personal ?? [],
-    settings: { ...DEFAULT_SETTINGS, ...(settings ?? {}) },
+    settings: migrateSettings(settings),
   }
 }
 
@@ -54,7 +62,7 @@ export function parseImport(text: string): DB {
     logs: raw.logs ?? [],
     tests: raw.tests ?? [],
     personal: raw.personal ?? [],
-    settings: { ...DEFAULT_SETTINGS, ...(raw.settings ?? {}) },
+    settings: migrateSettings(raw.settings),
   }
 }
 

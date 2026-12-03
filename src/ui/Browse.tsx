@@ -1,17 +1,17 @@
 import { useState } from 'preact/hooks'
-import { catalog, db, deletePersonal, useApp } from '../state'
+import { catalog, db, deletePersonal, isKnown, useApp } from '../state'
 import type { Category } from '../types'
 import { CATEGORIES, CATEGORY_LABEL } from '../types'
-import { CatTag, Ja, Sentence, Star } from './common'
+import { CatTag, Ja, KnownToggle, Sentence } from './common'
 
 export function Browse() {
   useApp()
   const [qs, setQs] = useState('')
-  const [cat, setCat] = useState<Category | 'all' | 'mine'>('all')
+  const [cat, setCat] = useState<Category | 'all' | 'mine' | 'known'>('all')
   const term = qs.trim().toLowerCase()
   const items = catalog.items.filter(
     (i) =>
-      (cat === 'all' || (cat === 'mine' ? i.personal : i.category === cat)) &&
+      (cat === 'all' || (cat === 'mine' ? i.personal : cat === 'known' ? isKnown(i.id) : i.category === cat)) &&
       (!term ||
         i.title.toLowerCase().includes(term) ||
         i.meaning.toLowerCase().includes(term) ||
@@ -31,6 +31,9 @@ export function Browse() {
         ))}
         <button class={`chip ${cat === 'mine' ? 'on' : ''}`} onClick={() => setCat('mine')}>
           Mine
+        </button>
+        <button class={`chip ${cat === 'known' ? 'on' : ''}`} onClick={() => setCat('known')}>
+          Known ({(db.settings.known ?? []).length})
         </button>
       </div>
       <p class="muted">{items.length} items</p>
@@ -61,11 +64,12 @@ export function ItemDetail({ id }: { id: string }) {
     <div class="page">
       <div class="card">
         <h2>
-          <Ja>{item.title}</Ja> <Star id={item.id} />
+          <Ja>{item.title}</Ja>
         </h2>
         {item.reading && <Ja class="reading">{item.reading}</Ja>}
-        <div>
+        <div class="card-head">
           <CatTag item={item} />
+          <KnownToggle id={item.id} />
         </div>
         {item.review && <p class="caution">This entry is flagged for double-checking — treat it with some caution.</p>}
         {field('Meaning', item.meaning)}

@@ -25,6 +25,7 @@ test('review → persist → test → stats → backup round trip (mobile)', asy
   await page.locator('input.answer').press('Enter')
   await expect(page.locator('.badge')).toHaveText('Correct')
   await page.locator('.rate.r3').click()
+  await expect(page.locator('input.answer')).toBeVisible() // rating saved, next card shown
 
   // persistence after reload
   await page.reload()

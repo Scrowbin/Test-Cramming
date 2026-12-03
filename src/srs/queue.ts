@@ -39,8 +39,9 @@ export function buildQueue(
   const due: (QueueEntry & { due: number; score: number })[] = []
   const fresh: QueueEntry[] = []
   let nextDue: Date | null = null
+  const known = new Set(settings.known ?? [])
   for (const { q, item } of cat.questions) {
-    if (!inFilter(item.category)) continue
+    if (!inFilter(item.category) || known.has(item.id)) continue
     const c = cards[q.id]
     if (!c) {
       fresh.push({ q, item, isNew: true })

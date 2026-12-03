@@ -1,4 +1,4 @@
-import { isStarred, toggleStar } from '../state'
+import { isKnown, toggleKnown } from '../state'
 import type { ComponentChildren } from 'preact'
 import type { GradeResult, Item, Question } from '../types'
 import { CATEGORY_LABEL } from '../types'
@@ -42,19 +42,22 @@ export function GradeBadge({ g }: { g: GradeResult }) {
   return <div class={`badge kind-${g.kind}`}>{KIND_LABEL[g.kind]}</div>
 }
 
-export function Star({ id }: { id: string }) {
-  const on = isStarred(id)
+/** "I already know this": item is skipped in review and tests until unmarked. */
+export function KnownToggle({ id, onDone }: { id: string; onDone?: () => void }) {
+  const on = isKnown(id)
   return (
     <button
-      class={`star ${on ? 'on' : ''}`}
+      class={`known-btn ${on ? 'on' : ''}`}
       aria-pressed={on}
-      title={on ? 'Must-know (tap to unmark)' : 'Mark as must-know'}
-      onClick={(e) => {
+      title={on ? 'Marked as known: tap to study it again' : 'I already know this: stop showing it'}
+      onClick={async (e) => {
+        e.preventDefault()
         e.stopPropagation()
-        toggleStar(id)
+        await toggleKnown(id)
+        onDone?.()
       }}
     >
-      {on ? '★' : '☆'}
+      {on ? '✓ Known' : 'Know it'}
     </button>
   )
 }
@@ -65,6 +68,7 @@ export function CatTag({ item }: { item: Item }) {
       <span class={`tag cat-${item.category}`}>{CATEGORY_LABEL[item.category]}</span>
       <span class="tag">{item.level}</span>
       {item.personal && <span class="tag personal">mine</span>}
+      {isKnown(item.id) && <span class="tag known">known</span>}
       {item.review && <span class="tag caution" title="Flagged for double-checking">check</span>}
     </span>
   )

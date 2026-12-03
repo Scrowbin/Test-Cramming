@@ -47,22 +47,14 @@ function mcOptions(q: Question, item: Item): string[] | null {
   return shuffle([q.answer, ...opts.slice(0, 3)])
 }
 
-function starredPool() {
-  const ids = new Set(db.settings.starred ?? [])
-  return catalog.questions.filter((x) => ids.has(x.item.id))
-}
-
 function buildTest(cfg: TestConfig): Entry[] {
-  if (cfg.source === 'starred') {
-    // must-know check: every question of every starred item, no other filters
-    return shuffle(starredPool()).map(({ q, item }) => {
-      const wantMc = cfg.format === 'mc' || (cfg.format === 'mixed' && Math.random() < 0.5)
-      return { q, item, options: wantMc && !q.strict ? mcOptions(q, item) : null }
-    })
-  }
+  const known = new Set(db.settings.known ?? [])
   let pool = catalog.questions.filter(
     ({ q, item }) =>
-      cfg.categories.includes(item.category) && cfg.levels.includes(item.level) && (q.difficulty ?? 2) <= cfg.maxDifficulty,
+      !known.has(item.id) &&
+      cfg.categories.includes(item.category) &&
+      cfg.levels.includes(item.level) &&
+      (q.difficulty ?? 2) <= cfg.maxDifficulty,
   )
   if (cfg.source === 'weak') {
     const scores = weaknessScores(db.logs, db.cards)
@@ -117,7 +109,7 @@ export function Test() {
     const e = buildTest(c)
     setRunCfg(c)
     if (!e.length)
-      return alert(c.source === 'starred' ? 'Nothing starred yet. Tap ☆ on a card or item to mark it must-know.' : 'No questions match these settings.')
+      return alert('No questions match these settings.')
     setEntries(e)
     setAnswers(e.map(() => ''))
     setI(0)
@@ -167,28 +159,10 @@ export function Test() {
     if (phase === 'run') setTimeout(() => inputRef.current?.focus(), 0)
   }, [i, phase])
 
-  const nStarItems = (db.settings.starred ?? []).filter((id) => catalog.itemById.has(id)).length
-  const nStarQs = starredPool().length
-
   if (phase === 'setup')
     return (
       <div class="page">
         <h2>Test</h2>
-        <div class="card quick">
-          <h3>★ Must-know check</h3>
-          <p class="muted">
-            {nStarItems
-              ? `${nStarItems} starred item${nStarItems > 1 ? 's' : ''}, ${nStarQs} question${nStarQs > 1 ? 's' : ''}. Typed answers only, so you have to produce the word.`
-              : 'Nothing starred yet. Tap ☆ on any review card or item page to add it here.'}
-          </p>
-          <button
-            class="primary wide"
-            disabled={!nStarQs}
-            onClick={() => start({ ...cfg, source: 'starred', format: 'free', minutes: 0 })}
-          >
-            Start must-know check
-          </button>
-        </div>
         <p class="muted">
           Exam-style: no feedback until the end. Wrong answers are sent back into your review queue.
         </p>

@@ -125,6 +125,17 @@ export async function deletePersonal(id: string) {
   emit()
 }
 
+export async function toggleStar(itemId: string) {
+  const s = new Set(db.settings.starred ?? [])
+  if (s.has(itemId)) s.delete(itemId)
+  else s.add(itemId)
+  await saveSettings({ ...db.settings, starred: [...s] })
+}
+
+export function isStarred(itemId: string) {
+  return (db.settings.starred ?? []).includes(itemId)
+}
+
 export async function saveSettings(s: Settings) {
   db.settings = s
   await save(db, 'settings')

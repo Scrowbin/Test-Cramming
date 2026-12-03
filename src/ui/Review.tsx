@@ -5,7 +5,7 @@ import { grade, isCorrect, suggestRating } from '../grading/grade'
 import { fmtInterval, previewIntervals } from '../srs/scheduler'
 import type { Category, GradeResult } from '../types'
 import { CATEGORIES, CATEGORY_LABEL } from '../types'
-import { CatTag, Explanation, Sentence, onEnter } from './common'
+import { CatTag, Explanation, Sentence, Star, onEnter } from './common'
 
 const RATINGS = [
   { r: 1, label: 'Again' },
@@ -132,6 +132,7 @@ export function Review() {
           <div class="card-head">
             <CatTag item={current.item} />
             {current.isNew && <span class="tag new">new</span>}
+            <Star id={current.item.id} />
           </div>
           {!g && <Sentence text={current.q.sentence} />}
           {current.q.hint && !g && <p class="hint">{current.q.hint}</p>}

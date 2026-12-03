@@ -113,7 +113,7 @@ export interface TestConfig {
   levels: Level[]
   maxDifficulty: 1 | 2 | 3
   format: 'free' | 'mc' | 'mixed'
-  source: 'random' | 'weak'
+  source: 'random' | 'weak' | 'starred'
   minutes: number
 }
 
@@ -122,6 +122,8 @@ export interface Settings {
   examCap: boolean
   newPerDay: number
   desiredRetention: number
+  /** item ids marked must-know */
+  starred: string[]
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -129,4 +131,5 @@ export const DEFAULT_SETTINGS: Settings = {
   examCap: true,
   newPerDay: 60,
   desiredRetention: 0.9,
+  starred: ['c-sekinin-ou'],
 }

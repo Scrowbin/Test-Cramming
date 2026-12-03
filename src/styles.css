@@ -186,3 +186,20 @@ details.result[open] summary { margin-bottom: 8px; }
   main { padding-top: 20px; }
   .sentence { font-size: 1.45rem; }
 }
+
+/* must-know star */
+.star {
+  background: none;
+  border: none;
+  padding: 0 6px;
+  min-height: 0;
+  font-size: 1.4rem;
+  line-height: 1;
+  color: var(--muted, #888);
+  cursor: pointer;
+  margin-left: auto;
+}
+.star.on { color: #e0a800; }
+h2 .star { margin-left: 4px; vertical-align: middle; }
+.card.quick { border: 2px solid #e0a800; }
+.card.quick h3 { margin: 0 0 4px; }

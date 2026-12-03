@@ -1,3 +1,4 @@
+import { isStarred, toggleStar } from '../state'
 import type { ComponentChildren } from 'preact'
 import type { GradeResult, Item, Question } from '../types'
 import { CATEGORY_LABEL } from '../types'
@@ -39,6 +40,23 @@ const KIND_LABEL: Record<GradeResult['kind'], string> = {
 
 export function GradeBadge({ g }: { g: GradeResult }) {
   return <div class={`badge kind-${g.kind}`}>{KIND_LABEL[g.kind]}</div>
+}
+
+export function Star({ id }: { id: string }) {
+  const on = isStarred(id)
+  return (
+    <button
+      class={`star ${on ? 'on' : ''}`}
+      aria-pressed={on}
+      title={on ? 'Must-know (tap to unmark)' : 'Mark as must-know'}
+      onClick={(e) => {
+        e.stopPropagation()
+        toggleStar(id)
+      }}
+    >
+      {on ? '★' : '☆'}
+    </button>
+  )
 }
 
 export function CatTag({ item }: { item: Item }) {

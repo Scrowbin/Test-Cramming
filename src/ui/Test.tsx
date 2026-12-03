@@ -47,7 +47,19 @@ function mcOptions(q: Question, item: Item): string[] | null {
   return shuffle([q.answer, ...opts.slice(0, 3)])
 }
 
+function starredPool() {
+  const ids = new Set(db.settings.starred ?? [])
+  return catalog.questions.filter((x) => ids.has(x.item.id))
+}
+
 function buildTest(cfg: TestConfig): Entry[] {
+  if (cfg.source === 'starred') {
+    // must-know check: every question of every starred item, no other filters
+    return shuffle(starredPool()).map(({ q, item }) => {
+      const wantMc = cfg.format === 'mc' || (cfg.format === 'mixed' && Math.random() < 0.5)
+      return { q, item, options: wantMc && !q.strict ? mcOptions(q, item) : null }
+    })
+  }
   let pool = catalog.questions.filter(
     ({ q, item }) =>
       cfg.categories.includes(item.category) && cfg.levels.includes(item.level) && (q.difficulty ?? 2) <= cfg.maxDifficulty,
@@ -82,6 +94,7 @@ export function Test() {
     return weakStart ? { ...saved, source: 'weak' } : saved
   })
   const [phase, setPhase] = useState<'setup' | 'run' | 'done'>('setup')
+  const [runCfg, setRunCfg] = useState<TestConfig>(cfg)
   const [entries, setEntries] = useState<Entry[]>([])
   const [answers, setAnswers] = useState<string[]>([])
   const [i, setI] = useState(0)
@@ -98,14 +111,17 @@ export function Test() {
   const toggleLvl = (l: Level) =>
     upd({ levels: cfg.levels.includes(l) ? cfg.levels.filter((x) => x !== l) : [...cfg.levels, l] })
 
-  function start() {
-    localStorage.setItem('testCfg', JSON.stringify(cfg))
-    const e = buildTest(cfg)
-    if (!e.length) return alert('No questions match these settings.')
+  function start(override?: TestConfig) {
+    const c = override ?? cfg
+    if (!override) localStorage.setItem('testCfg', JSON.stringify(cfg))
+    const e = buildTest(c)
+    setRunCfg(c)
+    if (!e.length)
+      return alert(c.source === 'starred' ? 'Nothing starred yet. Tap ☆ on a card or item to mark it must-know.' : 'No questions match these settings.')
     setEntries(e)
     setAnswers(e.map(() => ''))
     setI(0)
-    setDeadline(cfg.minutes > 0 ? Date.now() + cfg.minutes * 60_000 : null)
+    setDeadline(c.minutes > 0 ? Date.now() + c.minutes * 60_000 : null)
     setPhase('run')
   }
 
@@ -125,7 +141,7 @@ export function Test() {
       return { q: e.q, item: e.item, given, grade: g, correct: isCorrect(g.kind) ?? false, mc: !!e.options, ts: now }
     })
     const correct = res.filter((r) => r.correct).length
-    const s = await recordTest(res, { id: String(now), ts: now, total: res.length, correct, config: cfg })
+    const s = await recordTest(res, { id: String(now), ts: now, total: res.length, correct, config: runCfg })
     // log entries got their own timestamps; look them up so self-judging can find them
     const tsByQ = new Map(db.logs.filter((l) => l.source === 'test' && l.ts >= now).map((l) => [l.qid, l.ts]))
     setResults(res.map((r) => ({ ...r, ts: tsByQ.get(r.q.id) ?? now })))
@@ -151,10 +167,28 @@ export function Test() {
     if (phase === 'run') setTimeout(() => inputRef.current?.focus(), 0)
   }, [i, phase])
 
+  const nStarItems = (db.settings.starred ?? []).filter((id) => catalog.itemById.has(id)).length
+  const nStarQs = starredPool().length
+
   if (phase === 'setup')
     return (
       <div class="page">
         <h2>Test</h2>
+        <div class="card quick">
+          <h3>★ Must-know check</h3>
+          <p class="muted">
+            {nStarItems
+              ? `${nStarItems} starred item${nStarItems > 1 ? 's' : ''}, ${nStarQs} question${nStarQs > 1 ? 's' : ''}. Typed answers only, so you have to produce the word.`
+              : 'Nothing starred yet. Tap ☆ on any review card or item page to add it here.'}
+          </p>
+          <button
+            class="primary wide"
+            disabled={!nStarQs}
+            onClick={() => start({ ...cfg, source: 'starred', format: 'free', minutes: 0 })}
+          >
+            Start must-know check
+          </button>
+        </div>
         <p class="muted">
           Exam-style: no feedback until the end. Wrong answers are sent back into your review queue.
         </p>
@@ -216,7 +250,7 @@ export function Test() {
               </button>
             ))}
           </div>
-          <button class="primary wide" onClick={start}>
+          <button class="primary wide" onClick={() => start()}>
             Start test
           </button>
         </div>

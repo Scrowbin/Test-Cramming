@@ -41,6 +41,35 @@
       "why": "責任を払う ✗ — 払う goes with 注意・敬意・犠牲."
      }
     ]
+   },
+   {
+    "id": "c-sekinin-ou-2",
+    "sentence": "会場内での盗難や事故につきましては、当方では一切の責任を（　　）かねます。",
+    "hint": "bear (responsibility) — stem form before かねる",
+    "answer": "負い",
+    "reading": "おい",
+    "explanation": "責任を負いかねます = 'we cannot accept responsibility': the fixed disclaimer phrase on notices and terms. 負う is about legal or formal liability, so it is the only natural verb here.",
+    "translation": "We cannot accept any responsibility for theft or accidents inside the venue.",
+    "distractors": [
+     "取り",
+     "持ち",
+     "払い"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "取り",
+      "why": "責任を取る = accept the consequences of your own failure (apologise, resign). A disclaimer about liability uses 負いかねます, never 取りかねます."
+     },
+     {
+      "answer": "持ち",
+      "why": "責任を持つ = take charge of something you're looking after. It doesn't express legal liability, and 持ちかねます isn't used in notices."
+     },
+     {
+      "answer": "払い",
+      "why": "責任を払う ✗. 払う goes with 注意・敬意・犠牲."
+     }
+    ]
    }
   ]
  },

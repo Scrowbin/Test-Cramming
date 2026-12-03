@@ -2,7 +2,7 @@ import { useState } from 'preact/hooks'
 import { catalog, db, deletePersonal, useApp } from '../state'
 import type { Category } from '../types'
 import { CATEGORIES, CATEGORY_LABEL } from '../types'
-import { CatTag, Ja, Sentence } from './common'
+import { CatTag, Ja, Sentence, Star } from './common'
 
 export function Browse() {
   useApp()
@@ -61,7 +61,7 @@ export function ItemDetail({ id }: { id: string }) {
     <div class="page">
       <div class="card">
         <h2>
-          <Ja>{item.title}</Ja>
+          <Ja>{item.title}</Ja> <Star id={item.id} />
         </h2>
         {item.reading && <Ja class="reading">{item.reading}</Ja>}
         <div>

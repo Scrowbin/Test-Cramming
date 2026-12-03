@@ -1,0 +1,1290 @@
+[
+ {
+  "id": "g-niyotte",
+  "category": "grammar",
+  "level": "N2",
+  "title": "によって / により / による（原因・手段・受身・違い）",
+  "meaning": "due to; by means of; by (an agent); depending on",
+  "formation": "N + によって / により ・ N + による + N",
+  "register": "Formal (により is the most formal)",
+  "nuance": "Cause of an often impersonal event; means; the author of a work; 'varies depending on'.",
+  "constraints": "As a cause, B is usually an objective event, not a personal feeling.",
+  "commonMistakes": "Using おかげで for a bad cause, or for an objective report.",
+  "compareWith": [
+   "g-okagesei",
+   "g-nitsuki",
+   "g-nioujite"
+  ],
+  "comparisonNotes": "によって = due to (neutral, formal), or depending on. おかげで = thanks to (good result). せいで = because of (blame). につき = due to (notices).",
+  "examples": [
+   {
+    "ja": "この絵はピカソによって描かれた。",
+    "en": "This picture was painted by Picasso."
+   },
+   {
+    "ja": "料金は地域によって異なります。",
+    "en": "Prices vary by region."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-niyotte-1",
+    "sentence": "昨夜の大雨（　　）、一部の電車が運転を見合わせている。",
+    "hint": "due to (formal report)",
+    "answer": "により",
+    "explanation": "Objective cause in a news report → により / によって.",
+    "translation": "Due to last night's heavy rain, some trains are suspended.",
+    "distractors": [
+     "のおかげで",
+     "に応じて",
+     "に対して"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "によって",
+      "note": "Same."
+     },
+     {
+      "answer": "で",
+      "note": "Plain."
+     },
+     {
+      "answer": "のため",
+      "note": "Formal 'because of'."
+     },
+     {
+      "answer": "につき",
+      "note": "Notice style: on a sign."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "のおかげで",
+      "why": "おかげ is for good results. It can only be ironic here.",
+      "itemId": "g-okagesei"
+     }
+    ]
+   },
+   {
+    "id": "g-niyotte-2",
+    "sentence": "考え方は人（　　）違う。",
+    "hint": "depending on",
+    "answer": "によって",
+    "explanation": "Variation: N によって違う.",
+    "translation": "Ways of thinking differ from person to person.",
+    "distractors": [
+     "に対して",
+     "に応じて",
+     "にとって"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "により",
+      "note": "Formal."
+     },
+     {
+      "answer": "それぞれ",
+      "note": "Rephrasing: 人それぞれ."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "に対して",
+      "why": "に対して = toward or against.",
+      "itemId": "g-nitaishite"
+     },
+     {
+      "answer": "に応じて",
+      "why": "に応じて = adjusting to (a request or level). It isn't 'varies by'.",
+      "itemId": "g-nioujite"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-okagesei",
+  "category": "grammar",
+  "level": "N2",
+  "title": "おかげで / せいで（おかげだ・せいだ）",
+  "meaning": "thanks to (good result) / because of (blame)",
+  "formation": "plain / N の + おかげで / せいで ・ 〜のは…のおかげだ / せいだ ・ せいか = perhaps because",
+  "register": "Neutral",
+  "nuance": "おかげ = gratitude for a good outcome (ironic when the outcome is bad). せい = blames A for a bad outcome.",
+  "constraints": "N + の: 先生のおかげ, 雨のせい.",
+  "commonMistakes": "Using おかげ for bad results unintentionally. That sounds sarcastic.",
+  "compareWith": [
+   "g-niyotte",
+   "g-bakarini"
+  ],
+  "comparisonNotes": "おかげで = good outcome (thanks). せいで = bad outcome (blame). せいか = maybe because. ばかりに = just because of A (regret).",
+  "examples": [
+   {
+    "ja": "君のおかげで助かったよ。",
+    "en": "Thanks to you, I was saved."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-okagesei-1",
+    "sentence": "先生が丁寧に指導してくださった（　　）、無事に合格できました。",
+    "hint": "thanks to (good outcome)",
+    "answer": "おかげで",
+    "explanation": "Good outcome + gratitude → おかげで.",
+    "translation": "Thanks to my teacher's careful guidance, I passed.",
+    "distractors": [
+     "せいで",
+     "ばかりに",
+     "くせに"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "ので",
+      "note": "Plain reason."
+     },
+     {
+      "answer": "から",
+      "note": "Plain reason."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "せいで",
+      "why": "せい blames A for a bad result. Passing is good.",
+      "itemId": "g-okagesei"
+     }
+    ]
+   },
+   {
+    "id": "g-okagesei-2",
+    "sentence": "寝不足の（　　）、仕事中にミスばかりしてしまった。",
+    "hint": "because of (blame)",
+    "answer": "せいで",
+    "explanation": "Bad outcome caused by A → せいで.",
+    "translation": "Because of lack of sleep, I kept making mistakes at work.",
+    "distractors": [
+     "ばかりに",
+     "くせに",
+     "わりに"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "せいか",
+      "note": "'Perhaps because of'."
+     },
+     {
+      "answer": "ために",
+      "note": "Neutral."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "おかげで",
+      "note": "Only works as sarcasm."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ばかりに",
+      "why": "ばかりに follows a plain clause (寝不足だったばかりに), not N + の.",
+      "itemId": "g-bakarini"
+     }
+    ]
+   },
+   {
+    "id": "g-okagesei-3",
+    "sentence": "最近体の調子がいいのは、毎朝ジョギングをしている（　　）だ。",
+    "hint": "it's thanks to…",
+    "answer": "おかげ",
+    "explanation": "〜のは…おかげだ: credits A for a good result.",
+    "translation": "The reason I've been feeling well lately is my morning jogging.",
+    "distractors": [
+     "せい",
+     "わけ",
+     "もの"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "ため",
+      "note": "Neutral."
+     },
+     {
+      "answer": "から",
+      "note": "Plain."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "せい",
+      "why": "Blame, but feeling well is good."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-nitsuki",
+  "category": "grammar",
+  "level": "N2",
+  "title": "につき",
+  "meaning": "(1) due to (notices) (2) per (一人につき)",
+  "formation": "N + につき",
+  "register": "Formal; notices, signs, official messages",
+  "nuance": "(1) A formal reason on signs: 工事中につき, 定休日につき. (2) A rate: one person, one item.",
+  "constraints": "Use (1) is almost only for notices.",
+  "commonMistakes": "Confusing it with について ('about').",
+  "compareWith": [
+   "g-niyotte"
+  ],
+  "comparisonNotes": "につき = due to (notices), or per. について = about. によって = due to (general formal).",
+  "examples": [
+   {
+    "ja": "工事中につき、通行止め。",
+    "en": "Road closed due to construction."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nitsuki-1",
+    "sentence": "本日は定休日（　　）、お休みさせていただきます。",
+    "hint": "due to (notice style)",
+    "answer": "につき",
+    "explanation": "A notice explaining the reason → につき.",
+    "translation": "We are closed today, as it is our regular holiday.",
+    "distractors": [
+     "について",
+     "に対して",
+     "にとって"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "のため",
+      "note": "Formal 'because'."
+     },
+     {
+      "answer": "ですので",
+      "note": "Polite."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "について",
+      "why": "について = about. 'About regular holiday' makes no sense.",
+      "itemId": "g-nitsuite"
+     },
+     {
+      "answer": "によって",
+      "why": "によって isn't used with 定休日 on notices.",
+      "itemId": "g-niyotte"
+     }
+    ]
+   },
+   {
+    "id": "g-nitsuki-2",
+    "sentence": "参加費は一人（　　）三千円です。",
+    "hint": "per person",
+    "answer": "につき",
+    "explanation": "Rate: 一人につき.",
+    "translation": "The fee is 3,000 yen per person.",
+    "distractors": [
+     "について",
+     "に対して",
+     "として"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "あたり",
+      "note": "Same."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "について",
+      "why": "について = about."
+     },
+     {
+      "answer": "に対して",
+      "why": "に対して = toward. Unnatural here.",
+      "itemId": "g-nitaishite"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-kotodashi",
+  "category": "grammar",
+  "level": "N2",
+  "title": "ことだし",
+  "meaning": "since (one of the reasons), so let's…",
+  "formation": "plain (なA・N: な / である) + ことだし",
+  "register": "Conversational",
+  "nuance": "Gives one reason among others, usually followed by a decision or suggestion.",
+  "constraints": "B is a suggestion, decision or intention.",
+  "commonMistakes": "Using ものだから, which is an excuse and can't lead to a suggestion.",
+  "compareWith": [
+   "g-monodakara",
+   "g-nokotodakara",
+   "g-karaniha"
+  ],
+  "comparisonNotes": "ことだし = since (casual), so let's. ものだから = because (personal excuse). からには = since (so I must, strong resolve). のことだから = knowing that person (inference).",
+  "examples": [
+   {
+    "ja": "みんなそろったことだし、始めましょうか。",
+    "en": "Since everyone's here, shall we start?"
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-kotodashi-1",
+    "sentence": "雨もやんだ（　　）、そろそろ出かけようか。",
+    "hint": "since…, let's",
+    "answer": "ことだし",
+    "explanation": "Casual reason → suggestion.",
+    "translation": "The rain's stopped, so shall we head out?",
+    "distractors": [
+     "ものだから",
+     "からには",
+     "ばかりに"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "し",
+      "note": "Plain."
+     },
+     {
+      "answer": "から",
+      "note": "Plain."
+     },
+     {
+      "answer": "ので",
+      "note": "Plain."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ものだから",
+      "why": "ものだから is an excuse. It can't be followed by a suggestion (〜よう).",
+      "itemId": "g-monodakara"
+     },
+     {
+      "answer": "からには",
+      "why": "からには = since (therefore I must). Too strong for a casual suggestion.",
+      "itemId": "g-karaniha"
+     }
+    ]
+   },
+   {
+    "id": "g-kotodashi-2",
+    "sentence": "仕事も一段落した（　　）、今日は早めに帰ろう。",
+    "hint": "since…, I'll",
+    "answer": "ことだし",
+    "explanation": "Reason → decision.",
+    "translation": "Work has settled down, so I'll go home early today.",
+    "distractors": [
+     "ものだから",
+     "以上は",
+     "だけに"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "し",
+      "note": "Plain."
+     },
+     {
+      "answer": "から",
+      "note": "Plain."
+     },
+     {
+      "answer": "ので",
+      "note": "Plain."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ものだから",
+      "why": "Excuse form. Doesn't lead to 〜よう.",
+      "itemId": "g-monodakara"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-nokotodakara",
+  "category": "grammar",
+  "level": "N2",
+  "title": "（人）のことだから",
+  "meaning": "knowing (him/her), (I'm sure)…",
+  "formation": "N (person or organization) + のことだから + guess (きっと〜だろう・に違いない)",
+  "register": "Neutral",
+  "nuance": "An inference based on what you know about that person's character.",
+  "constraints": "A is a person or group that both speakers know. B is a guess.",
+  "commonMistakes": "Using ことだし, which follows a situation, not a person.",
+  "compareWith": [
+   "g-kotodashi",
+   "g-dakeni"
+  ],
+  "comparisonNotes": "Nのことだから = knowing N (inference about character). ことだし = since (situation) → suggestion. だけに = as you'd expect from A.",
+  "examples": [
+   {
+    "ja": "あの人のことだから、また遅れてくるよ。",
+    "en": "Knowing him, he'll be late again."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nokotodakara-1",
+    "sentence": "時間に正確な田中さん（　　）、きっと時間どおりに来るだろう。",
+    "hint": "knowing Tanaka",
+    "answer": "のことだから",
+    "explanation": "Person + のことだから + guess.",
+    "translation": "Knowing how punctual Tanaka is, he'll surely arrive on time.",
+    "distractors": [
+     "ことだし",
+     "にとって",
+     "にしては"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "だから",
+      "note": "Plain."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ことだし",
+      "why": "ことだし follows a situation (clause), not a person, and leads to a suggestion.",
+      "itemId": "g-kotodashi"
+     },
+     {
+      "answer": "にとって",
+      "why": "にとって = for someone (value).",
+      "itemId": "g-nitotte"
+     }
+    ]
+   },
+   {
+    "id": "g-nokotodakara-2",
+    "sentence": "心配性の母（　　）、今ごろ何度も電話をかけてきているはずだ。",
+    "hint": "knowing my mother",
+    "answer": "のことだから",
+    "explanation": "Inference from her character.",
+    "translation": "Knowing what a worrier my mother is, she's probably calling again and again right now.",
+    "distractors": [
+     "にしては",
+     "として",
+     "ことだし"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "だから",
+      "note": "Plain."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "にしては",
+      "why": "にしては = considering (an unexpected result).",
+      "itemId": "g-nishiteha"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-nishitara",
+  "category": "grammar",
+  "level": "N2",
+  "title": "にしたら / にすれば / にしてみれば",
+  "meaning": "from X's point of view",
+  "formation": "N (person) + にしたら / にすれば / にしてみれば",
+  "register": "Neutral",
+  "nuance": "Imagines how things look to someone other than the speaker (empathy).",
+  "constraints": "A is a person or group. B is that person's likely feeling or view.",
+  "commonMistakes": "Using として, which means 'in the role of'.",
+  "compareWith": [
+   "g-nitotte",
+   "g-toshite"
+  ],
+  "comparisonNotes": "にしてみれば = in X's shoes (feelings). にとって = for X (importance or value; neutral). として = in the capacity of.",
+  "examples": [
+   {
+    "ja": "子どもにしてみれば、引っ越しは大きな出来事だ。",
+    "en": "For a child, moving house is a big event."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nishitara-1",
+    "sentence": "親は良かれと思って言ったのだろうが、子ども（　　）余計なお世話だったのだろう。",
+    "hint": "from the child's point of view",
+    "answer": "にしてみれば",
+    "explanation": "Empathizing with another person's view.",
+    "translation": "The parents meant well, but to the child it was probably unwanted meddling.",
+    "distractors": [
+     "として",
+     "に対して",
+     "について"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "にしたら",
+      "note": "Same."
+     },
+     {
+      "answer": "にすれば",
+      "note": "Same."
+     },
+     {
+      "answer": "にとっては",
+      "note": "More neutral, also natural."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "として",
+      "why": "として = in the role of.",
+      "itemId": "g-toshite"
+     },
+     {
+      "answer": "に対して",
+      "why": "に対して = toward.",
+      "itemId": "g-nitaishite"
+     }
+    ]
+   },
+   {
+    "id": "g-nishitara-2",
+    "sentence": "社長にとっては小さな問題でも、現場の社員（　　）大きな負担だ。",
+    "hint": "from the staff's point of view",
+    "answer": "にすれば",
+    "explanation": "Another person's perspective → にすれば.",
+    "translation": "It may be a small issue for the president, but for the staff on the ground it's a heavy burden.",
+    "distractors": [
+     "として",
+     "をめぐって",
+     "に関して"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "にしたら",
+      "note": "Same."
+     },
+     {
+      "answer": "にしてみれば",
+      "note": "Same."
+     },
+     {
+      "answer": "にとっては",
+      "note": "Same."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "として",
+      "why": "Role, not perspective.",
+      "itemId": "g-toshite"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-yara",
+  "category": "grammar",
+  "level": "N2",
+  "title": "やら〜やら",
+  "meaning": "and… and… (what with A and B)",
+  "formation": "N / V plain / A + やら + … + やら",
+  "register": "Neutral; often hectic",
+  "nuance": "Lists things in a messy pile, often with a sense of being overwhelmed.",
+  "constraints": "Lists real events or feelings.",
+  "commonMistakes": "Using it for 'whether A or B'.",
+  "compareWith": [
+   "g-toiuka",
+   "g-toitta",
+   "g-nishiro-pair"
+  ],
+  "comparisonNotes": "やら〜やら = what with A and B (chaotic). AにしろBにしろ = whichever. といった = such as.",
+  "examples": [
+   {
+    "ja": "泣くやら笑うやら、大騒ぎだった。",
+    "en": "What with the crying and laughing, it was a commotion."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-yara-1",
+    "sentence": "引っ越しの準備で、荷物を詰める（　　）書類を出すやら、毎日大忙しだ。",
+    "hint": "what with…",
+    "answer": "やら",
+    "explanation": "Hectic list: AやらBやら.",
+    "translation": "What with packing and submitting paperwork for the move, I'm swamped every day.",
+    "distractors": [
+     "にしろ",
+     "というか",
+     "からして"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "だの",
+      "note": "Casual, slightly complaining."
+     },
+     {
+      "answer": "とか",
+      "note": "Casual."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "にしろ",
+      "why": "にしろ〜にしろ = whichever. Doesn't fit a list of chores.",
+      "itemId": "g-nishiro-pair"
+     }
+    ]
+   },
+   {
+    "id": "g-yara-2",
+    "sentence": "合格の知らせを聞いて、うれしい（　　）恥ずかしいやらで、泣いてしまった。",
+    "hint": "mixed feelings",
+    "answer": "やら",
+    "explanation": "AやらBやら for mixed feelings.",
+    "translation": "When I heard I'd passed, I was so happy and embarrassed that I cried.",
+    "distractors": [
+     "というか",
+     "にせよ",
+     "ものの"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "というか",
+      "why": "Mixing forms. And というか searches for one label, not a pile of feelings.",
+      "itemId": "g-toiuka"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-toiuka",
+  "category": "grammar",
+  "level": "N2",
+  "title": "というか〜というか",
+  "meaning": "(it's) A, or rather B (hard to find the right word)",
+  "formation": "N / A + というか + N / A + というか",
+  "register": "Spoken",
+  "nuance": "The speaker searches for a description and offers two impressions of one thing.",
+  "constraints": "The two terms describe the same thing.",
+  "commonMistakes": "Using やら, which lists separate events.",
+  "compareWith": [
+   "g-yara"
+  ],
+  "comparisonNotes": "AというかBというか = it's like A, or B (searching for words). AやらBやら = A and B both happening (hectic).",
+  "examples": [
+   {
+    "ja": "彼女は大胆というか、怖いもの知らずだ。",
+    "en": "She's bold, or rather fearless."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-toiuka-1",
+    "sentence": "彼の行動は、大胆（　　）無謀というか、とても真似できない。",
+    "hint": "A, or rather B",
+    "answer": "というか",
+    "explanation": "Searching for the right description.",
+    "translation": "His actions are bold, or maybe reckless. I could never copy them.",
+    "distractors": [
+     "やら",
+     "にしろ",
+     "として"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "やら",
+      "why": "やら lists separate events, not alternative labels for one impression.",
+      "itemId": "g-yara"
+     },
+     {
+      "answer": "にしろ",
+      "why": "にしろ〜にしろ = whichever.",
+      "itemId": "g-nishiro-pair"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-toitta",
+  "category": "grammar",
+  "level": "N2",
+  "title": "といった",
+  "meaning": "such as (examples of a category)",
+  "formation": "N、N + といった + N (category)",
+  "register": "Neutral–written",
+  "nuance": "Gives examples, then names the category they belong to.",
+  "constraints": "Followed by a noun.",
+  "commonMistakes": "Using という after a list with や.",
+  "compareWith": [
+   "g-wohajime",
+   "g-yara"
+  ],
+  "comparisonNotes": "AやBといったC = C such as A and B. をはじめ = starting with A (and many others).",
+  "examples": [
+   {
+    "ja": "寿司や天ぷらといった日本料理",
+    "en": "Japanese food such as sushi and tempura"
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-toitta-1",
+    "sentence": "この教室では、書道や茶道（　　）日本の伝統文化を体験できる。",
+    "hint": "such as",
+    "answer": "といった",
+    "explanation": "Examples + といった + category.",
+    "translation": "In this class you can experience Japanese traditional culture such as calligraphy and tea ceremony.",
+    "distractors": [
+     "というか",
+     "からして",
+     "にとって"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "などの",
+      "note": "Same."
+     },
+     {
+      "answer": "のような",
+      "note": "Same."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "というか",
+      "why": "Searching for one label.",
+      "itemId": "g-toiuka"
+     },
+     {
+      "answer": "やら",
+      "why": "やら needs repetition and lists events.",
+      "itemId": "g-yara"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-gurai",
+  "category": "grammar",
+  "level": "N2",
+  "title": "ぐらい / くらい（軽視・程度）",
+  "meaning": "(1) at least / something as small as (2) to the extent that",
+  "formation": "plain / N + ぐらい・くらい",
+  "register": "Neutral",
+  "nuance": "(1) Belittling: 'something as small as A'. (2) Extent: so much that.",
+  "constraints": "In use (1), B often says that A is the minimum (自分でやりなさい).",
+  "commonMistakes": "Using さえ for the minimum command.",
+  "compareWith": [
+   "g-nado",
+   "g-sae"
+  ],
+  "comparisonNotes": "ぐらい = at least this small thing. など / なんか = belittle or humble. さえ = even (extreme example).",
+  "examples": [
+   {
+    "ja": "挨拶ぐらいしなさい。",
+    "en": "At least say hello."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-gurai-1",
+    "sentence": "自分の部屋（　　）、自分で掃除しなさい。",
+    "hint": "at least (something this small)",
+    "answer": "ぐらい",
+    "explanation": "Belittling the task.",
+    "translation": "At least clean your own room yourself.",
+    "distractors": [
+     "さえ",
+     "ほど",
+     "こそ"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "くらい",
+      "note": "Same."
+     },
+     {
+      "answer": "ぐらいは",
+      "note": "Same."
+     },
+     {
+      "answer": "くらいは",
+      "note": "Same."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "さえ",
+      "why": "さえ = even (an extreme case). Unnatural with this command.",
+      "itemId": "g-sae"
+     },
+     {
+      "answer": "ほど",
+      "why": "ほど compares extent. It can't be the object here."
+     }
+    ]
+   },
+   {
+    "id": "g-gurai-2",
+    "sentence": "立っていられない（　　）、足が痛かった。",
+    "hint": "to the extent that",
+    "answer": "ぐらい",
+    "explanation": "Extent: so much that I couldn't stand.",
+    "translation": "My legs hurt so much I couldn't stand.",
+    "distractors": [
+     "ばかり",
+     "さえ",
+     "まで"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "くらい",
+      "note": "Same."
+     },
+     {
+      "answer": "ほど",
+      "note": "Same."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ばかり",
+      "why": "ばかり = only."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-nado",
+  "category": "grammar",
+  "level": "N2",
+  "title": "など / なんか / なんて（軽視・謙遜・驚き）",
+  "meaning": "things like X (humility, contempt, surprise)",
+  "formation": "N / plain + など / なんか / なんて",
+  "register": "なんか / なんて are casual",
+  "nuance": "Lowers the value of X: humility about oneself, contempt for others, or surprise (〜なんて!).",
+  "constraints": "なんて can follow a clause. なんか mostly follows nouns.",
+  "commonMistakes": "Using なんか after a verb clause.",
+  "compareWith": [
+   "g-gurai",
+   "g-toha"
+  ],
+  "comparisonNotes": "なんか = belittle a noun. なんて = belittle, or surprise at a clause. とは = written surprise.",
+  "examples": [
+   {
+    "ja": "私なんかまだまだです。",
+    "en": "Someone like me still has a long way to go."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nado-1",
+    "sentence": "私（　　）にこんな大役が務まるでしょうか。",
+    "hint": "someone like me (humble)",
+    "answer": "なんか",
+    "explanation": "Humble self-reference: 私なんか.",
+    "translation": "Could someone like me really handle such an important role?",
+    "distractors": [
+     "ぐらい",
+     "さえ",
+     "こそ"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "など",
+      "note": "More polite."
+     },
+     {
+      "answer": "なんかに",
+      "note": "The particle is already in the sentence, but acceptable."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ぐらい",
+      "why": "'At least me' makes no sense.",
+      "itemId": "g-gurai"
+     },
+     {
+      "answer": "さえ",
+      "why": "さえ = even.",
+      "itemId": "g-sae"
+     }
+    ]
+   },
+   {
+    "id": "g-nado-2",
+    "sentence": "彼があんなひどいことを言う（　　）、信じられない。",
+    "hint": "that… (surprise)",
+    "answer": "なんて",
+    "explanation": "Surprise at a clause → なんて.",
+    "translation": "I can't believe he said such a terrible thing.",
+    "distractors": [
+     "なんか",
+     "くらい",
+     "からして"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "とは",
+      "note": "Written."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "なんか",
+      "why": "なんか doesn't follow a verb clause like this."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-made",
+  "category": "grammar",
+  "level": "N2",
+  "title": "までして / てまで",
+  "meaning": "even going so far as to (an extreme)",
+  "formation": "N + までして ・ Vて + まで",
+  "register": "Neutral",
+  "nuance": "The speaker sees the extreme action as too much (criticism) or as admirable.",
+  "constraints": "Often followed by 〜必要はない / 〜たくない (criticism) or praise.",
+  "commonMistakes": "Using てでも, which expresses willingness to do whatever it takes.",
+  "compareWith": [
+   "g-tedemo",
+   "g-sae"
+  ],
+  "comparisonNotes": "てまで = went as far as doing an extreme thing (judging it). てでも = even if I have to (strong will). さえ = even.",
+  "examples": [
+   {
+    "ja": "借金をしてまで旅行に行きたくない。",
+    "en": "I don't want to travel badly enough to borrow money."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-made-1",
+    "sentence": "借金（　　）高い車を買う必要はないと思う。",
+    "hint": "going so far as to (borrow)",
+    "answer": "までして",
+    "explanation": "N + までして + criticism.",
+    "translation": "I don't think you need to go so far as borrowing money to buy an expensive car.",
+    "distractors": [
+     "さえ",
+     "ぐらい",
+     "として"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "をしてまで",
+      "note": "Same."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "さえ",
+      "why": "借金さえ… is broken here.",
+      "itemId": "g-sae"
+     }
+    ]
+   },
+   {
+    "id": "g-made-2",
+    "sentence": "彼は睡眠時間を削って（　　）、試験勉強を続けた。",
+    "hint": "even cutting sleep",
+    "answer": "まで",
+    "explanation": "Vて + まで: an extreme effort.",
+    "translation": "He kept studying for the exam, even cutting into his sleep.",
+    "distractors": [
+     "から",
+     "ばかり",
+     "きり"
+    ],
+    "difficulty": 2,
+    "nuance": [
+     {
+      "answer": "でも",
+      "note": "てでも stresses willingness ('was ready to even…'). Possible."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "から",
+      "why": "から = after. That loses the 'extreme' meaning."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-toshitenai",
+  "category": "grammar",
+  "level": "N2",
+  "title": "（一人・一つ）として〜ない",
+  "meaning": "not even one; none at all",
+  "formation": "一 + counter + として + negative ・ 何一つとして〜ない",
+  "register": "Written, emphatic",
+  "nuance": "Total negation.",
+  "constraints": "Must end with a negative.",
+  "commonMistakes": "Using だけ or さえ with a counter.",
+  "compareWith": [
+   "g-sae"
+  ],
+  "comparisonNotes": "一人として〜ない = not a single person. 一人も〜ない = plain version.",
+  "examples": [
+   {
+    "ja": "同じ日は一日としてない。",
+    "en": "No two days are the same."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-toshitenai-1",
+    "sentence": "会議では、反対意見を言う人は一人（　　）いなかった。",
+    "hint": "not a single person",
+    "answer": "として",
+    "explanation": "一人 + として + negative.",
+    "translation": "At the meeting, not one person spoke against it.",
+    "distractors": [
+     "だけ",
+     "さえ",
+     "ばかり"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "も",
+      "note": "Plain."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "だけ",
+      "why": "一人だけいなかった = only one person was absent. Wrong meaning."
+     },
+     {
+      "answer": "さえ",
+      "why": "一人さえ is unnatural.",
+      "itemId": "g-sae"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-tedemo",
+  "category": "grammar",
+  "level": "N2",
+  "title": "てでも",
+  "meaning": "even if I have to (do something extreme): strong will",
+  "formation": "Vて + でも + volition / desire (〜たい・つもりだ・〜よう)",
+  "register": "Neutral",
+  "nuance": "The speaker is determined to do B even at the cost of an extreme action A.",
+  "constraints": "B expresses will, desire or obligation.",
+  "commonMistakes": "Using てまで for will. てまで usually judges an extreme action.",
+  "compareWith": [
+   "g-made",
+   "g-toshitemo"
+  ],
+  "comparisonNotes": "てでも = whatever it takes. てまで = going so far as (often criticism). ても = even if.",
+  "examples": [
+   {
+    "ja": "借金してでも、この店を続けたい。",
+    "en": "I want to keep this shop going, even if I have to borrow money."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-tedemo-1",
+    "sentence": "会社を休んで（　　）、その講演会には行きたい。",
+    "hint": "even if I have to take a day off",
+    "answer": "でも",
+    "explanation": "Vて + でも + desire = determination.",
+    "translation": "I want to go to that lecture, even if I have to take a day off work.",
+    "distractors": [
+     "まで",
+     "から",
+     "ばかり"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "まで",
+      "why": "てまで + desire is unnatural. てまで usually criticizes (休んでまで行く必要はない).",
+      "itemId": "g-made"
+     },
+     {
+      "answer": "から",
+      "why": "'After taking a day off' loses the determination."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-sae",
+  "category": "grammar",
+  "level": "N2",
+  "title": "さえ / でさえ",
+  "meaning": "even (an extreme or basic example)",
+  "formation": "N (+ particle) + さえ ・ N + でさえ",
+  "register": "Neutral–written",
+  "nuance": "Picks an extreme example: if even this, then the rest goes without saying.",
+  "constraints": "Often with a negative or a surprising fact.",
+  "commonMistakes": "Using こそ (emphasis) or しか (only).",
+  "compareWith": [
+   "g-sae-ba",
+   "g-gurai",
+   "g-made"
+  ],
+  "comparisonNotes": "さえ = even. すら = same, more written. さえ〜ば = as long as. こそ = precisely.",
+  "examples": [
+   {
+    "ja": "子どもでさえ知っている。",
+    "en": "Even children know that."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-sae-1",
+    "sentence": "専門家で（　　）、この問題を解くのは難しい。",
+    "hint": "even experts",
+    "answer": "さえ",
+    "explanation": "Extreme example → even.",
+    "translation": "Even for experts, this problem is hard to solve.",
+    "distractors": [
+     "こそ",
+     "ばかり",
+     "なら"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "すら",
+      "note": "Same, written."
+     },
+     {
+      "answer": "も",
+      "note": "Plain."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "こそ",
+      "why": "こそ = precisely. The logic is wrong."
+     }
+    ]
+   },
+   {
+    "id": "g-sae-2",
+    "sentence": "忙しくて、昼ご飯を食べる時間（　　）ない。",
+    "hint": "not even",
+    "answer": "さえ",
+    "explanation": "Basic example + negative.",
+    "translation": "I'm so busy I don't even have time for lunch.",
+    "distractors": [
+     "しか",
+     "こそ",
+     "ばかり"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "すら",
+      "note": "Same."
+     },
+     {
+      "answer": "も",
+      "note": "Plain."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "しか",
+      "why": "時間しかない = only have time. That's the opposite."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ }
+]

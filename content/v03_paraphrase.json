@@ -1,0 +1,972 @@
+[
+ {
+  "id": "s-adverbs",
+  "category": "confusable",
+  "level": "N2",
+  "title": "言い換え：副詞（案の定・恐らく・いずれ・再三…）",
+  "meaning": "paraphrase pairs: adverbs",
+  "nuance": "Exam paraphrase section: pick the word closest in meaning. Here you recall the harder word from its everyday synonym (given in the hint).",
+  "compareWith": [],
+  "comparisonNotes": "Learn each pair both ways.",
+  "questions": [
+   {
+    "id": "s-adverbs-1",
+    "sentence": "雨が降るかもしれないと思っていたら、（　　）午後から降り出した。",
+    "hint": "≈ やはり / 思ったとおり",
+    "answer": "案の定",
+    "reading": "あんのじょう",
+    "explanation": "案の定 = just as expected.",
+    "translation": "I thought it might rain, and sure enough it started in the afternoon.",
+    "distractors": [
+     "あいにく",
+     "せいぜい",
+     "いずれ"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "やはり",
+      "note": "Synonym."
+     },
+     {
+      "answer": "やっぱり",
+      "note": "Synonym."
+     },
+     {
+      "answer": "思ったとおり",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-adverbs-2",
+    "sentence": "あの先輩は親切だから、（　　）相談に乗ってくれるだろう。",
+    "hint": "≈ 多分",
+    "answer": "恐らく",
+    "reading": "おそらく",
+    "explanation": "恐らく〜だろう = probably.",
+    "translation": "She's kind, so she'll probably give me advice.",
+    "distractors": [
+     "案の定",
+     "再三",
+     "せいぜい"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "多分",
+      "note": "Synonym."
+     },
+     {
+      "answer": "きっと",
+      "note": "Close."
+     }
+    ]
+   },
+   {
+    "id": "s-adverbs-3",
+    "sentence": "今は分からなくても、（　　）君にも分かる日が来るよ。",
+    "hint": "≈ そのうち",
+    "answer": "いずれ",
+    "explanation": "いずれ = sooner or later.",
+    "translation": "You may not get it now, but one day you will.",
+    "distractors": [
+     "再三",
+     "既に",
+     "若干"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "そのうち",
+      "note": "Synonym."
+     },
+     {
+      "answer": "いつか",
+      "note": "Close."
+     }
+    ]
+   },
+   {
+    "id": "s-adverbs-4",
+    "sentence": "（　　）注意したのに、彼は態度を改めなかった。",
+    "hint": "≈ 何度も",
+    "answer": "再三",
+    "reading": "さいさん",
+    "explanation": "再三 = again and again.",
+    "translation": "I warned him repeatedly, but he didn't change his attitude.",
+    "distractors": [
+     "若干",
+     "いずれ",
+     "せいぜい"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "何度も",
+      "note": "Synonym."
+     },
+     {
+      "answer": "たびたび",
+      "note": "Close."
+     }
+    ]
+   },
+   {
+    "id": "s-adverbs-5",
+    "sentence": "子どものころ、（　　）祖父の家に泊まりに行った。",
+    "hint": "≈ たびたび / よく",
+    "answer": "しばしば",
+    "explanation": "しばしば = often.",
+    "translation": "As a child I often stayed at my grandfather's.",
+    "distractors": [
+     "めったに",
+     "まれに",
+     "せいぜい"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "たびたび",
+      "note": "Synonym."
+     },
+     {
+      "answer": "よく",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-adverbs-6",
+    "sentence": "（　　）電車が参ります。白線の内側までお下がりください。",
+    "hint": "≈ もうすぐ",
+    "answer": "間もなく",
+    "reading": "まもなく",
+    "explanation": "間もなく = shortly.",
+    "translation": "A train will arrive shortly. Please stand behind the white line.",
+    "distractors": [
+     "既に",
+     "いずれ",
+     "再三"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "まもなく",
+      "note": "Kana."
+     },
+     {
+      "answer": "もうすぐ",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-adverbs-7",
+    "sentence": "会場に着いたときには、会議は（　　）始まっていた。",
+    "hint": "≈ もう",
+    "answer": "既に",
+    "reading": "すでに",
+    "explanation": "既に = already.",
+    "translation": "By the time I arrived, the meeting had already started.",
+    "distractors": [
+     "間もなく",
+     "いずれ",
+     "若干"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "もう",
+      "note": "Synonym."
+     },
+     {
+      "answer": "とっくに",
+      "note": "Stronger."
+     }
+    ]
+   },
+   {
+    "id": "s-adverbs-8",
+    "sentence": "この仕事を終えるには、（　　）時間がかかりそうだ。",
+    "hint": "≈ かなり",
+    "answer": "相当",
+    "reading": "そうとう",
+    "explanation": "相当 = considerably.",
+    "translation": "This job looks like it'll take quite a while.",
+    "distractors": [
+     "若干",
+     "せいぜい",
+     "やや"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "かなり",
+      "note": "Synonym."
+     },
+     {
+      "answer": "随分",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-adverbs-9",
+    "sentence": "参加者の数は、去年より（　　）減った。",
+    "hint": "≈ 少し",
+    "answer": "若干",
+    "reading": "じゃっかん",
+    "explanation": "若干 = slightly.",
+    "translation": "Participant numbers fell slightly from last year.",
+    "distractors": [
+     "相当",
+     "一段と",
+     "再三"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "少し",
+      "note": "Synonym."
+     },
+     {
+      "answer": "やや",
+      "note": "Synonym."
+     },
+     {
+      "answer": "いくぶん",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-adverbs-10",
+    "sentence": "台風が近づき、風が（　　）強くなった。",
+    "hint": "≈ 一層 / 更に",
+    "answer": "一段と",
+    "reading": "いちだんと",
+    "explanation": "一段と = even more.",
+    "translation": "As the typhoon approached, the wind grew even stronger.",
+    "distractors": [
+     "若干",
+     "せいぜい",
+     "既に"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "一層",
+      "note": "Synonym."
+     },
+     {
+      "answer": "更に",
+      "note": "Synonym."
+     },
+     {
+      "answer": "ますます",
+      "note": "Close."
+     }
+    ]
+   },
+   {
+    "id": "s-adverbs-11",
+    "sentence": "旅行に使えるお金は、（　　）三万円ぐらいだ。",
+    "hint": "≈ 多くても",
+    "answer": "せいぜい",
+    "explanation": "せいぜい = at most.",
+    "translation": "I can spend 30,000 yen on the trip at most.",
+    "distractors": [
+     "少なくとも",
+     "再三",
+     "相当"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "多くても",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-adverbs-12",
+    "sentence": "友達の秘密を（　　）話してしまった。",
+    "hint": "≈ つい / 思わず",
+    "answer": "うっかり",
+    "explanation": "うっかり = carelessly, without meaning to.",
+    "translation": "I carelessly let my friend's secret slip.",
+    "distractors": [
+     "わざと",
+     "あえて",
+     "せいぜい"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "つい",
+      "note": "Synonym."
+     },
+     {
+      "answer": "思わず",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-adverbs-13",
+    "sentence": "嫌がる弟を（　　）病院に連れていった。",
+    "hint": "≈ 強引に",
+    "answer": "無理やり",
+    "reading": "むりやり",
+    "explanation": "無理やり = by force.",
+    "translation": "I dragged my unwilling brother to the hospital.",
+    "distractors": [
+     "順調に",
+     "うっかり",
+     "案の定"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "強引に",
+      "note": "Synonym."
+     },
+     {
+      "answer": "無理に",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-adverbs-14",
+    "sentence": "工事は（　　）進んでいて、予定どおり終わりそうだ。",
+    "hint": "≈ スムーズに",
+    "answer": "順調に",
+    "reading": "じゅんちょうに",
+    "explanation": "順調に = smoothly.",
+    "translation": "The work is going smoothly and should finish on schedule.",
+    "distractors": [
+     "強引に",
+     "うっかり",
+     "若干"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "スムーズに",
+      "note": "Synonym."
+     },
+     {
+      "answer": "問題なく",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-adverbs-15",
+    "sentence": "会場には（　　）百人の観客が集まった。",
+    "hint": "≈ 約",
+    "answer": "およそ",
+    "explanation": "およそ = approximately.",
+    "translation": "About a hundred spectators gathered.",
+    "distractors": [
+     "せいぜい",
+     "再三",
+     "既に"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "約",
+      "note": "Synonym."
+     },
+     {
+      "answer": "大体",
+      "note": "Synonym."
+     },
+     {
+      "answer": "ほぼ",
+      "note": "Close."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "s-adjectives",
+  "category": "confusable",
+  "level": "N2",
+  "title": "言い換え：形容詞（あいまい・見事・みっともない…）",
+  "meaning": "paraphrase pairs: adjectives",
+  "nuance": "Exam paraphrase section: pick the word closest in meaning. Here you recall the harder word from its everyday synonym (given in the hint).",
+  "compareWith": [],
+  "comparisonNotes": "Learn each pair both ways.",
+  "questions": [
+   {
+    "id": "s-adjectives-1",
+    "sentence": "子どものころのことなので、記憶が（　　）だ。",
+    "hint": "≈ はっきりしない",
+    "answer": "あいまい",
+    "explanation": "あいまい = vague.",
+    "translation": "It was when I was little, so my memory is hazy.",
+    "distractors": [
+     "見事",
+     "厄介",
+     "まれ"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "曖昧",
+      "note": "Kanji."
+     },
+     {
+      "answer": "不確か",
+      "note": "Close."
+     }
+    ]
+   },
+   {
+    "id": "s-adjectives-2",
+    "sentence": "彼女の演奏は本当に（　　）だった。",
+    "hint": "≈ すばらしい",
+    "answer": "見事",
+    "reading": "みごと",
+    "explanation": "見事 = splendid.",
+    "translation": "Her performance was truly splendid.",
+    "distractors": [
+     "厄介",
+     "あいまい",
+     "みっともない"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "立派",
+      "note": "Close."
+     }
+    ]
+   },
+   {
+    "id": "s-adjectives-3",
+    "sentence": "大人が人前でわがままを言うなんて（　　）。",
+    "hint": "≈ 恥ずかしい / 見苦しい",
+    "answer": "みっともない",
+    "explanation": "みっともない = shameful, unbecoming.",
+    "translation": "An adult throwing a tantrum in public is embarrassing.",
+    "distractors": [
+     "あいまいだ",
+     "見事だ",
+     "厄介だ"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "恥ずかしい",
+      "note": "Synonym."
+     },
+     {
+      "answer": "見苦しい",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-adjectives-4",
+    "sentence": "（　　）な問題に巻き込まれてしまった。",
+    "hint": "≈ 面倒",
+    "answer": "厄介",
+    "reading": "やっかい",
+    "explanation": "厄介 = troublesome.",
+    "translation": "I got dragged into a troublesome problem.",
+    "distractors": [
+     "見事",
+     "あいまい",
+     "まれ"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "面倒",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-adjectives-5",
+    "sentence": "大雪のため、試合の中止は（　　）。",
+    "hint": "≈ しかたがない",
+    "answer": "やむを得ない",
+    "reading": "やむをえない",
+    "explanation": "やむを得ない = unavoidable.",
+    "translation": "With the heavy snow, cancelling the match can't be helped.",
+    "distractors": [
+     "差し支えない",
+     "みっともない",
+     "思いがけない"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "しかたがない",
+      "note": "Synonym."
+     },
+     {
+      "answer": "仕方ない",
+      "note": "Synonym."
+     },
+     {
+      "answer": "しょうがない",
+      "note": "Casual."
+     }
+    ]
+   },
+   {
+    "id": "s-adjectives-6",
+    "sentence": "明日お電話しても（　　）でしょうか。",
+    "hint": "≈ かまわない",
+    "answer": "差し支えない",
+    "reading": "さしつかえない",
+    "explanation": "差し支えない = no problem.",
+    "translation": "Would it be all right if I called you tomorrow?",
+    "distractors": [
+     "やむを得ない",
+     "思いがけない",
+     "みっともない"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "かまわない",
+      "note": "Synonym."
+     },
+     {
+      "answer": "よろしい",
+      "note": "Polite."
+     }
+    ]
+   },
+   {
+    "id": "s-adjectives-7",
+    "sentence": "旅先で（　　）人に会った。",
+    "hint": "≈ 意外な",
+    "answer": "思いがけない",
+    "reading": "おもいがけない",
+    "explanation": "思いがけない = unexpected.",
+    "translation": "I ran into someone I never expected to see on my trip.",
+    "distractors": [
+     "差し支えない",
+     "やむを得ない",
+     "みっともない"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "意外な",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-adjectives-8",
+    "sentence": "この地方で雪が降るのは（　　）。",
+    "hint": "≈ めったにない",
+    "answer": "まれだ",
+    "explanation": "まれ = rare.",
+    "translation": "Snow is rare in this region.",
+    "distractors": [
+     "厄介だ",
+     "見事だ",
+     "あいまいだ"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "稀だ",
+      "note": "Kanji."
+     },
+     {
+      "answer": "珍しい",
+      "note": "Synonym."
+     },
+     {
+      "answer": "めったにない",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-adjectives-9",
+    "sentence": "弟は（　　）で、初対面の人とはほとんど話さない。",
+    "hint": "≈ シャイ / 恥ずかしがり",
+    "answer": "内気",
+    "reading": "うちき",
+    "explanation": "内気 = shy.",
+    "translation": "My brother is shy and barely talks to people he's just met.",
+    "distractors": [
+     "見事",
+     "厄介",
+     "活発"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "シャイ",
+      "note": "Synonym."
+     },
+     {
+      "answer": "恥ずかしがり",
+      "note": "Synonym."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "s-verbs-nouns",
+  "category": "confusable",
+  "level": "N2",
+  "title": "言い換え：動詞・名詞（あがる・悔やむ・用途・契機…）",
+  "meaning": "paraphrase pairs: verbs and nouns",
+  "nuance": "Exam paraphrase section: pick the word closest in meaning. Here you recall the harder word from its everyday synonym (given in the hint).",
+  "compareWith": [],
+  "comparisonNotes": "Learn each pair both ways.",
+  "questions": [
+   {
+    "id": "s-verbs-nouns-1",
+    "sentence": "人前に出ると（　　）しまって、うまく話せない。",
+    "hint": "≈ 緊張して",
+    "answer": "あがって",
+    "explanation": "あがる = get stage fright.",
+    "translation": "When I'm in front of people I get nervous and can't speak well.",
+    "distractors": [
+     "へこんで",
+     "くたびれて",
+     "怠けて"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "緊張して",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-verbs-nouns-2",
+    "sentence": "試験に落ちて、すっかり（　　）いる。",
+    "hint": "≈ 落ち込んで",
+    "answer": "へこんで",
+    "explanation": "へこむ (casual) = feel down.",
+    "translation": "I failed the exam and I'm really down.",
+    "distractors": [
+     "あがって",
+     "怠けて",
+     "参って"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "落ち込んで",
+      "note": "Synonym."
+     },
+     {
+      "answer": "がっかりして",
+      "note": "Close."
+     }
+    ]
+   },
+   {
+    "id": "s-verbs-nouns-3",
+    "sentence": "学生時代に勉強しなかったことを、今になって（　　）いる。",
+    "hint": "≈ 後悔して",
+    "answer": "悔やんで",
+    "reading": "くやんで",
+    "explanation": "悔やむ = regret.",
+    "translation": "Now I regret not studying as a student.",
+    "distractors": [
+     "怠けて",
+     "へこんで",
+     "憎んで"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "後悔して",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-verbs-nouns-4",
+    "sentence": "大臣は辞任のうわさを強く（　　）。",
+    "hint": "≈ 否定した",
+    "answer": "打ち消した",
+    "reading": "うちけした",
+    "explanation": "打ち消す = deny.",
+    "translation": "The minister strongly denied the rumours of resignation.",
+    "distractors": [
+     "引き返した",
+     "報じた",
+     "怠けた"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "否定した",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-verbs-nouns-5",
+    "sentence": "忘れ物に気づいて、家に（　　）。",
+    "hint": "≈ 戻った",
+    "answer": "引き返した",
+    "reading": "ひきかえした",
+    "explanation": "引き返す = turn back.",
+    "translation": "I realized I'd forgotten something and went back home.",
+    "distractors": [
+     "打ち消した",
+     "見送った",
+     "くたびれた"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "戻った",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-verbs-nouns-6",
+    "sentence": "一日中歩き回って、すっかり（　　）。",
+    "hint": "≈ 疲れた",
+    "answer": "くたびれた",
+    "explanation": "くたびれる = get worn out.",
+    "translation": "I walked around all day and I'm worn out.",
+    "distractors": [
+     "あがった",
+     "へこんだ",
+     "参った"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "疲れた",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-verbs-nouns-7",
+    "sentence": "ピアノの練習を（　　）いたら、上手に弾けなくなった。",
+    "hint": "≈ サボって",
+    "answer": "怠けて",
+    "reading": "なまけて",
+    "explanation": "怠ける = slack off.",
+    "translation": "I slacked off on piano practice and now I can't play well.",
+    "distractors": [
+     "悔やんで",
+     "あがって",
+     "へこんで"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "サボって",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-verbs-nouns-8",
+    "sentence": "スマートフォンは高齢者にも（　　）している。",
+    "hint": "≈ 広まって (〜している)",
+    "answer": "普及",
+    "reading": "ふきゅう",
+    "explanation": "普及する = spread, become widespread.",
+    "translation": "Smartphones have spread even among the elderly.",
+    "distractors": [
+     "一致",
+     "報道",
+     "契機"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "浸透",
+      "note": "Close."
+     }
+    ]
+   },
+   {
+    "id": "s-verbs-nouns-9",
+    "sentence": "調査の結果は、私の予測と（　　）していた。",
+    "hint": "≈ 同じだった (〜していた)",
+    "answer": "一致",
+    "reading": "いっち",
+    "explanation": "一致する = match.",
+    "translation": "The survey results matched my prediction.",
+    "distractors": [
+     "普及",
+     "契機",
+     "援助"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "s-verbs-nouns-10",
+    "sentence": "このお金の（　　）を説明してください。",
+    "hint": "≈ 使い道",
+    "answer": "用途",
+    "reading": "ようと",
+    "explanation": "用途 = use, purpose.",
+    "translation": "Please explain what this money will be used for.",
+    "distractors": [
+     "契機",
+     "苦情",
+     "伝言"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "使い道",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-verbs-nouns-11",
+    "sentence": "近所から騒音の（　　）が来た。",
+    "hint": "≈ クレーム / 文句",
+    "answer": "苦情",
+    "reading": "くじょう",
+    "explanation": "苦情 = complaint.",
+    "translation": "We got a noise complaint from the neighbours.",
+    "distractors": [
+     "伝言",
+     "用途",
+     "援助"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "クレーム",
+      "note": "Synonym."
+     },
+     {
+      "answer": "文句",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-verbs-nouns-12",
+    "sentence": "病気を（　　）に、たばこをやめた。",
+    "hint": "≈ きっかけ",
+    "answer": "契機",
+    "reading": "けいき",
+    "explanation": "〜を契機に = taking A as the trigger.",
+    "translation": "Getting sick was what made me quit smoking.",
+    "distractors": [
+     "用途",
+     "苦情",
+     "援助"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "きっかけ",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-verbs-nouns-13",
+    "sentence": "あのうわさは全くの（　　）だ。",
+    "hint": "≈ うそ",
+    "answer": "でたらめ",
+    "explanation": "でたらめ = nonsense, made-up.",
+    "translation": "That rumour is complete nonsense.",
+    "distractors": [
+     "真実",
+     "苦情",
+     "伝言"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "うそ",
+      "note": "Synonym."
+     },
+     {
+      "answer": "嘘",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-verbs-nouns-14",
+    "sentence": "留守番電話に（　　）を残した。",
+    "hint": "≈ メッセージ",
+    "answer": "伝言",
+    "reading": "でんごん",
+    "explanation": "伝言 = message.",
+    "translation": "I left a message on the answering machine.",
+    "distractors": [
+     "苦情",
+     "用途",
+     "契機"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "メッセージ",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-verbs-nouns-15",
+    "sentence": "両親の（　　）がなければ、留学できなかった。",
+    "hint": "≈ サポート / 助け",
+    "answer": "援助",
+    "reading": "えんじょ",
+    "explanation": "援助 = support, aid.",
+    "translation": "Without my parents' support I couldn't have studied abroad.",
+    "distractors": [
+     "契機",
+     "伝言",
+     "苦情"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "サポート",
+      "note": "Synonym."
+     },
+     {
+      "answer": "助け",
+      "note": "Synonym."
+     },
+     {
+      "answer": "支援",
+      "note": "Synonym."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ }
+]

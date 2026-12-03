@@ -30,6 +30,24 @@ That covers 93 questions across grammar (concession, cause, time, stance, viewpo
 - Voice/keigo form-identification items (見出せる, 読まれる, 書かせた, お持ちします, くださった, …).
   They're accurate, but they test conjugation labels rather than the user's stated weaknesses. They may be added later.
 
+## Syllabus coverage check (local study books, not in the repo)
+
+The user supplied scanned PDFs in `mats/` (git-ignored, never published):
+- 新完全マスター N2 文法 and 語彙. **Only the tables of contents and word lists were used, as a syllabus**:
+  which grammar points and which word groups to cover. Every sentence, question, explanation and
+  "why not" note in these files is newly written. No exercise, example sentence or answer from either
+  book was copied.
+  - `g06`–`g09`: 57 grammar points from the book's list that weren't covered yet, as contrast sets.
+  - `v02`: similar-form groups (改正/改善/改良…, 休暇/休憩/休養…, 有効/有能/有望…).
+  - `v03`: paraphrase (言い換え類義) pairs.
+  - `c02`: body-part and 気 idioms.
+  - `f02`: prefixes, suffixes, compound verbs, and adjective → verb pairs (早める/速める, 温める/暖める).
+- 日本語500問 中級: looked at, **not used**. It's a question bank (so it can't be copied), and its
+  sample content is mostly N3 basics (初級/復習, アイデア, 違う/間違える).
+
+Questions whose answers differ only in kanji with the same reading (士/師, 署/所, 機/器, 早める/速める,
+温める/暖める) have no `reading`, so they have to be typed in kanji. The hint says so.
+
 ## Reference checks
 
 Grammar meanings, formation and register were checked against general knowledge of standard

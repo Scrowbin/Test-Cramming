@@ -1,0 +1,1253 @@
+[
+ {
+  "id": "v-akireru",
+  "category": "confusable",
+  "level": "N2",
+  "title": "あきれる / 飽きる / 諦める / 憧れる",
+  "meaning": "be appalled / get tired of / give up / long for",
+  "nuance": "あきれる = shocked or fed up at someone's behaviour. 飽きる = bored with something repeated. 諦める = give up a hope. 憧れる = admire and long for.",
+  "compareWith": [],
+  "comparisonNotes": "Particles: 〜にあきれる, 〜に飽きる, 〜を諦める, 〜に憧れる.",
+  "questions": [
+   {
+    "id": "v-akireru-1",
+    "sentence": "何度言っても同じミスをする彼には、もう（　　）しまった。",
+    "hint": "be appalled at (someone's behaviour) — て-form",
+    "answer": "あきれて",
+    "explanation": "Shocked or fed up at someone's behaviour → あきれる.",
+    "translation": "I'm completely fed up with him making the same mistake no matter how often I tell him.",
+    "distractors": [
+     "あきて",
+     "あこがれて",
+     "あきらめて"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "呆れて",
+      "note": "Kanji form."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "あきて",
+      "why": "飽きる = get bored with something repeated. It isn't 'appalled at a person'."
+     }
+    ]
+   },
+   {
+    "id": "v-akireru-2",
+    "sentence": "毎日同じ弁当だと、さすがに（　　）くる。",
+    "hint": "get tired of (repetition) — て-form",
+    "answer": "飽きて",
+    "reading": "あきて",
+    "explanation": "Repetition → boredom: 飽きる.",
+    "translation": "Eating the same lunch every day, you do get sick of it.",
+    "distractors": [
+     "あきれて",
+     "あこがれて",
+     "あきらめて"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "あきれて",
+      "why": "あきれる is a reaction to someone's shocking behaviour."
+     }
+    ]
+   },
+   {
+    "id": "v-akireru-3",
+    "sentence": "足のけがで、プロのサッカー選手になる夢を（　　）。",
+    "hint": "gave up (a dream)",
+    "answer": "諦めた",
+    "reading": "あきらめた",
+    "explanation": "Give up a hope → 諦める.",
+    "translation": "Because of a leg injury, I gave up my dream of becoming a pro footballer.",
+    "distractors": [
+     "飽きた",
+     "あきれた",
+     "憧れた"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "飽きた",
+      "why": "Boredom isn't the reason here: the injury forced it."
+     }
+    ]
+   },
+   {
+    "id": "v-akireru-4",
+    "sentence": "子どものころから、パイロットに（　　）いた。",
+    "hint": "longed to be — て-form",
+    "answer": "憧れて",
+    "reading": "あこがれて",
+    "explanation": "Admire and long for → 憧れる (〜に憧れる).",
+    "translation": "Ever since I was a child, I dreamed of becoming a pilot.",
+    "distractors": [
+     "あきれて",
+     "飽きて",
+     "諦めて"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "あきれて",
+      "why": "Opposite feeling."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "v-kigaru",
+  "category": "confusable",
+  "level": "N2",
+  "title": "気軽 / 気楽 / 気まぐれ / 気まずい",
+  "meaning": "casual, without hesitation / carefree / whimsical / awkward",
+  "nuance": "気軽に = do something casually, without hesitation (気軽に相談する). 気楽 = a carefree state or way of life. 気まぐれ = changeable, whimsical. 気まずい = awkward, uncomfortable between people.",
+  "compareWith": [],
+  "comparisonNotes": "気軽 describes doing something. 気楽 describes a state or a life.",
+  "questions": [
+   {
+    "id": "v-kigaru-1",
+    "sentence": "分からないことがあれば、いつでも（　　）に聞いてください。",
+    "hint": "feel free to (without hesitation)",
+    "answer": "気軽",
+    "reading": "きがる",
+    "explanation": "Set phrase: 気軽に聞く / 相談する.",
+    "translation": "If there's anything you don't understand, feel free to ask any time.",
+    "distractors": [
+     "気まぐれ",
+     "気まずい",
+     "気長"
+    ],
+    "difficulty": 1,
+    "nuance": [
+     {
+      "answer": "気楽",
+      "note": "Heard sometimes, but 気軽に is the standard 'feel free to'."
+     }
+    ]
+   },
+   {
+    "id": "v-kigaru-2",
+    "sentence": "定年後、祖父は田舎で（　　）な一人暮らしを楽しんでいる。",
+    "hint": "carefree (life)",
+    "answer": "気楽",
+    "reading": "きらく",
+    "explanation": "A carefree state of life → 気楽.",
+    "translation": "Since retiring, my grandfather has enjoyed a carefree life alone in the country.",
+    "distractors": [
+     "気軽",
+     "気まずい",
+     "気まぐれ"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "気軽",
+      "why": "気軽 is about doing an action casually, not about a way of life."
+     }
+    ]
+   },
+   {
+    "id": "v-kigaru-3",
+    "sentence": "けんかした後で二人きりになり、（　　）雰囲気になった。",
+    "hint": "awkward (between people)",
+    "answer": "気まずい",
+    "reading": "きまずい",
+    "explanation": "Uncomfortable between people → 気まずい.",
+    "translation": "After the argument we were left alone together, and things got awkward.",
+    "distractors": [
+     "気楽な",
+     "気軽な",
+     "気まぐれな"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "v-kigaru-4",
+    "sentence": "山の天気は（　　）だから、晴れていても雨具を持っていこう。",
+    "hint": "changeable, unpredictable",
+    "answer": "気まぐれ",
+    "reading": "きまぐれ",
+    "explanation": "Changeable → 気まぐれ.",
+    "translation": "Mountain weather is fickle, so bring rain gear even if it's sunny.",
+    "distractors": [
+     "気まずい",
+     "気軽",
+     "気楽"
+    ],
+    "difficulty": 1
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "v-yakamashii",
+  "category": "confusable",
+  "level": "N2",
+  "title": "やかましい / あつかましい / あわただしい / たくましい / たのもしい",
+  "meaning": "noisy / shameless / hectic / sturdy / reliable",
+  "nuance": "やかましい = noisy, or nagging. あつかましい (厚かましい) = shameless, pushy. あわただしい (慌ただしい) = hectic. たくましい = sturdy, strong. たのもしい (頼もしい) = reliable, someone you can count on.",
+  "compareWith": [],
+  "comparisonNotes": "They all end in 〜ましい / 〜しい and are easy to mix up. Think of the kanji: 厚 (thick-skinned), 慌 (flustered), 頼 (rely).",
+  "questions": [
+   {
+    "id": "v-yakamashii-1",
+    "sentence": "隣の工事の音が（　　）、電話の声が聞こえない。",
+    "hint": "noisy — て-form",
+    "answer": "やかましくて",
+    "explanation": "Noise → やかましい.",
+    "translation": "The construction next door is so loud I can't hear on the phone.",
+    "distractors": [
+     "あわただしくて",
+     "あつかましくて",
+     "たくましくて"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "うるさくて",
+      "note": "Same meaning, more common in speech."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "あわただしくて",
+      "why": "あわただしい = hectic. It isn't about sound."
+     }
+    ]
+   },
+   {
+    "id": "v-yakamashii-2",
+    "sentence": "会ったばかりなのにお金を貸してくれと言うなんて、（　　）人だ。",
+    "hint": "shameless, pushy",
+    "answer": "あつかましい",
+    "explanation": "Pushy, shameless → あつかましい (厚かましい).",
+    "translation": "Asking to borrow money when we've only just met: what a nerve!",
+    "distractors": [
+     "やかましい",
+     "たのもしい",
+     "あわただしい"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "厚かましい",
+      "note": "Kanji form."
+     },
+     {
+      "answer": "ずうずうしい",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "v-yakamashii-3",
+    "sentence": "引っ越しの準備で、（　　）一週間だった。",
+    "hint": "hectic",
+    "answer": "あわただしい",
+    "explanation": "Busy and rushed → あわただしい (慌ただしい).",
+    "translation": "It was a hectic week preparing for the move.",
+    "distractors": [
+     "やかましい",
+     "たくましい",
+     "あつかましい"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "慌ただしい",
+      "note": "Kanji form."
+     },
+     {
+      "answer": "忙しい",
+      "note": "Plain 'busy'."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "やかましい",
+      "why": "やかましい = noisy."
+     }
+    ]
+   },
+   {
+    "id": "v-yakamashii-4",
+    "sentence": "毎日の練習で、息子は（　　）体つきになった。",
+    "hint": "sturdy, strong (body)",
+    "answer": "たくましい",
+    "explanation": "A strong body → たくましい.",
+    "translation": "With daily training, my son has grown strong and sturdy.",
+    "distractors": [
+     "たのもしい",
+     "あつかましい",
+     "やかましい"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "逞しい",
+      "note": "Kanji form."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "たのもしい",
+      "why": "たのもしい = reliable. It describes a person you can count on, not a muscular body."
+     }
+    ]
+   },
+   {
+    "id": "v-yakamashii-5",
+    "sentence": "困ったときにいつも助けてくれる先輩は、本当に（　　）。",
+    "hint": "reliable",
+    "answer": "たのもしい",
+    "explanation": "Someone you can count on → たのもしい (頼もしい).",
+    "translation": "My senior, who always helps when I'm in trouble, is really dependable.",
+    "distractors": [
+     "たくましい",
+     "あつかましい",
+     "あわただしい"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "頼もしい",
+      "note": "Kanji form."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "v-imasara",
+  "category": "confusable",
+  "level": "N2",
+  "title": "今さら / 今にも / 今や / 未だに",
+  "meaning": "now (too late) / at any moment / now (has become) / still (not)",
+  "nuance": "今さら = now, when it's too late. 今にも = at any moment (〜そうだ). 今や = now, in contrast with the past. 未だに = still (often with a negative).",
+  "compareWith": [],
+  "comparisonNotes": "今にも is followed by 〜そうだ. 未だに is followed by a negative or a lingering state.",
+  "questions": [
+   {
+    "id": "v-imasara-1",
+    "sentence": "締め切りは昨日だったのに、（　　）そんなことを言われても困る。",
+    "hint": "now (when it's too late)",
+    "answer": "今さら",
+    "reading": "いまさら",
+    "explanation": "Too late → 今さら.",
+    "translation": "The deadline was yesterday. It's a bit late to tell me that now.",
+    "distractors": [
+     "今にも",
+     "今や",
+     "未だに"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "今更",
+      "note": "Kanji form."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "今にも",
+      "why": "今にも needs 〜そうだ (about to happen)."
+     }
+    ]
+   },
+   {
+    "id": "v-imasara-2",
+    "sentence": "空が真っ暗で、（　　）雨が降り出しそうだ。",
+    "hint": "at any moment",
+    "answer": "今にも",
+    "reading": "いまにも",
+    "explanation": "今にも + 〜そうだ.",
+    "translation": "The sky is pitch black. It looks like it'll pour any second.",
+    "distractors": [
+     "今さら",
+     "今や",
+     "未だに"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "v-imasara-3",
+    "sentence": "小さな町工場だったこの会社も、（　　）世界的な企業だ。",
+    "hint": "now (has become)",
+    "answer": "今や",
+    "reading": "いまや",
+    "explanation": "Contrast with the past → 今や.",
+    "translation": "Once a small local workshop, this company is now a global corporation.",
+    "distractors": [
+     "未だに",
+     "今さら",
+     "今にも"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "未だに",
+      "why": "未だに = still (unchanged). That contradicts the change."
+     }
+    ]
+   },
+   {
+    "id": "v-imasara-4",
+    "sentence": "十年前に貸したお金を、彼は（　　）返してくれない。",
+    "hint": "still (not)",
+    "answer": "未だに",
+    "reading": "いまだに",
+    "explanation": "Still + a negative → 未だに.",
+    "translation": "He still hasn't paid back the money I lent him ten years ago.",
+    "distractors": [
+     "今や",
+     "今にも",
+     "今さら"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "今や",
+      "why": "今や marks a change from the past."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "v-nandaka",
+  "category": "confusable",
+  "level": "N2",
+  "title": "何だか / 何とか / 何となく / 何とも / 何しろ",
+  "meaning": "somehow (feeling) / somehow (manage) / vaguely / (not) at all / anyway, after all",
+  "nuance": "何だか = somehow (a vague feeling). 何とか = manage somehow. 何となく = for no particular reason. 何とも〜ない = not at all. 何しろ = anyway, at any rate (giving the main reason).",
+  "compareWith": [],
+  "comparisonNotes": "何とか is about effort or achieving something. 何だか and 何となく are about vague feelings.",
+  "questions": [
+   {
+    "id": "v-nandaka-1",
+    "sentence": "締め切りには（　　）間に合わせたい。",
+    "hint": "somehow (manage)",
+    "answer": "何とか",
+    "reading": "なんとか",
+    "explanation": "Managing by effort → 何とか.",
+    "translation": "I want to somehow make the deadline.",
+    "distractors": [
+     "何となく",
+     "何だか",
+     "何とも"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "何となく",
+      "why": "何となく = vaguely, for no reason. Not about effort."
+     }
+    ]
+   },
+   {
+    "id": "v-nandaka-2",
+    "sentence": "理由はないけれど、（　　）彼のことが気になる。",
+    "hint": "for no particular reason",
+    "answer": "何となく",
+    "reading": "なんとなく",
+    "explanation": "A vague feeling with no reason.",
+    "translation": "There's no reason, but somehow I can't stop thinking about him.",
+    "distractors": [
+     "何とか",
+     "何しろ",
+     "何とも"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "何だか",
+      "note": "Also natural."
+     }
+    ]
+   },
+   {
+    "id": "v-nandaka-3",
+    "sentence": "彼にひどいことを言われたが、私は（　　）思っていない。",
+    "hint": "don't mind at all",
+    "answer": "何とも",
+    "reading": "なんとも",
+    "explanation": "何とも思わない = not bothered at all.",
+    "translation": "He said something nasty, but I don't care at all.",
+    "distractors": [
+     "何とか",
+     "何しろ",
+     "何だか"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "v-nandaka-4",
+    "sentence": "（　　）初めての海外出張なので、分からないことだらけだ。",
+    "hint": "after all (the main reason)",
+    "answer": "何しろ",
+    "reading": "なにしろ",
+    "explanation": "Gives the decisive reason → 何しろ.",
+    "translation": "After all, it's my first business trip abroad, so everything's new to me.",
+    "distractors": [
+     "何とか",
+     "何となく",
+     "何とも"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "何せ",
+      "note": "Same."
+     },
+     {
+      "answer": "とにかく",
+      "note": "Close."
+     }
+    ]
+   },
+   {
+    "id": "v-nandaka-5",
+    "sentence": "今日は（　　）体がだるい。風邪かな。",
+    "hint": "somehow (a vague feeling)",
+    "answer": "何だか",
+    "reading": "なんだか",
+    "explanation": "A vague feeling.",
+    "translation": "I feel somehow sluggish today. Maybe a cold?",
+    "distractors": [
+     "何とか",
+     "何しろ",
+     "何とも"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "何となく",
+      "note": "Also natural."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "v-kaisei",
+  "category": "confusable",
+  "level": "N2",
+  "title": "改正 / 改革 / 改善 / 改良 / 改造 / 改築",
+  "meaning": "revise (law) / reform / improve / improve (design) / remodel / rebuild",
+  "nuance": "改正 = revise laws or rules. 改革 = reform a system. 改善 = improve a bad situation. 改良 = improve a product, technology or breed. 改造 = remodel a machine. 改築 = rebuild a building.",
+  "compareWith": [],
+  "comparisonNotes": "法律を改正 ・ 制度を改革 ・ 生活を改善 ・ 品種を改良 ・ 車を改造 ・ 校舎を改築.",
+  "questions": [
+   {
+    "id": "v-kaisei-1",
+    "sentence": "法律が（　　）され、来年から罰金が重くなる。",
+    "hint": "revise (a law)",
+    "answer": "改正",
+    "reading": "かいせい",
+    "explanation": "Laws → 改正.",
+    "translation": "The law has been revised, and fines go up next year.",
+    "distractors": [
+     "改良",
+     "改善",
+     "改造"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "改良",
+      "why": "改良 is for products or technology."
+     },
+     {
+      "answer": "改善",
+      "why": "改善 is for a bad situation."
+     }
+    ]
+   },
+   {
+    "id": "v-kaisei-2",
+    "sentence": "職場の環境を（　　）するため、社員にアンケートを取った。",
+    "hint": "improve (a situation)",
+    "answer": "改善",
+    "reading": "かいぜん",
+    "explanation": "Improve a bad situation → 改善.",
+    "translation": "To improve the workplace environment, we surveyed the staff.",
+    "distractors": [
+     "改正",
+     "改造",
+     "改築"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "改正",
+      "why": "改正 is for laws or rules."
+     }
+    ]
+   },
+   {
+    "id": "v-kaisei-3",
+    "sentence": "品種（　　）によって、寒さに強い米が生まれた。",
+    "hint": "improvement (of a breed)",
+    "answer": "改良",
+    "reading": "かいりょう",
+    "explanation": "Breeds and technology → 改良.",
+    "translation": "Through improvements to the variety, a cold-resistant rice was developed.",
+    "distractors": [
+     "改正",
+     "改革",
+     "改築"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "v-kaisei-4",
+    "sentence": "車のエンジンを（　　）して、スピードが出るようにした。",
+    "hint": "remodel (a machine)",
+    "answer": "改造",
+    "reading": "かいぞう",
+    "explanation": "Remodelling a machine → 改造.",
+    "translation": "I modified the car's engine to make it faster.",
+    "distractors": [
+     "改築",
+     "改正",
+     "改革"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "改良",
+      "note": "Also possible: improve the design."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "改築",
+      "why": "改築 is for buildings."
+     }
+    ]
+   },
+   {
+    "id": "v-kaisei-5",
+    "sentence": "地震に備えて、古い校舎を（　　）することになった。",
+    "hint": "rebuild (a building)",
+    "answer": "改築",
+    "reading": "かいちく",
+    "explanation": "Rebuilding a building → 改築.",
+    "translation": "The old school building is to be rebuilt to prepare for earthquakes.",
+    "distractors": [
+     "改造",
+     "改正",
+     "改良"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "建て替え",
+      "note": "Rebuild."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "改造",
+      "why": "改造 is for machines, or for modifying a structure, not rebuilding it."
+     }
+    ]
+   },
+   {
+    "id": "v-kaisei-6",
+    "sentence": "政府は税制の大きな（　　）に取り組んでいる。",
+    "hint": "reform (a system)",
+    "answer": "改革",
+    "reading": "かいかく",
+    "explanation": "System-wide reform → 改革.",
+    "translation": "The government is working on a major reform of the tax system.",
+    "distractors": [
+     "改造",
+     "改築",
+     "改良"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "改正",
+      "note": "Also natural: revising tax law."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "v-shuuri",
+  "category": "confusable",
+  "level": "N2",
+  "title": "修理 / 修正 / 訂正",
+  "meaning": "repair / revise, adjust / correct (an error)",
+  "nuance": "修理 = repair a broken object. 修正 = adjust or revise a plan, document or image. 訂正 = correct an error in words or writing.",
+  "compareWith": [],
+  "comparisonNotes": "機械を修理 ・ 計画を修正 ・ 誤りを訂正.",
+  "questions": [
+   {
+    "id": "v-shuuri-1",
+    "sentence": "壊れた自転車を（　　）に出した。",
+    "hint": "repair",
+    "answer": "修理",
+    "reading": "しゅうり",
+    "explanation": "A broken object → 修理.",
+    "translation": "I took my broken bike in for repair.",
+    "distractors": [
+     "修正",
+     "訂正",
+     "改正"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "v-shuuri-2",
+    "sentence": "新聞は誤った記事の（　　）を出した。",
+    "hint": "correction (of an error)",
+    "answer": "訂正",
+    "reading": "ていせい",
+    "explanation": "Correcting an error in writing → 訂正.",
+    "translation": "The newspaper printed a correction to the mistaken article.",
+    "distractors": [
+     "修理",
+     "修正",
+     "改正"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "修理",
+      "why": "修理 is for broken objects."
+     }
+    ]
+   },
+   {
+    "id": "v-shuuri-3",
+    "sentence": "上司の意見を受けて、計画を一部（　　）した。",
+    "hint": "revise (a plan)",
+    "answer": "修正",
+    "reading": "しゅうせい",
+    "explanation": "Adjusting a plan → 修正.",
+    "translation": "Based on my boss's feedback, I revised part of the plan.",
+    "distractors": [
+     "訂正",
+     "修理",
+     "改築"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "変更",
+      "note": "Change."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "訂正",
+      "why": "訂正 corrects a mistake in words or writing. The plan wasn't wrong, only adjusted."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "v-kyuuka",
+  "category": "confusable",
+  "level": "N2",
+  "title": "休暇 / 休息 / 休業 / 休憩 / 休養",
+  "meaning": "leave, holiday / rest / business closure / break / recuperation",
+  "nuance": "休暇 = days off from work (取る). 休憩 = a short break. 休息 = rest for body and mind. 休養 = rest to recover health. 休業 = a business is closed.",
+  "compareWith": [],
+  "comparisonNotes": "Length: 休憩 (minutes) < 休息 < 休養 (to recover) ・ 休暇 (days off) ・ 休業 (shops and companies).",
+  "questions": [
+   {
+    "id": "v-kyuuka-1",
+    "sentence": "夏に一週間の（　　）を取って、家族と旅行した。",
+    "hint": "a holiday (days off)",
+    "answer": "休暇",
+    "reading": "きゅうか",
+    "explanation": "Days off → 休暇.",
+    "translation": "I took a week's holiday in summer and travelled with my family.",
+    "distractors": [
+     "休憩",
+     "休業",
+     "休養"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "休憩",
+      "why": "休憩 is a short break, not a week."
+     }
+    ]
+   },
+   {
+    "id": "v-kyuuka-2",
+    "sentence": "会議の途中で十分間の（　　）を取りましょう。",
+    "hint": "a short break",
+    "answer": "休憩",
+    "reading": "きゅうけい",
+    "explanation": "Minutes → 休憩.",
+    "translation": "Let's take a ten-minute break during the meeting.",
+    "distractors": [
+     "休暇",
+     "休業",
+     "休養"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "休み",
+      "note": "Plain."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "休暇",
+      "why": "休暇 means days off."
+     }
+    ]
+   },
+   {
+    "id": "v-kyuuka-3",
+    "sentence": "医者に、しばらく仕事を休んで（　　）するように言われた。",
+    "hint": "rest to recover",
+    "answer": "休養",
+    "reading": "きゅうよう",
+    "explanation": "Rest for health → 休養.",
+    "translation": "The doctor told me to take time off work and rest for a while.",
+    "distractors": [
+     "休業",
+     "休憩",
+     "休暇"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "静養",
+      "note": "Synonym."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "休業",
+      "why": "休業 is a business closing, not a person resting."
+     }
+    ]
+   },
+   {
+    "id": "v-kyuuka-4",
+    "sentence": "店内改装のため、来週は臨時（　　）いたします。",
+    "hint": "closed (business)",
+    "answer": "休業",
+    "reading": "きゅうぎょう",
+    "explanation": "A shop is closed → 休業.",
+    "translation": "We will be temporarily closed next week for renovations.",
+    "distractors": [
+     "休養",
+     "休息",
+     "休暇"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "休養",
+      "why": "休養 is for people recovering."
+     }
+    ]
+   },
+   {
+    "id": "v-kyuuka-5",
+    "sentence": "激しい運動の後は、十分な（　　）が必要だ。",
+    "hint": "rest",
+    "answer": "休息",
+    "reading": "きゅうそく",
+    "explanation": "Rest for body and mind → 休息.",
+    "translation": "After intense exercise you need plenty of rest.",
+    "distractors": [
+     "休業",
+     "休暇",
+     "休憩"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "休養",
+      "note": "Also natural."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "休業",
+      "why": "Businesses only."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "v-hyouka",
+  "category": "confusable",
+  "level": "N2",
+  "title": "評価 / 評判 / 評論 / 批判 / 批評",
+  "meaning": "evaluation / reputation / commentary / criticism / review",
+  "nuance": "評価 = judge value (高く評価する). 評判 = what people say, reputation (評判がいい). 評論 = expert commentary (評論家). 批判 = criticize a policy or attitude. 批評 = critique a work (book or film).",
+  "compareWith": [],
+  "comparisonNotes": "評判 is people's word of mouth. 評価 is an assessment. 批判 points out faults. 批評 judges a work.",
+  "questions": [
+   {
+    "id": "v-hyouka-1",
+    "sentence": "あの店は安くておいしいと（　　）だ。",
+    "hint": "has a reputation",
+    "answer": "評判",
+    "reading": "ひょうばん",
+    "explanation": "Word of mouth → 評判.",
+    "translation": "That shop is known for being cheap and tasty.",
+    "distractors": [
+     "評価",
+     "批評",
+     "評論"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "評価",
+      "why": "評価だ is unnatural here. 評価 is an assessment, not word of mouth."
+     }
+    ]
+   },
+   {
+    "id": "v-hyouka-2",
+    "sentence": "彼の研究は海外でも高く（　　）されている。",
+    "hint": "be valued",
+    "answer": "評価",
+    "reading": "ひょうか",
+    "explanation": "高く評価する = rate highly.",
+    "translation": "His research is highly regarded abroad too.",
+    "distractors": [
+     "評判",
+     "批判",
+     "評論"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "v-hyouka-3",
+    "sentence": "国民は政府の対応を厳しく（　　）した。",
+    "hint": "criticize (a policy)",
+    "answer": "批判",
+    "reading": "ひはん",
+    "explanation": "Criticizing a policy → 批判.",
+    "translation": "The public harshly criticized the government's response.",
+    "distractors": [
+     "評判",
+     "評価",
+     "評論"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "非難",
+      "note": "Condemn."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "批評",
+      "note": "批評 is for works such as books or films."
+     }
+    ]
+   },
+   {
+    "id": "v-hyouka-4",
+    "sentence": "新聞に、その映画についての（　　）が載っていた。",
+    "hint": "a review (of a work)",
+    "answer": "批評",
+    "reading": "ひひょう",
+    "explanation": "Judging a work → 批評.",
+    "translation": "There was a review of the film in the paper.",
+    "distractors": [
+     "評判",
+     "批判",
+     "評価"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "評論",
+      "note": "Also natural."
+     },
+     {
+      "answer": "論評",
+      "note": "Also natural."
+     },
+     {
+      "answer": "レビュー",
+      "note": "Loanword."
+     }
+    ]
+   },
+   {
+    "id": "v-hyouka-5",
+    "sentence": "父は経済（　　）家として、テレビにもよく出ている。",
+    "hint": "commentary (〜家 = critic)",
+    "answer": "評論",
+    "reading": "ひょうろん",
+    "explanation": "評論家 = commentator.",
+    "translation": "My father often appears on TV as an economic commentator.",
+    "distractors": [
+     "批判",
+     "評判",
+     "評価"
+    ],
+    "difficulty": 1
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "v-tekitou",
+  "category": "confusable",
+  "level": "N2",
+  "title": "適当 / 適切 / 適度 / 適応",
+  "meaning": "suitable, or sloppy / appropriate / moderate / adapt",
+  "nuance": "適当 = suitable, but in speech it often means sloppy or half-hearted (適当にやる). 適切 = appropriate, proper (適切な判断). 適度 = moderate amount. 適応 = adapt to an environment.",
+  "compareWith": [],
+  "comparisonNotes": "Use 適切 when you mean 'proper'. 適当 can sound like 'whatever'.",
+  "questions": [
+   {
+    "id": "v-tekitou-1",
+    "sentence": "健康のためには、（　　）な運動が欠かせない。",
+    "hint": "moderate (amount)",
+    "answer": "適度",
+    "reading": "てきど",
+    "explanation": "Amount → 適度.",
+    "translation": "For your health, moderate exercise is essential.",
+    "distractors": [
+     "適当",
+     "適切",
+     "適応"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "適当",
+      "why": "適当な運動 sounds like 'random' or 'half-hearted' exercise."
+     }
+    ]
+   },
+   {
+    "id": "v-tekitou-2",
+    "sentence": "事故が起きたときは、落ち着いて（　　）な判断をすることが大切だ。",
+    "hint": "appropriate",
+    "answer": "適切",
+    "reading": "てきせつ",
+    "explanation": "Proper judgment → 適切.",
+    "translation": "When an accident happens, it's important to stay calm and make the right decision.",
+    "distractors": [
+     "適度",
+     "適応",
+     "適当"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "的確",
+      "note": "Accurate, precise."
+     }
+    ]
+   },
+   {
+    "id": "v-tekitou-3",
+    "sentence": "彼は宿題を（　　）に済ませて、遊びに行ってしまった。",
+    "hint": "half-heartedly, sloppily",
+    "answer": "適当",
+    "reading": "てきとう",
+    "explanation": "Spoken 適当に = sloppily.",
+    "translation": "He rushed through his homework and went off to play.",
+    "distractors": [
+     "適切",
+     "適度",
+     "適応"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "適切",
+      "why": "適切 means properly. That's the opposite."
+     }
+    ]
+   },
+   {
+    "id": "v-tekitou-4",
+    "sentence": "子どもは新しい環境にすぐ（　　）できる。",
+    "hint": "adapt",
+    "answer": "適応",
+    "reading": "てきおう",
+    "explanation": "Adapting to an environment → 適応.",
+    "translation": "Children can adapt to new environments quickly.",
+    "distractors": [
+     "適当",
+     "適切",
+     "適度"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "順応",
+      "note": "Synonym."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "v-yuukou",
+  "category": "confusable",
+  "level": "N2",
+  "title": "有効 / 有能 / 有利 / 有望 / 有力",
+  "meaning": "valid, effective / capable / advantageous / promising / leading, strong",
+  "nuance": "有効 = valid or effective (有効期限). 有能 = capable (a person's ability now). 有利 = advantageous. 有望 = promising (future). 有力 = influential, or strong (候補, 手がかり).",
+  "compareWith": [],
+  "comparisonNotes": "有能 = good now. 有望 = good in the future. 有力 = strong among candidates or clues.",
+  "questions": [
+   {
+    "id": "v-yuukou-1",
+    "sentence": "このクーポンの（　　）期限は今月末までだ。",
+    "hint": "valid",
+    "answer": "有効",
+    "reading": "ゆうこう",
+    "explanation": "有効期限 = expiry date.",
+    "translation": "This coupon is valid until the end of the month.",
+    "distractors": [
+     "有能",
+     "有利",
+     "有力"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "v-yuukou-2",
+    "sentence": "彼女はどんな仕事もすぐに覚える（　　）な社員だ。",
+    "hint": "capable",
+    "answer": "有能",
+    "reading": "ゆうのう",
+    "explanation": "Ability now → 有能.",
+    "translation": "She's a capable employee who picks up any job quickly.",
+    "distractors": [
+     "有望",
+     "有利",
+     "有効"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "有望",
+      "why": "有望 = promising, about future potential."
+     }
+    ]
+   },
+   {
+    "id": "v-yuukou-3",
+    "sentence": "英語ができると、就職に（　　）だ。",
+    "hint": "advantageous",
+    "answer": "有利",
+    "reading": "ゆうり",
+    "explanation": "An advantage → 有利.",
+    "translation": "Speaking English gives you an advantage in job hunting.",
+    "distractors": [
+     "有能",
+     "有効",
+     "有望"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "v-yuukou-4",
+    "sentence": "彼は将来（　　）な若手研究者として注目されている。",
+    "hint": "promising",
+    "answer": "有望",
+    "reading": "ゆうぼう",
+    "explanation": "将来有望 = promising.",
+    "translation": "He's drawing attention as a promising young researcher.",
+    "distractors": [
+     "有能",
+     "有力",
+     "有利"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "有能",
+      "why": "有能 is current ability. 将来 points to future promise."
+     }
+    ]
+   },
+   {
+    "id": "v-yuukou-5",
+    "sentence": "警察は事件の（　　）な手がかりをつかんだ。",
+    "hint": "strong (clue)",
+    "answer": "有力",
+    "reading": "ゆうりょく",
+    "explanation": "有力な手がかり / 候補.",
+    "translation": "The police found a strong lead in the case.",
+    "distractors": [
+     "有能",
+     "有望",
+     "有利"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "重要",
+      "note": "Important."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "有能",
+      "why": "有能 describes people's ability."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ }
+]

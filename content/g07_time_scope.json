@@ -1,0 +1,1424 @@
+[
+ {
+  "id": "g-sai",
+  "category": "grammar",
+  "level": "N2",
+  "title": "際（に）/ 際は",
+  "meaning": "when; on the occasion of (formal とき)",
+  "formation": "Vる / Vた + 際(に) ・ N の + 際(に)",
+  "register": "Formal; notices, announcements, business",
+  "nuance": "A formal 'when'. Works for ordinary occasions too (お帰りの際).",
+  "constraints": "Formal register. In casual speech use とき.",
+  "commonMistakes": "Using に際して after の or after Vた.",
+  "compareWith": [
+   "g-nisaishite",
+   "g-niatatte"
+  ],
+  "comparisonNotes": "際(に) = formal とき (any occasion; takes Vた). に際して / にあたって = at a special, one-off juncture, often the start of something (入学に際して). Follows N or Vる directly.",
+  "examples": [
+   {
+    "ja": "ご利用の際は、身分証明書をご提示ください。",
+    "en": "Please show ID when using this service."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-sai-1",
+    "sentence": "お帰りの（　　）、お忘れ物のないようご注意ください。",
+    "hint": "when (formal とき)",
+    "answer": "際は",
+    "explanation": "N + の + 際(は) = formal 'when'.",
+    "translation": "When leaving, please make sure you have all your belongings.",
+    "distractors": [
+     "に際して",
+     "最中",
+     "うちに"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "際",
+      "note": "Same."
+     },
+     {
+      "answer": "際に",
+      "note": "Same."
+     },
+     {
+      "answer": "ときは",
+      "note": "Plain."
+     },
+     {
+      "answer": "とき",
+      "note": "Plain."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "に際して",
+      "why": "に際して follows a noun directly (帰宅に際して). It can't come after の.",
+      "itemId": "g-nisaishite"
+     },
+     {
+      "answer": "最中",
+      "why": "最中 = in the middle of an ongoing action. Not for a moment like leaving.",
+      "itemId": "g-saichuu"
+     }
+    ]
+   },
+   {
+    "id": "g-sai-2",
+    "sentence": "以前この店を訪れた（　　）、店長にサインをもらった。",
+    "hint": "when (past occasion)",
+    "answer": "際に",
+    "explanation": "Vた + 際(に) is fine. に際して / にあたって cannot follow Vた.",
+    "translation": "When I visited this shop before, I got the manager's autograph.",
+    "distractors": [
+     "にあたって",
+     "に際して",
+     "最中に"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "際",
+      "note": "Same."
+     },
+     {
+      "answer": "とき",
+      "note": "Plain."
+     },
+     {
+      "answer": "ときに",
+      "note": "Plain."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "にあたって",
+      "why": "にあたって follows N or Vる (訪問にあたって). Not Vた.",
+      "itemId": "g-niatatte"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-katoomouto",
+  "category": "grammar",
+  "level": "N2",
+  "title": "（か）と思うと / （か）と思ったら",
+  "meaning": "no sooner… than; just when I thought…",
+  "formation": "Vた + (か)と思うと / (か)と思ったら",
+  "register": "Neutral; narrative",
+  "nuance": "Something happens right after A, often surprisingly or in contrast with A.",
+  "constraints": "Describes others or events, not the speaker's own deliberate actions. B is an observed fact, not a request or intention.",
+  "commonMistakes": "Using や否や or 次第 with Vた. Those take Vる and the V-stem.",
+  "compareWith": [
+   "g-totanni",
+   "g-ya-inaya",
+   "g-kanaikanoka"
+  ],
+  "comparisonNotes": "(か)と思うと = A, then suddenly B (contrast, observed). たとたん = right at the moment of A, B (often unexpected). や否や = Vる + 'the instant' (written). 次第 = V-stem + 'as soon as' (intention, future).",
+  "examples": [
+   {
+    "ja": "やっと晴れたかと思ったら、また降り出した。",
+    "en": "Just when it finally cleared up, it started raining again."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-katoomouto-1",
+    "sentence": "空が急に暗くなった（　　）、激しい雨が降り出した。",
+    "hint": "no sooner had… than",
+    "answer": "かと思うと",
+    "explanation": "Vた + かと思うと: A, then suddenly B.",
+    "translation": "No sooner had the sky gone dark than heavy rain started.",
+    "distractors": [
+     "や否や",
+     "次第",
+     "最中に"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "と思うと",
+      "note": "Same."
+     },
+     {
+      "answer": "かと思ったら",
+      "note": "Same."
+     },
+     {
+      "answer": "と思ったら",
+      "note": "Same."
+     },
+     {
+      "answer": "とたん",
+      "note": "Focuses on the exact instant."
+     },
+     {
+      "answer": "とたんに",
+      "note": "Same."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "や否や",
+      "why": "や否や follows the dictionary form (暗くなるや否や).",
+      "itemId": "g-ya-inaya"
+     },
+     {
+      "answer": "次第",
+      "why": "次第 follows the V-stem and is used for planned future actions.",
+      "itemId": "g-shidai"
+     }
+    ]
+   },
+   {
+    "id": "g-katoomouto-2",
+    "sentence": "子どもはさっきまで泣いていた（　　）、もう笑っている。",
+    "hint": "I thought (it was crying), but already…",
+    "answer": "かと思ったら",
+    "explanation": "Contrast with what you'd just observed → (か)と思ったら.",
+    "translation": "The child was crying a moment ago, and now it's already laughing.",
+    "distractors": [
+     "とたんに",
+     "次第",
+     "うちに"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "と思ったら",
+      "note": "Same."
+     },
+     {
+      "answer": "かと思うと",
+      "note": "Same."
+     },
+     {
+      "answer": "と思うと",
+      "note": "Same."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "とたんに",
+      "why": "とたん follows Vた of a change (泣き出したとたん), not an ongoing 〜ていた.",
+      "itemId": "g-totanni"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-ippouda",
+  "category": "grammar",
+  "level": "N2",
+  "title": "一方だ / ばかりだ（変化）",
+  "meaning": "keeps on (getting more / worse): one-way change",
+  "formation": "Vる (change verbs: 増える・減る・悪化する・進む) + 一方だ / ばかりだ",
+  "register": "Neutral–written",
+  "nuance": "A trend that keeps moving in one direction. ばかりだ is usually a bad direction. 一方だ is more neutral.",
+  "constraints": "Only verbs of change.",
+  "commonMistakes": "Using つつある with the dictionary form (つつある needs the V-stem).",
+  "compareWith": [
+   "g-tsutsuaru",
+   "g-nitsurete"
+  ],
+  "comparisonNotes": "一方だ = keeps going one way (often getting worse). つつある = is in the process of changing (V-stem). につれて = as A changes, B changes.",
+  "examples": [
+   {
+    "ja": "物価は上がる一方だ。",
+    "en": "Prices just keep going up."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-ippouda-1",
+    "sentence": "駅前に大型店ができてから、商店街の客は減る（　　）。",
+    "hint": "keeps decreasing",
+    "answer": "一方だ",
+    "explanation": "Vる + 一方だ = a one-way trend.",
+    "translation": "Since the big store opened by the station, the shopping street has kept losing customers.",
+    "distractors": [
+     "つつある",
+     "しかない",
+     "ところだ"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "ばかりだ",
+      "note": "Same, with a negative tone."
+     },
+     {
+      "answer": "一方です",
+      "note": "Polite."
+     },
+     {
+      "answer": "ばかりです",
+      "note": "Polite."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "つつある",
+      "why": "つつある follows the V-stem: 減りつつある.",
+      "itemId": "g-tsutsuaru"
+     },
+     {
+      "answer": "しかない",
+      "why": "しかない = have no choice but to.",
+      "itemId": "g-shikanai"
+     }
+    ]
+   },
+   {
+    "id": "g-ippouda-2",
+    "sentence": "治療を始めたのに、祖父の症状は悪くなる（　　）だ。",
+    "hint": "only keeps getting worse",
+    "answer": "ばかり",
+    "explanation": "Vる + ばかりだ = keeps getting worse.",
+    "translation": "Even though treatment started, my grandfather's symptoms just keep getting worse.",
+    "distractors": [
+     "ところ",
+     "ほう",
+     "べき"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "一方",
+      "note": "Same."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ところ",
+      "why": "悪くなるところだ = is about to get worse. It doesn't express a continuing trend.",
+      "itemId": "g-tokorodatta"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-youtoshiteiru",
+  "category": "grammar",
+  "level": "N2",
+  "title": "（よ）うとしている / （よ）うとしない",
+  "meaning": "is about to; is trying to / refuses to",
+  "formation": "V volitional + としている ・ V volitional + としない",
+  "register": "Neutral; としている is often literary when used for change",
+  "nuance": "(1) A change is on the verge of happening (日が沈もうとしている). (2) An attempt. 〜ようとしない = someone else refuses to.",
+  "constraints": "〜ようとしない is used about others, not yourself.",
+  "commonMistakes": "Using つつある with the volitional form.",
+  "compareWith": [
+   "g-tsutsuaru",
+   "g-ippouda"
+  ],
+  "comparisonNotes": "(よ)うとしている = right on the verge of. つつある = in progress (V-stem). (よ)うとしない = won't (refuses).",
+  "examples": [
+   {
+    "ja": "長い冬が終わろうとしている。",
+    "en": "The long winter is about to end."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-youtoshiteiru-1",
+    "sentence": "長かった夏休みも、もうすぐ終わろう（　　）。",
+    "hint": "is about to (end)",
+    "answer": "としている",
+    "explanation": "Volitional + としている = on the verge of.",
+    "translation": "The long summer holidays are about to end.",
+    "distractors": [
+     "つつある",
+     "一方だ",
+     "ばかりだ"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "とする",
+      "note": "Same, more literary."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "つつある",
+      "why": "つつある follows the V-stem: 終わりつつある.",
+      "itemId": "g-tsutsuaru"
+     }
+    ]
+   },
+   {
+    "id": "g-youtoshiteiru-2",
+    "sentence": "何度注意しても、息子は宿題をやろう（　　）。",
+    "hint": "refuses to",
+    "answer": "としない",
+    "explanation": "Volitional + としない = (someone) won't do it.",
+    "translation": "No matter how many times I tell him, my son won't do his homework.",
+    "distractors": [
+     "としている",
+     "ことはない",
+     "わけだ"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "ともしない",
+      "note": "Stronger: won't even try."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "としている",
+      "why": "That means 'is about to do it', the opposite of the complaint."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-tehajimete",
+  "category": "grammar",
+  "level": "N2",
+  "title": "てはじめて",
+  "meaning": "only after A did B; not until A",
+  "formation": "Vて + はじめて",
+  "register": "Neutral",
+  "nuance": "B (a realization or ability) only happens once A has happened.",
+  "constraints": "B is often わかる, 気づく or できる.",
+  "commonMistakes": "Using た上で, which is a deliberate first step, not a realization.",
+  "compareWith": [
+   "g-tekaradenaito",
+   "g-uede",
+   "g-teirai"
+  ],
+  "comparisonNotes": "てはじめて = only after A, B (often a realization). てからでないと = unless A first, B is impossible. た上で = after doing A carefully, then B. て以来 = ever since A (a continuing state).",
+  "examples": [
+   {
+    "ja": "親になってはじめて、親の苦労がわかった。",
+    "en": "It wasn't until I became a parent that I understood my parents' struggles."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-tehajimete-1",
+    "sentence": "病気になって（　　）、健康のありがたさがわかった。",
+    "hint": "only after (did I realize)",
+    "answer": "はじめて",
+    "reading": "はじめて",
+    "explanation": "Vて + はじめて + a realization.",
+    "translation": "It was only when I got sick that I appreciated good health.",
+    "distractors": [
+     "以来",
+     "ばかり",
+     "最中"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "初めて",
+      "note": "Kanji form."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "から",
+      "note": "Just 'after'. It loses the 'only then' realization."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "以来",
+      "why": "て以来 needs a continuing state in B (ever since…). A realization is a single event.",
+      "itemId": "g-teirai"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-teirai",
+  "category": "grammar",
+  "level": "N2",
+  "title": "て以来 / てこのかた",
+  "meaning": "ever since",
+  "formation": "Vて + 以来 ・ N + 以来 ・ Vて + このかた (written)",
+  "register": "Neutral–written",
+  "nuance": "A state or situation that has continued from a past point to now.",
+  "constraints": "B is a continuing state, not a single later event. Not used for the very recent past.",
+  "commonMistakes": "Using 以来 with a single event in B.",
+  "compareWith": [
+   "g-tehajimete",
+   "g-kiri"
+  ],
+  "comparisonNotes": "て以来 = ever since (continuing). てはじめて = only after (realization). たきり = since A, nothing has followed.",
+  "examples": [
+   {
+    "ja": "日本に来て以来、ずっとこの町に住んでいる。",
+    "en": "I've lived in this town ever since coming to Japan."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-teirai-1",
+    "sentence": "大学を卒業して（　　）、彼とは一度も会っていない。",
+    "hint": "ever since",
+    "answer": "以来",
+    "explanation": "Continuing state (haven't met once) since graduating.",
+    "translation": "I haven't seen him once since we graduated from university.",
+    "distractors": [
+     "はじめて",
+     "ばかり",
+     "次第"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "から",
+      "note": "Plain 'since'."
+     },
+     {
+      "answer": "このかた",
+      "note": "Written."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "はじめて",
+      "why": "てはじめて leads to a new realization, not a continuing state.",
+      "itemId": "g-tehajimete"
+     }
+    ]
+   },
+   {
+    "id": "g-teirai-2",
+    "sentence": "去年の事故（　　）、この道路は夜間通行止めになっている。",
+    "hint": "since (N)",
+    "answer": "以来",
+    "explanation": "N + 以来 = since.",
+    "translation": "Since last year's accident, this road has been closed at night.",
+    "distractors": [
+     "にあたって",
+     "につき",
+     "に先立って"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "から",
+      "note": "Plain."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "にあたって",
+      "why": "にあたって = on the occasion of (often a start). It doesn't express a continuing state.",
+      "itemId": "g-niatatte"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-tekaradenaito",
+  "category": "grammar",
+  "level": "N2",
+  "title": "てからでないと / てからでなければ",
+  "meaning": "not until A is done; unless A first",
+  "formation": "Vて + からでないと / からでなければ + negative / difficult",
+  "register": "Neutral",
+  "nuance": "A must be done first, otherwise B is impossible.",
+  "constraints": "B is negative or difficult (〜できない, 〜無理だ).",
+  "commonMistakes": "Using plain から, which would mean 'after A, I can't'.",
+  "compareWith": [
+   "g-naikotoniha",
+   "g-tehajimete"
+  ],
+  "comparisonNotes": "てからでないと = A must come first. ないことには = unless A, nothing can start. てはじめて = only after A (a realization).",
+  "examples": [
+   {
+    "ja": "両親に相談してからでないと、決められません。",
+    "en": "I can't decide until I've talked to my parents."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-tekaradenaito-1",
+    "sentence": "内容をよく確認して（　　）、この書類にはサインできません。",
+    "hint": "not until I've checked",
+    "answer": "からでないと",
+    "explanation": "A first, otherwise B is impossible.",
+    "translation": "I can't sign this document until I've checked it carefully.",
+    "distractors": [
+     "以来",
+     "はじめて",
+     "ばかりに"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "からでなければ",
+      "note": "Same."
+     },
+     {
+      "answer": "からじゃないと",
+      "note": "Casual."
+     },
+     {
+      "answer": "からでなきゃ",
+      "note": "Casual."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "から",
+      "why": "'After checking, I can't sign' is the opposite meaning."
+     },
+     {
+      "answer": "以来",
+      "why": "て以来 = ever since.",
+      "itemId": "g-teirai"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-wohajime",
+  "category": "grammar",
+  "level": "N2",
+  "title": "をはじめ（として）/ をはじめとする",
+  "meaning": "starting with X; X and others",
+  "formation": "N + をはじめ(として) ・ N + をはじめとする + N",
+  "register": "Neutral–formal",
+  "nuance": "Names the most important or representative example, then 'and many others'.",
+  "constraints": "B usually includes a group (多くの・など・さまざまな).",
+  "commonMistakes": "Using からして, which singles out one example as evidence for a judgment, usually negative.",
+  "compareWith": [
+   "g-karashite",
+   "g-toitta"
+  ],
+  "comparisonNotes": "をはじめ = the representative example among many. からして = even X (a basic example, usually criticism). といった = 'such as' (several examples).",
+  "examples": [
+   {
+    "ja": "社長をはじめ、社員全員が出席した。",
+    "en": "Everyone, starting with the president, attended."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-wohajime-1",
+    "sentence": "会場には市長（　　）、多くの来賓が集まった。",
+    "hint": "starting with the mayor, many others",
+    "answer": "をはじめ",
+    "explanation": "Representative example + 多くの → をはじめ.",
+    "translation": "The mayor and many other guests gathered at the venue.",
+    "distractors": [
+     "からして",
+     "として",
+     "にとって"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "をはじめとして",
+      "note": "Same."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "からして",
+      "why": "からして singles out one example as evidence for a judgment, usually negative.",
+      "itemId": "g-karashite"
+     },
+     {
+      "answer": "として",
+      "why": "として = in the role of.",
+      "itemId": "g-toshite"
+     }
+    ]
+   },
+   {
+    "id": "g-wohajime-2",
+    "sentence": "京都には金閣寺（　　）有名な寺がたくさんある。",
+    "hint": "X and others (modifying a noun)",
+    "answer": "をはじめとする",
+    "explanation": "Modifying a noun: をはじめとする + N.",
+    "translation": "Kyoto has many famous temples, starting with Kinkaku-ji.",
+    "distractors": [
+     "からして",
+     "にとって",
+     "について"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "をはじめ",
+      "note": "Also natural."
+     },
+     {
+      "answer": "など",
+      "note": "Plain 'such as'."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "からして",
+      "why": "からして gives evidence for a judgment.",
+      "itemId": "g-karashite"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-karashite",
+  "category": "grammar",
+  "level": "N2",
+  "title": "からして / からすると",
+  "meaning": "(1) even X (the most basic example) (2) judging from",
+  "formation": "N + からして ・ N + からすると / からすれば (judging from)",
+  "register": "Neutral",
+  "nuance": "(1) Points to the most basic example to prove a (usually negative) judgment: even the name… (2) からすると = judging from evidence.",
+  "constraints": "Use (1) usually comes with a negative evaluation.",
+  "commonMistakes": "Using をはじめ, which is neutral and introduces many others.",
+  "compareWith": [
+   "g-wohajime",
+   "g-tomieru"
+  ],
+  "comparisonNotes": "からして = even X (criticism). からすると = judging from. をはじめ = representative example among many.",
+  "examples": [
+   {
+    "ja": "この店は看板からして怪しい。",
+    "en": "Even this shop's sign looks suspicious."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-karashite-1",
+    "sentence": "あのレストランは、店員の態度（　　）失礼で、二度と行きたくない。",
+    "hint": "even (the staff's attitude) is rude",
+    "answer": "からして",
+    "explanation": "Most basic example → a negative overall judgment.",
+    "translation": "At that restaurant, even the staff's attitude is rude. I never want to go back.",
+    "distractors": [
+     "をはじめ",
+     "として",
+     "にとって"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "からしても",
+      "note": "Same, stronger."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "をはじめ",
+      "why": "をはじめ is neutral and leads to 'many others'. It isn't evidence for criticism.",
+      "itemId": "g-wohajime"
+     },
+     {
+      "answer": "として",
+      "why": "として = in the role of.",
+      "itemId": "g-toshite"
+     }
+    ]
+   },
+   {
+    "id": "g-karashite-2",
+    "sentence": "彼の話し方（　　）、どうやら関西の出身らしい。",
+    "hint": "judging from",
+    "answer": "からすると",
+    "explanation": "Evidence → inference (らしい).",
+    "translation": "Judging from the way he talks, he seems to be from Kansai.",
+    "distractors": [
+     "をはじめ",
+     "にかけては",
+     "に限って"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "からして",
+      "note": "Also used for 'judging from'."
+     },
+     {
+      "answer": "からすれば",
+      "note": "Same."
+     },
+     {
+      "answer": "から見ると",
+      "note": "Same."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "をはじめ",
+      "why": "をはじめ lists examples. It isn't evidence for an inference.",
+      "itemId": "g-wohajime"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-nominarazu",
+  "category": "grammar",
+  "level": "N2",
+  "title": "のみならず",
+  "meaning": "not only… but also (formal)",
+  "formation": "N / plain (なA・N + である) + のみならず ・ sentence-initial: のみならず",
+  "register": "Formal, written",
+  "nuance": "A formal version of だけでなく / ばかりでなく.",
+  "constraints": "B often contains も.",
+  "commonMistakes": "Using に限らず after a clause. に限らず only follows nouns.",
+  "compareWith": [
+   "g-bakarika",
+   "g-wotowazu"
+  ],
+  "comparisonNotes": "のみならず = formal 'not only'. ばかりか = 'not only… even' (B is more surprising). に限らず = 'not limited to' (N only). はもとより = 'not to mention'.",
+  "examples": [
+   {
+    "ja": "この問題は国内のみならず、海外でも注目されている。",
+    "en": "This issue is attracting attention not only at home but also abroad."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nominarazu-1",
+    "sentence": "この問題は日本（　　）、世界中の国々が直面している。",
+    "hint": "not only Japan, but…",
+    "answer": "のみならず",
+    "explanation": "Formal 'not only'.",
+    "translation": "Not only Japan but countries all over the world face this problem.",
+    "distractors": [
+     "にかかわらず",
+     "にとって",
+     "として"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "だけでなく",
+      "note": "Plain."
+     },
+     {
+      "answer": "ばかりでなく",
+      "note": "Same."
+     },
+     {
+      "answer": "に限らず",
+      "note": "Natural after a noun."
+     },
+     {
+      "answer": "はもとより",
+      "note": "'not to mention Japan'."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "にかかわらず",
+      "why": "'Regardless of Japan' makes no sense.",
+      "itemId": "g-nikakawarazu"
+     }
+    ]
+   },
+   {
+    "id": "g-nominarazu-2",
+    "sentence": "彼は優れた研究者である（　　）、教育者としても尊敬されている。",
+    "hint": "not only is he…, he is also…",
+    "answer": "のみならず",
+    "explanation": "Clause (〜である) + のみならず.",
+    "translation": "He is not only an excellent researcher but also respected as a teacher.",
+    "distractors": [
+     "に限らず",
+     "にもかかわらず",
+     "からには"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "だけでなく",
+      "note": "Plain."
+     },
+     {
+      "answer": "ばかりでなく",
+      "note": "Same."
+     },
+     {
+      "answer": "ばかりか",
+      "note": "Same."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "に限らず",
+      "why": "に限らず attaches to nouns, not to a 〜である clause.",
+      "itemId": "g-wotowazu"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-nomotode",
+  "category": "grammar",
+  "level": "N2",
+  "title": "のもとで / のもとに",
+  "meaning": "under (guidance, conditions, a principle)",
+  "formation": "N + のもとで / のもとに (also 下)",
+  "register": "Formal",
+  "nuance": "もとで = under someone's guidance, or in an environment. もとに = under a principle, name or agreement (法のもとに平等).",
+  "constraints": "Not 'based on materials'; that is をもとに.",
+  "commonMistakes": "Confusing it with をもとに (based on).",
+  "compareWith": [
+   "g-nimotozuite"
+  ],
+  "comparisonNotes": "のもとで = under (guidance or an environment). をもとに = based on (material). に基づいて = on the basis of (rules or data).",
+  "examples": [
+   {
+    "ja": "青空のもとで運動会が行われた。",
+    "en": "The sports day was held under a blue sky."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nomotode-1",
+    "sentence": "私は大学で、山田教授の指導（　　）研究を続けてきた。",
+    "hint": "under (the professor's guidance)",
+    "answer": "のもとで",
+    "explanation": "Under someone's guidance → のもとで.",
+    "translation": "At university I continued my research under Professor Yamada's guidance.",
+    "distractors": [
+     "をもとに",
+     "に沿って",
+     "にとって"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "のもとに",
+      "note": "Also used."
+     },
+     {
+      "answer": "の下で",
+      "note": "Kanji."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "をもとに",
+      "why": "をもとに = based on material (data, stories). Guidance isn't material.",
+      "itemId": "g-nimotozuite"
+     },
+     {
+      "answer": "に沿って",
+      "why": "に沿って = in line with a plan or policy.",
+      "itemId": "g-nimotozuite"
+     }
+    ]
+   },
+   {
+    "id": "g-nomotode-2",
+    "sentence": "すべての国民は法（　　）平等である。",
+    "hint": "under (the law)",
+    "answer": "のもとに",
+    "explanation": "Under a principle → のもとに.",
+    "translation": "All citizens are equal under the law.",
+    "distractors": [
+     "に基づいて",
+     "をめぐって",
+     "について"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "の下に",
+      "note": "Kanji."
+     },
+     {
+      "answer": "のもとで",
+      "note": "Also used."
+     },
+     {
+      "answer": "の前に",
+      "note": "Also used: 'before the law'."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "に基づいて",
+      "why": "に基づいて modifies an action (judged based on the law), not a state of equality.",
+      "itemId": "g-nimotozuite"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-nitsukete",
+  "category": "grammar",
+  "level": "N2",
+  "title": "につけ（て）",
+  "meaning": "whenever (A, a feeling arises) / whether A or B",
+  "formation": "Vる + につけ(て) ・ 何かにつけ(て) ・ A につけ B につけ",
+  "register": "Neutral–written",
+  "nuance": "Each time A happens (seeing, hearing, thinking), a feeling or memory B comes naturally.",
+  "constraints": "A is usually 見る・聞く・思う・考える.",
+  "commonMistakes": "Using につれて (proportional change).",
+  "compareWith": [
+   "g-nitsurete"
+  ],
+  "comparisonNotes": "につけ = each time A, a feeling B. につれて = as A changes, B changes. たびに = every time (neutral).",
+  "examples": [
+   {
+    "ja": "この歌を聞くにつけ、故郷を思い出す。",
+    "en": "Whenever I hear this song, I think of home."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nitsukete-1",
+    "sentence": "この写真を見る（　　）、学生時代の楽しい日々を思い出す。",
+    "hint": "whenever (I see it, a memory comes)",
+    "answer": "につけ",
+    "explanation": "Seeing → a memory comes naturally.",
+    "translation": "Whenever I see this photo, I remember the happy days of my school life.",
+    "distractors": [
+     "につれて",
+     "に応じて",
+     "にかけては"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "につけて",
+      "note": "Same."
+     },
+     {
+      "answer": "たびに",
+      "note": "Plain 'every time'."
+     },
+     {
+      "answer": "と",
+      "note": "Plain."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "につれて",
+      "why": "につれて = as A changes, B changes. 見る isn't a gradual change.",
+      "itemId": "g-nitsurete"
+     }
+    ]
+   },
+   {
+    "id": "g-nitsukete-2",
+    "sentence": "母は何か（　　）私に電話をしてくる。",
+    "hint": "at every opportunity",
+    "answer": "につけて",
+    "explanation": "Set phrase: 何かにつけて = at every opportunity.",
+    "translation": "My mother calls me at the slightest excuse.",
+    "distractors": [
+     "について",
+     "につれて",
+     "に対して"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "につけ",
+      "note": "Same."
+     },
+     {
+      "answer": "あるたびに",
+      "note": "'every time something happens'."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "について",
+      "why": "何かについて = about something. That's a different meaning.",
+      "itemId": "g-nitsuite"
+     },
+     {
+      "answer": "につれて",
+      "why": "Proportional change.",
+      "itemId": "g-nitsurete"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-tatokoro",
+  "category": "grammar",
+  "level": "N2",
+  "title": "たところ",
+  "meaning": "when I did A, (it turned out) B",
+  "formation": "Vた + ところ",
+  "register": "Neutral; reports",
+  "nuance": "A is the speaker's action. B is an outcome they discovered, often unexpected.",
+  "constraints": "B is past and is a discovery, not the speaker's intention.",
+  "commonMistakes": "Confusing it with たところで ('even if… no use').",
+  "compareWith": [
+   "g-tatokorode",
+   "g-ageku"
+  ],
+  "comparisonNotes": "たところ = I did A and found B. たところで = even if you do A, (no use). たあげく = after much A, (bad) final outcome.",
+  "examples": [
+   {
+    "ja": "先生に相談したところ、快く引き受けてくださった。",
+    "en": "When I consulted my teacher, they kindly agreed."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-tatokoro-1",
+    "sentence": "駅前の店に問い合わせた（　　）、その商品はもう売り切れだと言われた。",
+    "hint": "when I asked, (I found)…",
+    "answer": "ところ",
+    "explanation": "Action → discovered outcome.",
+    "translation": "When I asked the shop by the station, I was told the item was already sold out.",
+    "distractors": [
+     "ところで",
+     "あげく",
+     "とたん"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "ら",
+      "note": "Vたら (discovery)."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ところで",
+      "why": "たところで = even if (it's no use). B would need a negative judgment.",
+      "itemId": "g-tatokorode"
+     },
+     {
+      "answer": "あげく",
+      "why": "あげく = after much (trouble). One phone call isn't a long struggle.",
+      "itemId": "g-ageku"
+     }
+    ]
+   },
+   {
+    "id": "g-tatokoro-2",
+    "sentence": "試しに薬を変えてみた（　　）、症状がすっかり良くなった。",
+    "hint": "when I tried, it turned out…",
+    "answer": "ところ",
+    "explanation": "Action → discovered outcome.",
+    "translation": "When I tried switching medicine, my symptoms cleared up completely.",
+    "distractors": [
+     "ところで",
+     "末に",
+     "ばかりに"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "ら",
+      "note": "Vたら."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ところで",
+      "why": "'Even if I switch, …' needs a negative conclusion.",
+      "itemId": "g-tatokorode"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-kiri",
+  "category": "grammar",
+  "level": "N2",
+  "title": "きり / っきり / たきり",
+  "meaning": "only (二人きり) / since A, nothing after (たきり)",
+  "formation": "N + きり ・ Vた + きり〜ない",
+  "register": "Neutral; っきり is casual",
+  "nuance": "(1) only, just. (2) Vたきり = A happened and the expected next thing never came.",
+  "constraints": "Vたきり is usually followed by a negative.",
+  "commonMistakes": "Using たばかり ('just did'), which has the opposite feel.",
+  "compareWith": [
+   "g-teirai",
+   "g-zujimai"
+  ],
+  "comparisonNotes": "たきり〜ない = since A, nothing. て以来 = ever since (a continuing state). たばかり = just did.",
+  "examples": [
+   {
+    "ja": "彼とは去年一度会ったきりだ。",
+    "en": "I've only met him once, last year."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-kiri-1",
+    "sentence": "兄は朝出かけた（　　）、夜になってもまだ帰ってこない。",
+    "hint": "left and never came back",
+    "answer": "きり",
+    "explanation": "Vたきり + negative: since leaving, no return.",
+    "translation": "My brother went out this morning and still hasn't come back, even now at night.",
+    "distractors": [
+     "ばかり",
+     "ところ",
+     "以来"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "っきり",
+      "note": "Casual."
+     },
+     {
+      "answer": "まま",
+      "note": "Natural: 'went out and stayed out'."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ばかり",
+      "why": "出かけたばかり = has just left. That contradicts 'still not back at night'."
+     }
+    ]
+   },
+   {
+    "id": "g-kiri-2",
+    "sentence": "久しぶりに母と二人（　　）で旅行した。",
+    "hint": "just the two of us",
+    "answer": "きり",
+    "explanation": "N + きり = only.",
+    "translation": "For the first time in ages, I went on a trip with just my mother.",
+    "distractors": [
+     "ばかり",
+     "ほど",
+     "くらい"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "っきり",
+      "note": "Casual."
+     },
+     {
+      "answer": "だけ",
+      "note": "Plain."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ばかり",
+      "why": "二人ばかり = about two people. That doesn't fit."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-tokorodatta",
+  "category": "grammar",
+  "level": "N2",
+  "title": "ところだった",
+  "meaning": "almost (did); narrowly avoided",
+  "formation": "Vる + ところだった (often with もう少しで / 危うく)",
+  "register": "Neutral",
+  "nuance": "A bad thing very nearly happened but didn't.",
+  "constraints": "Uses the dictionary form. Vたところだった means 'had just done', which is different.",
+  "commonMistakes": "Using ところだ, which means 'about to'.",
+  "compareWith": [
+   "g-tatokoro"
+  ],
+  "comparisonNotes": "Vるところだった = almost happened. Vるところだ = about to. Vたところだ = just did.",
+  "examples": [
+   {
+    "ja": "寝坊して、遅刻するところだった。",
+    "en": "I overslept and was almost late."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-tokorodatta-1",
+    "sentence": "もう少しで電車に乗り遅れる（　　）。",
+    "hint": "almost missed",
+    "answer": "ところだった",
+    "explanation": "もう少しで + Vる + ところだった.",
+    "translation": "I very nearly missed the train.",
+    "distractors": [
+     "ばかりだ",
+     "一方だ",
+     "わけだ"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "ところでした",
+      "note": "Polite."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ところだ",
+      "why": "Present: 'I'm about to miss it'. It doesn't match the past 'almost'."
+     },
+     {
+      "answer": "ばかりだ",
+      "why": "'Keeps getting worse'. Wrong meaning.",
+      "itemId": "g-ippouda"
+     }
+    ]
+   },
+   {
+    "id": "g-tokorodatta-2",
+    "sentence": "危うく大事な書類を捨てる（　　）だった。",
+    "hint": "nearly threw away",
+    "answer": "ところ",
+    "explanation": "危うく + Vるところだった.",
+    "translation": "I almost threw away an important document.",
+    "distractors": [
+     "ばかり",
+     "一方",
+     "はず"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "ばかり",
+      "why": "Wrong meaning."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-zujimai",
+  "category": "grammar",
+  "level": "N2",
+  "title": "ずじまい",
+  "meaning": "ended up never doing (and the chance is gone)",
+  "formation": "V-ない stem + ずじまい (する → せずじまい)",
+  "register": "Neutral; slightly regretful",
+  "nuance": "Intended to do A, but it never happened and now it's too late.",
+  "constraints": "Past, with regret.",
+  "commonMistakes": "Confusing it with ずに済む ('was spared from').",
+  "compareWith": [
+   "g-kiri",
+   "g-sueni"
+  ],
+  "comparisonNotes": "ずじまい = never got to do it (regret). ずに済んだ = didn't have to (relief).",
+  "examples": [
+   {
+    "ja": "忙しくて、結局その映画は見ずじまいだった。",
+    "en": "I was busy and never got to see that film."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-zujimai-1",
+    "sentence": "旅行中は忙しくて、楽しみにしていた温泉には行か（　　）だった。",
+    "hint": "never got to go",
+    "answer": "ずじまい",
+    "explanation": "Wanted to go, never did, and the trip is over.",
+    "translation": "I was so busy on the trip that I never made it to the hot spring I'd looked forward to.",
+    "distractors": [
+     "ずに済ん",
+     "ざるを得ない",
+     "ずにはいられない"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "ないまま",
+      "note": "'without going'. Natural."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ずに済ん",
+      "why": "ずに済む = was spared from going. That's the opposite feeling."
+     }
+    ]
+   },
+   {
+    "id": "g-zujimai-2",
+    "sentence": "結局、彼の本当の気持ちは聞け（　　）に終わった。",
+    "hint": "never managed to ask",
+    "answer": "ずじまい",
+    "explanation": "〜ずじまいに終わる = it ended without ever happening.",
+    "translation": "In the end, I never got to hear how he really felt.",
+    "distractors": [
+     "ないで",
+     "ずに",
+     "ないうちに"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "ないで",
+      "why": "聞けないでに終わった is ungrammatical."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ }
+]

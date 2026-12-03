@@ -15,11 +15,11 @@ A mobile-first study app (it can also be installed as an offline web app):
 
 | Category | Items | Questions |
 |---|---|---|
-| Grammar (contrast sets) | 85 | 112 |
-| Collocations | 41 | 41 |
-| Similar words / homophones | 19 | 30 |
+| Grammar (contrast sets) | 142 | 212 |
+| Collocations and idioms | 51 | 97 |
+| Similar words, homophones, paraphrase pairs | 33 | 119 |
 | Long/short vowels, っ, spelling | 48 | 48 |
-| Word formation | 7 | 45 |
+| Word formation | 17 | 136 |
 
 Each `content/*.json` file is an array of items. **New files are picked up automatically.**
 `npm run validate-content` checks ids, gap markers and cross-references, and runs on every build.
@@ -93,5 +93,5 @@ npm run preview      # serve the build on your LAN — open http://<PC-IP>:4173 
 
 - No cross-device sync. Export/import is manual.
 - The answer key isn't exhaustive. Unlisted valid answers fall back to self-judgement.
-- Content is a focused starter set, not a complete N2 syllabus. Add your own items via **Add**,
+- Content covers the N2 grammar points of a standard N2 syllabus and the main vocabulary trap groups, but it isn't exhaustive. Add your own items via **Add**,
   or add JSON files to `/content`.

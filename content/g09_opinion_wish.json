@@ -1,0 +1,1017 @@
+[
+ {
+  "id": "g-tomieru",
+  "category": "grammar",
+  "level": "N2",
+  "title": "とみえる / とみえて",
+  "meaning": "it seems (inferred from what you can see)",
+  "formation": "plain + とみえる / とみえて",
+  "register": "Written",
+  "nuance": "The speaker infers someone else's state from observation.",
+  "constraints": "About others or a situation, not yourself.",
+  "commonMistakes": "Using ものだから, which is a personal excuse.",
+  "compareWith": [
+   "g-nichigainai",
+   "g-karashite"
+  ],
+  "comparisonNotes": "とみえて = apparently (inferred from evidence). らしい / ようだ = plain versions. に違いない = surely (a stronger guess).",
+  "examples": [
+   {
+    "ja": "彼はよほど疲れていたとみえて、すぐに寝てしまった。",
+    "en": "He must have been really tired, as he fell asleep right away."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-tomieru-1",
+    "sentence": "子どもたちは遊び疲れた（　　）、車の中でぐっすり眠っている。",
+    "hint": "apparently (from what I see)",
+    "answer": "とみえて",
+    "explanation": "Inference from observation.",
+    "translation": "The children must be worn out from playing. They're fast asleep in the car.",
+    "distractors": [
+     "ものだから",
+     "ばかりに",
+     "からには"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "らしく",
+      "note": "Same."
+     },
+     {
+      "answer": "ようで",
+      "note": "Same."
+     },
+     {
+      "answer": "のか",
+      "note": "'Maybe because'."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ものだから",
+      "why": "ものだから gives the speaker's own excuse, not an inference.",
+      "itemId": "g-monodakara"
+     }
+    ]
+   },
+   {
+    "id": "g-tomieru-2",
+    "sentence": "彼はよほど腹が減っていた（　　）、ご飯を三杯もおかわりした。",
+    "hint": "he must have been hungry",
+    "answer": "とみえて",
+    "explanation": "Inference from observation.",
+    "translation": "He must have been really hungry. He had three bowls of rice.",
+    "distractors": [
+     "ばかりに",
+     "だけに",
+     "以上"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "らしく",
+      "note": "Same."
+     },
+     {
+      "answer": "ようで",
+      "note": "Same."
+     },
+     {
+      "answer": "のか",
+      "note": "Same."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ばかりに",
+      "why": "ばかりに = just because of A (a bad result).",
+      "itemId": "g-bakarini"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-mai",
+  "category": "grammar",
+  "level": "N2",
+  "title": "まい / ではあるまいか",
+  "meaning": "(1) won't (determination) (2) probably not (3) I suspect that…",
+  "formation": "Vる + まい (する → するまい・しまい ・ 来る → 来るまい・こまい) ・ 〜のではあるまいか",
+  "register": "Written, formal",
+  "nuance": "(1) Firm determination not to. (2) A negative guess. (3) ではあるまいか ≈ ではないだろうか.",
+  "constraints": "Use (1) is about the speaker.",
+  "commonMistakes": "Treating it as a plain negative.",
+  "compareWith": [
+   "g-youkamaika",
+   "g-monoka",
+   "g-nichigainai"
+  ],
+  "comparisonNotes": "まい = won't (resolve) / probably not. ものか = no way (emotional, spoken). ではあるまいか = I suspect that.",
+  "examples": [
+   {
+    "ja": "二度と同じ失敗はするまい。",
+    "en": "I won't make the same mistake twice."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-mai-1",
+    "sentence": "あんなにまずい店には、もう二度と行く（　　）と思った。",
+    "hint": "will never (resolve)",
+    "answer": "まい",
+    "explanation": "Vる + まい = determined not to.",
+    "translation": "I decided I'd never go back to such an awful restaurant.",
+    "distractors": [
+     "べきだ",
+     "はずだ",
+     "わけだ"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "ものか",
+      "note": "Spoken, emotional: no way!"
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "べきだ",
+      "why": "'Thought I should go' is the opposite."
+     },
+     {
+      "answer": "ない",
+      "why": "行くないと is ungrammatical."
+     }
+    ]
+   },
+   {
+    "id": "g-mai-2",
+    "sentence": "彼の話には、どこか嘘があるのでは（　　）か。",
+    "hint": "isn't it that… (I suspect)",
+    "answer": "あるまい",
+    "explanation": "〜のではあるまいか = I suspect that.",
+    "translation": "I suspect there's something false in his story.",
+    "distractors": [
+     "ある",
+     "あるべき",
+     "あるはず"
+    ],
+    "difficulty": 3,
+    "accept": [
+     {
+      "answer": "ない",
+      "note": "Plain: のではないか."
+     },
+     {
+      "answer": "ないだろう",
+      "note": "Plain."
+     },
+     {
+      "answer": "ないでしょう",
+      "note": "Polite."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ある",
+      "why": "あるか would ask the question, without the 'I suspect' meaning."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-youkamaika",
+  "category": "grammar",
+  "level": "N2",
+  "title": "（よ）うか〜まいか",
+  "meaning": "whether or not to (hesitation)",
+  "formation": "V volitional + か + Vる + まいか (迷う・悩む)",
+  "register": "Written–neutral",
+  "nuance": "Torn between doing and not doing.",
+  "constraints": "Followed by 迷う, 悩む or 考える.",
+  "commonMistakes": "Using ないか for the second half.",
+  "compareWith": [
+   "g-mai"
+  ],
+  "comparisonNotes": "しようかするまいか = whether to do it or not. しようかどうか = same, plainer.",
+  "examples": [
+   {
+    "ja": "言おうか言うまいか迷った。",
+    "en": "I hesitated over whether to say it."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-youkamaika-1",
+    "sentence": "留学しようかする（　　）か、もう一か月も迷っている。",
+    "hint": "whether or not to",
+    "answer": "まい",
+    "explanation": "VようかVるまいか.",
+    "translation": "I've been agonizing for a month over whether to study abroad.",
+    "distractors": [
+     "ない",
+     "べき",
+     "はず"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "ない",
+      "why": "するないか is ungrammatical."
+     },
+     {
+      "answer": "べき",
+      "why": "するべきか = whether I should. That breaks the pair."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-toiumonoda",
+  "category": "grammar",
+  "level": "N2",
+  "title": "というものだ",
+  "meaning": "that's what (X) is; that's just (a natural conclusion)",
+  "formation": "plain + というものだ (often それが〜というものだ)",
+  "register": "Neutral",
+  "nuance": "The speaker's firm judgment about the nature of something.",
+  "constraints": "General truths or evaluations.",
+  "commonMistakes": "Confusing it with というものではない ('isn't necessarily').",
+  "compareWith": [
+   "g-toiumonodehanai",
+   "g-monoda"
+  ],
+  "comparisonNotes": "というものだ = that's what it is. というものではない = it's not necessarily so. ものだ = general truth or nostalgia.",
+  "examples": [
+   {
+    "ja": "それが親心というものだ。",
+    "en": "That's what a parent's love is."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-toiumonoda-1",
+    "sentence": "新入社員にいきなり一人で営業に行かせるのは無理（　　）。",
+    "hint": "that's just (unreasonable)",
+    "answer": "というものだ",
+    "explanation": "Firm judgment.",
+    "translation": "Sending a new employee out on sales calls alone straight away is just unreasonable.",
+    "distractors": [
+     "というものではない",
+     "にすぎない",
+     "わけではない"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "だ",
+      "note": "Plain."
+     },
+     {
+      "answer": "がある",
+      "note": "'Is a stretch'. Natural."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "というものではない",
+      "why": "It reverses the meaning ('it isn't necessarily unreasonable').",
+      "itemId": "g-toiumonodehanai"
+     }
+    ]
+   },
+   {
+    "id": "g-toiumonoda-2",
+    "sentence": "困ったときに助け合うのが、友達（　　）。",
+    "hint": "that's what friends are",
+    "answer": "というものだ",
+    "explanation": "The nature of something.",
+    "translation": "Helping each other in hard times is what friends are for.",
+    "distractors": [
+     "というものではない",
+     "にほかならない",
+     "わけがない"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "だ",
+      "note": "Plain."
+     },
+     {
+      "answer": "でしょう",
+      "note": "Plain."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "というものではない",
+      "why": "Reverses it.",
+      "itemId": "g-toiumonodehanai"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-toiumonodehanai",
+  "category": "grammar",
+  "level": "N2",
+  "title": "というものではない / というものでもない",
+  "meaning": "it's not (necessarily) the case that…",
+  "formation": "plain + というものではない / でもない (often 〜ばいい・〜ほどいい)",
+  "register": "Neutral",
+  "nuance": "A partial denial of a common assumption.",
+  "constraints": "Often with 〜ばいい / 〜さえすればいい.",
+  "commonMistakes": "Using わけがない, which is a total denial.",
+  "compareWith": [
+   "g-wakedehanai",
+   "g-tohakagiranai",
+   "g-toiumonoda"
+  ],
+  "comparisonNotes": "というものではない ≈ わけではない ≈ とは限らない = not necessarily. わけがない = absolutely not.",
+  "examples": [
+   {
+    "ja": "高ければいいというものではない。",
+    "en": "Expensive doesn't automatically mean good."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-toiumonodehanai-1",
+    "sentence": "練習は長くやればいい（　　）。大切なのは中身だ。",
+    "hint": "it's not necessarily the case",
+    "answer": "というものではない",
+    "explanation": "Partial denial of 'longer is better'.",
+    "translation": "Practising longer doesn't automatically make it better. What matters is the content.",
+    "distractors": [
+     "わけがない",
+     "というものだ",
+     "にすぎない"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "というものでもない",
+      "note": "Same."
+     },
+     {
+      "answer": "わけではない",
+      "note": "Same."
+     },
+     {
+      "answer": "とは限らない",
+      "note": "Same."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "わけがない",
+      "why": "わけがない = absolutely not. Too strong, and the logic differs.",
+      "itemId": "g-wakeganai"
+     },
+     {
+      "answer": "というものだ",
+      "why": "Opposite meaning.",
+      "itemId": "g-toiumonoda"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-shikanai",
+  "category": "grammar",
+  "level": "N2",
+  "title": "しかない / よりほかない / ほかはない",
+  "meaning": "have no choice but to",
+  "formation": "Vる + しかない / よりほか(は)ない / ほかない",
+  "register": "Neutral; よりほかない is more written",
+  "nuance": "The only remaining option.",
+  "constraints": "Takes the dictionary form.",
+  "commonMistakes": "Using ざるを得ない after the dictionary form (it needs the ない-stem).",
+  "compareWith": [
+   "g-zaruwoenai"
+  ],
+  "comparisonNotes": "しかない = the only option. ざるを得ない = forced to (ない-stem + ざる). ほかない = written.",
+  "examples": [
+   {
+    "ja": "こうなったら、やるしかない。",
+    "en": "At this point, there's nothing for it but to do it."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-shikanai-1",
+    "sentence": "終電を逃したので、タクシーで帰る（　　）。",
+    "hint": "no choice but to",
+    "answer": "しかない",
+    "explanation": "Only option left.",
+    "translation": "I missed the last train, so I have no choice but to take a taxi home.",
+    "distractors": [
+     "ざるを得ない",
+     "べきだ",
+     "ことはない"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "ほかない",
+      "note": "Same."
+     },
+     {
+      "answer": "よりほかない",
+      "note": "Same."
+     },
+     {
+      "answer": "よりほかはない",
+      "note": "Same."
+     },
+     {
+      "answer": "しかありません",
+      "note": "Polite."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ざるを得ない",
+      "why": "ざるを得ない needs the ない-stem: 帰らざるを得ない.",
+      "itemId": "g-zaruwoenai"
+     }
+    ]
+   },
+   {
+    "id": "g-shikanai-2",
+    "sentence": "誰も手伝ってくれないなら、自分でやるより（　　）。",
+    "hint": "no choice but",
+    "answer": "ほかない",
+    "explanation": "よりほかない.",
+    "translation": "If no one will help, I'll have to do it myself.",
+    "distractors": [
+     "ことはない",
+     "わけがない",
+     "べきだ"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "ほかはない",
+      "note": "Same."
+     },
+     {
+      "answer": "しかたがない",
+      "note": "Same."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "しかない",
+      "why": "よりしかない is non-standard. Use よりほかない or just やるしかない."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-beki",
+  "category": "grammar",
+  "level": "N2",
+  "title": "べきだ / べきではない / べきだった",
+  "meaning": "should / shouldn't (moral or social duty) / should have",
+  "formation": "Vる + べき (する → すべき / するべき)",
+  "register": "Neutral",
+  "nuance": "Principle-based obligation, stronger than ほうがいい.",
+  "constraints": "Not for laws (なければならない) or physical necessity.",
+  "commonMistakes": "Using ものだった ('used to') for 'should have'.",
+  "compareWith": [
+   "g-monoda",
+   "g-monoda"
+  ],
+  "comparisonNotes": "べきだ = should (principle). ものだ = that's what one does (social norm). ことだ = advice ('you'd better').",
+  "examples": [
+   {
+    "ja": "約束は守るべきだ。",
+    "en": "You should keep your promises."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-beki-1",
+    "sentence": "人の悪口を陰で言う（　　）。",
+    "hint": "shouldn't",
+    "answer": "べきではない",
+    "explanation": "Moral prohibition.",
+    "translation": "You shouldn't talk badly about people behind their backs.",
+    "distractors": [
+     "わけではない",
+     "はずがない",
+     "ことはない"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "ものではない",
+      "note": "Same, a social-norm feel."
+     },
+     {
+      "answer": "べきじゃない",
+      "note": "Casual."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "わけではない",
+      "why": "わけではない = it's not that…",
+      "itemId": "g-wakedehanai"
+     }
+    ]
+   },
+   {
+    "id": "g-beki-2",
+    "sentence": "あのとき、もっと早く医者に相談する（　　）。",
+    "hint": "should have",
+    "answer": "べきだった",
+    "explanation": "Regret: should have.",
+    "translation": "I should have consulted a doctor sooner.",
+    "distractors": [
+     "ものだった",
+     "はずだった",
+     "ところだった"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "べきでした",
+      "note": "Polite."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ものだった",
+      "why": "ものだった = used to (nostalgia).",
+      "itemId": "g-monoda"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-youdehanaika",
+  "category": "grammar",
+  "level": "N2",
+  "title": "（よ）うではないか / （よ）うじゃないか",
+  "meaning": "let's (a call to action)",
+  "formation": "V volitional + ではないか / じゃないか",
+  "register": "Speeches, formal appeals. じゃないか in speech",
+  "nuance": "A strong call to the audience to act together.",
+  "constraints": "Addressed to a group, including the speaker.",
+  "commonMistakes": "Confusing it with ではあるまいか ('I suspect').",
+  "compareWith": [
+   "g-mai"
+  ],
+  "comparisonNotes": "しようではないか = let's (appeal). のではあるまいか = I suspect that.",
+  "examples": [
+   {
+    "ja": "みんなで力を合わせようではないか。",
+    "en": "Let us all join forces."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-youdehanaika-1",
+    "sentence": "未来の子どもたちのために、美しい海を守ろう（　　）。",
+    "hint": "let's (appeal)",
+    "answer": "ではないか",
+    "explanation": "Volitional + ではないか = a call to action.",
+    "translation": "Let us protect our beautiful seas for future generations.",
+    "distractors": [
+     "ではあるまいか",
+     "とは限らない",
+     "わけではない"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "じゃないか",
+      "note": "Spoken."
+     },
+     {
+      "answer": "ではありませんか",
+      "note": "Polite."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ではあるまいか",
+      "why": "= I suspect. It follows the plain form, not the volitional.",
+      "itemId": "g-mai"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-kotohanai",
+  "category": "grammar",
+  "level": "N2",
+  "title": "ことはない",
+  "meaning": "there's no need to",
+  "formation": "Vる + ことはない",
+  "register": "Neutral",
+  "nuance": "Reassurance or advice: you don't need to.",
+  "constraints": "Vたことはない = have never. That's different.",
+  "commonMistakes": "Using わけがない or ものではない.",
+  "compareWith": [
+   "g-monoda",
+   "g-beki"
+  ],
+  "comparisonNotes": "ことはない = no need. ものではない = shouldn't (norm). わけがない = can't be.",
+  "examples": [
+   {
+    "ja": "心配することはないよ。",
+    "en": "There's no need to worry."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-kotohanai-1",
+    "sentence": "小さなミスなんだから、そんなに落ち込む（　　）よ。",
+    "hint": "no need to",
+    "answer": "ことはない",
+    "explanation": "Reassurance.",
+    "translation": "It was a tiny mistake, so there's no need to be that down.",
+    "distractors": [
+     "わけがない",
+     "はずがない",
+     "べきだ"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "ことない",
+      "note": "Casual."
+     },
+     {
+      "answer": "必要はない",
+      "note": "Same."
+     },
+     {
+      "answer": "ことはありません",
+      "note": "Polite."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "ものではない",
+      "note": "Sounds like a scolding: you shouldn't get depressed."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "わけがない",
+      "why": "= it can't be. Wrong meaning.",
+      "itemId": "g-wakeganai"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-monoka",
+  "category": "grammar",
+  "level": "N2",
+  "title": "ものか / もんか",
+  "meaning": "absolutely not; as if I would!",
+  "formation": "plain + ものか / もんか / ものですか",
+  "register": "Spoken, emotional",
+  "nuance": "Rejects an idea strongly and emotionally.",
+  "constraints": "Expresses the speaker's own refusal or denial.",
+  "commonMistakes": "Confusing it with ことか ('how…!').",
+  "compareWith": [
+   "g-wakeganai",
+   "g-mai",
+   "g-naimonoka"
+  ],
+  "comparisonNotes": "ものか = no way. まい = won't (written resolve). わけがない = impossible (logic). ないものか = isn't there some way (wish).",
+  "examples": [
+   {
+    "ja": "あんな人に負けるものか。",
+    "en": "As if I'd lose to someone like that!"
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-monoka-1",
+    "sentence": "あんな失礼な人の店で、二度と買い物なんかする（　　）。",
+    "hint": "no way (will I)",
+    "answer": "ものか",
+    "explanation": "Strong emotional refusal.",
+    "translation": "No way will I ever shop at that rude person's store again.",
+    "distractors": [
+     "ことか",
+     "わけではない",
+     "ものだ"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "もんか",
+      "note": "Casual."
+     },
+     {
+      "answer": "ものですか",
+      "note": "Polite."
+     },
+     {
+      "answer": "まい",
+      "note": "Written resolve."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ことか",
+      "why": "ことか = how…! (exclamation of degree).",
+      "itemId": "g-kotoka"
+     },
+     {
+      "answer": "わけではない",
+      "why": "= it's not that…",
+      "itemId": "g-wakedehanai"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-taimonoda",
+  "category": "grammar",
+  "level": "N2",
+  "title": "たいものだ / てほしいものだ",
+  "meaning": "I really wish (heartfelt)",
+  "formation": "V-stem + たいものだ ・ Vて + ほしいものだ",
+  "register": "Neutral–written",
+  "nuance": "A deep, heartfelt wish.",
+  "constraints": "たいものだ is about the speaker. てほしいものだ is about others.",
+  "commonMistakes": "Mixing up whose action it is.",
+  "compareWith": [
+   "g-monoda"
+  ],
+  "comparisonNotes": "たいものだ = I'd love to. てほしいものだ = I wish someone would. ものだ = general truth.",
+  "examples": [
+   {
+    "ja": "早く平和な世の中になってほしいものだ。",
+    "en": "I truly wish the world would become peaceful soon."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-taimonoda-1",
+    "sentence": "一度でいいから、オーロラを自分の目で見（　　）。",
+    "hint": "I'd love to (see)",
+    "answer": "たいものだ",
+    "explanation": "Speaker's heartfelt wish.",
+    "translation": "Just once, I'd love to see the aurora with my own eyes.",
+    "distractors": [
+     "るものだ",
+     "たものだ",
+     "るべきだ"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "たい",
+      "note": "Plain."
+     },
+     {
+      "answer": "たいものです",
+      "note": "Polite."
+     },
+     {
+      "answer": "てみたい",
+      "note": "Gap after 見: 'want to try seeing'."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "てほしいものだ",
+      "why": "てほしい is a wish about someone else's action. And 見てほしいものだ doesn't fit after 見."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-naimonoka",
+  "category": "grammar",
+  "level": "N2",
+  "title": "ないもの（だろう）か",
+  "meaning": "isn't there some way to…? (wishing)",
+  "formation": "Vない + ものか / ものだろうか (often 何とか)",
+  "register": "Neutral–written",
+  "nuance": "Wishing for something difficult to become possible.",
+  "constraints": "Often with a potential verb.",
+  "commonMistakes": "Confusing it with ものか ('no way').",
+  "compareWith": [
+   "g-monoka"
+  ],
+  "comparisonNotes": "ないものか = I wish there were a way. ものか = no way!",
+  "examples": [
+   {
+    "ja": "何とかもっと安く買えないものか。",
+    "en": "Isn't there some way to buy it cheaper?"
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-naimonoka-1",
+    "sentence": "何とかこの渋滞を避けられ（　　）。",
+    "hint": "isn't there some way…?",
+    "answer": "ないものか",
+    "explanation": "Wish for something difficult.",
+    "translation": "Isn't there some way to avoid this traffic jam?",
+    "distractors": [
+     "るものか",
+     "ることか",
+     "ないことか"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "ないものだろうか",
+      "note": "Same."
+     },
+     {
+      "answer": "ないかな",
+      "note": "Casual."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "るものか",
+      "why": "避けられるものか = 'as if I could avoid it!'. The opposite.",
+      "itemId": "g-monoka"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-monogaaru",
+  "category": "grammar",
+  "level": "N2",
+  "title": "ものがある",
+  "meaning": "there is something (about it) that…",
+  "formation": "plain + ものがある",
+  "register": "Written–neutral",
+  "nuance": "The speaker senses a quality in something.",
+  "constraints": "A is a feeling or quality (感じる・心を打つ・すばらしい).",
+  "commonMistakes": "Using ことがある ('sometimes happens').",
+  "compareWith": [
+   "g-monoda"
+  ],
+  "comparisonNotes": "ものがある = there's something (moving, etc.) about it. ことがある = sometimes.",
+  "examples": [
+   {
+    "ja": "彼の作品には人を引きつけるものがある。",
+    "en": "There's something captivating about his work."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-monogaaru-1",
+    "sentence": "この新人の演奏には、人の心を打つ（　　）。",
+    "hint": "there's something (moving)",
+    "answer": "ものがある",
+    "explanation": "Sensing a quality.",
+    "translation": "There's something moving about this newcomer's playing.",
+    "distractors": [
+     "ことがある",
+     "わけがある",
+     "はずがある"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "ところがある",
+      "note": "Same."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ことがある",
+      "why": "ことがある = it sometimes happens."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-kotoka",
+  "category": "grammar",
+  "level": "N2",
+  "title": "ことか / ことだろう",
+  "meaning": "how (very)…! (exclamation)",
+  "formation": "Question word (どんなに / 何度 / どれほど) + plain + ことか / ことだろう",
+  "register": "Written–neutral",
+  "nuance": "An emotional exclamation of degree.",
+  "constraints": "Needs a question word.",
+  "commonMistakes": "Using ものか, which is a refusal.",
+  "compareWith": [
+   "g-monoka",
+   "g-toittara"
+  ],
+  "comparisonNotes": "どれほど〜ことか = how much…! ものか = no way. N(さ)といったらない = indescribable.",
+  "examples": [
+   {
+    "ja": "何度やめようと思ったことか。",
+    "en": "How many times I thought of quitting!"
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-kotoka-1",
+    "sentence": "この日をどれほど待ち望んでいた（　　）。",
+    "hint": "how much…!",
+    "answer": "ことか",
+    "explanation": "Question word + ことか.",
+    "translation": "How long I have been waiting for this day!",
+    "distractors": [
+     "ものか",
+     "ものだ",
+     "わけだ"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "ことだろう",
+      "note": "Same."
+     },
+     {
+      "answer": "ことでしょう",
+      "note": "Polite."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ものか",
+      "why": "ものか = refusal ('as if!').",
+      "itemId": "g-monoka"
+     },
+     {
+      "answer": "ものだ",
+      "why": "ものだ = general truth or nostalgia.",
+      "itemId": "g-monoda"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ }
+]

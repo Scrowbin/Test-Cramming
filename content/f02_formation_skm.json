@@ -1,0 +1,1699 @@
+[
+ {
+  "id": "f-front-compound",
+  "category": "formation",
+  "level": "N2",
+  "title": "複合動詞（前）：取り〜・受け〜・追い〜・振り〜・差し〜・乗り〜・見〜・引き〜・すれ〜",
+  "meaning": "verb prefixes in compounds",
+  "nuance": "Common first halves of compound verbs: 取り消す, 受け持つ, 当てはまる, 追い越す, 振り返る, 差し引く, 通りかかる, 乗り越える, 見送る, 引き受ける, すれ違う.",
+  "compareWith": [],
+  "comparisonNotes": "Learn each one as a whole word with its object: 予約を取り消す, 条件に当てはまる, 困難を乗り越える.",
+  "questions": [
+   {
+    "id": "f-front-compound-1",
+    "sentence": "予約を（　　）消したいのですが。",
+    "hint": "cancel (a booking)",
+    "answer": "取り",
+    "reading": "とり",
+    "explanation": "取り消す = cancel.",
+    "translation": "I'd like to cancel my reservation.",
+    "distractors": [
+     "打ち",
+     "差し",
+     "引き"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-front-compound-2",
+    "sentence": "山田先生が、来年からこのクラスを（　　）持つことになった。",
+    "hint": "be in charge of",
+    "answer": "受け",
+    "reading": "うけ",
+    "explanation": "受け持つ.",
+    "translation": "Mr Yamada will take charge of this class from next year.",
+    "distractors": [
+     "取り",
+     "引き",
+     "見"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-front-compound-3",
+    "sentence": "次の条件に当て（　　）人は、申し込むことができます。",
+    "hint": "fit (conditions)",
+    "answer": "はまる",
+    "explanation": "当てはまる.",
+    "translation": "Anyone who meets the following conditions may apply.",
+    "distractors": [
+     "はめる",
+     "つける",
+     "かける"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "嵌まる",
+      "note": "Kanji."
+     }
+    ]
+   },
+   {
+    "id": "f-front-compound-4",
+    "sentence": "前の車を追い（　　）とき、速度を出しすぎないように。",
+    "hint": "overtake",
+    "answer": "越す",
+    "reading": "こす",
+    "explanation": "追い越す.",
+    "translation": "Don't go too fast when overtaking the car in front.",
+    "distractors": [
+     "付く",
+     "出す",
+     "かける"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "抜く",
+      "note": "追い抜く = same."
+     }
+    ]
+   },
+   {
+    "id": "f-front-compound-5",
+    "sentence": "一年を振り（　　）、日記を読み返した。",
+    "hint": "look back on",
+    "answer": "返って",
+    "reading": "かえって",
+    "explanation": "振り返る.",
+    "translation": "Looking back on the year, I reread my diary.",
+    "distractors": [
+     "向いて",
+     "出して",
+     "込んで"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-front-compound-6",
+    "sentence": "給料から税金が（　　）引かれる。",
+    "hint": "deduct",
+    "answer": "差し",
+    "reading": "さし",
+    "explanation": "差し引く.",
+    "translation": "Tax is deducted from my salary.",
+    "distractors": [
+     "取り",
+     "打ち",
+     "見"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-front-compound-7",
+    "sentence": "たまたま（　　）かかった人が、救急車を呼んでくれた。",
+    "hint": "happen to pass by",
+    "answer": "通り",
+    "reading": "とおり",
+    "explanation": "通りかかる.",
+    "translation": "Someone who happened to be passing called an ambulance.",
+    "distractors": [
+     "見",
+     "追い",
+     "差し"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-front-compound-8",
+    "sentence": "何度も困難を乗り（　　）、ついに夢を実現した。",
+    "hint": "overcome",
+    "answer": "越えて",
+    "reading": "こえて",
+    "explanation": "乗り越える.",
+    "translation": "Overcoming hardship after hardship, I finally achieved my dream.",
+    "distractors": [
+     "遅れて",
+     "過ごして",
+     "込んで"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-front-compound-9",
+    "sentence": "空港で、留学する友達を（　　）送った。",
+    "hint": "see off",
+    "answer": "見",
+    "reading": "み",
+    "explanation": "見送る.",
+    "translation": "I saw my friend off at the airport as she left to study abroad.",
+    "distractors": [
+     "受け",
+     "引き",
+     "差し"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-front-compound-10",
+    "sentence": "頼まれた仕事は、一度（　　）受けたら最後までやる。",
+    "hint": "take on",
+    "answer": "引き",
+    "reading": "ひき",
+    "explanation": "引き受ける.",
+    "translation": "Once I take on a job, I see it through.",
+    "distractors": [
+     "受け",
+     "取り",
+     "打ち"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-front-compound-11",
+    "sentence": "狭い道で、知らない人と（　　）違った。",
+    "hint": "pass each other",
+    "answer": "すれ",
+    "explanation": "すれ違う.",
+    "translation": "I passed a stranger on the narrow road.",
+    "distractors": [
+     "行き",
+     "見",
+     "通り"
+    ],
+    "difficulty": 1
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "f-back-compound2",
+  "category": "formation",
+  "level": "N2",
+  "title": "複合動詞（後）：〜上がる・〜回る・〜かける・〜合う・〜込む・〜出す",
+  "meaning": "verb suffixes in compounds",
+  "nuance": "〜上がる = finish (書き上がる). 〜回る = all around (探し回る). 〜かける = toward someone (話しかける). 〜合う = each other (話し合う). 〜込む = into, or completely (思い込む). 〜出す = out, or start (呼び出す, 泣き出す).",
+  "compareWith": [],
+  "comparisonNotes": "Also covered: 〜直す, 〜切る, 〜抜く.",
+  "questions": [
+   {
+    "id": "f-back-compound2-1",
+    "sentence": "一週間かかったレポートが、やっと書き（　　）。",
+    "hint": "was finished",
+    "answer": "上がった",
+    "reading": "あがった",
+    "explanation": "書き上がる.",
+    "translation": "The report that took a week is finally done.",
+    "distractors": [
+     "出した",
+     "込んだ",
+     "回った"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "終わった",
+      "note": "Plain."
+     }
+    ]
+   },
+   {
+    "id": "f-back-compound2-2",
+    "sentence": "鍵をなくして、家中を探し（　　）。",
+    "hint": "searched all over",
+    "answer": "回った",
+    "reading": "まわった",
+    "explanation": "探し回る.",
+    "translation": "I lost my key and searched all over the house.",
+    "distractors": [
+     "込んだ",
+     "上がった",
+     "合った"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-back-compound2-3",
+    "sentence": "駅で知らない人に話し（　　）られた。",
+    "hint": "spoken to",
+    "answer": "かけ",
+    "explanation": "話しかける.",
+    "translation": "A stranger spoke to me at the station.",
+    "distractors": [
+     "合わせ",
+     "込ま",
+     "出さ"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "掛け",
+      "note": "Kanji."
+     }
+    ]
+   },
+   {
+    "id": "f-back-compound2-4",
+    "sentence": "進路について両親と話し（　　）。",
+    "hint": "discussed together",
+    "answer": "合った",
+    "reading": "あった",
+    "explanation": "話し合う.",
+    "translation": "I talked over my future with my parents.",
+    "distractors": [
+     "かけた",
+     "込んだ",
+     "上がった"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-back-compound2-5",
+    "sentence": "彼女は自分が正しいと思い（　　）いる。",
+    "hint": "firmly believe (wrongly)",
+    "answer": "込んで",
+    "reading": "こんで",
+    "explanation": "思い込む.",
+    "translation": "She's convinced she's right.",
+    "distractors": [
+     "出して",
+     "合って",
+     "回って"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-back-compound2-6",
+    "sentence": "電話で彼女を呼び（　　）、プレゼントを渡した。",
+    "hint": "called out",
+    "answer": "出して",
+    "reading": "だして",
+    "explanation": "呼び出す.",
+    "translation": "I called her out and gave her the present.",
+    "distractors": [
+     "込んで",
+     "回って",
+     "かけて"
+    ],
+    "difficulty": 1
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "f-noun-suffix2",
+  "category": "formation",
+  "level": "N2",
+  "title": "名詞を作る接尾語：〜遣い・〜沿い・〜扱い・〜明け・〜連れ・〜違い・〜おき・〜ぶり・〜つき",
+  "meaning": "noun-forming suffixes",
+  "nuance": "〜遣い (言葉遣い), 〜沿い (川沿い), 〜扱い (子ども扱い), 〜明け (連休明け), 〜連れ (家族連れ), 〜違い (人違い), 〜おき (一日おき), 〜ぶり (十年ぶり / 仕事ぶり), 〜つき (顔つき).",
+  "compareWith": [],
+  "comparisonNotes": "一日おき = every other day. 一日ごと = every day.",
+  "questions": [
+   {
+    "id": "f-noun-suffix2-1",
+    "sentence": "面接では言葉（　　）に気をつけよう。",
+    "hint": "way of using (words)",
+    "answer": "遣い",
+    "reading": "づかい",
+    "explanation": "言葉遣い.",
+    "translation": "Watch your language in the interview.",
+    "distractors": [
+     "扱い",
+     "違い",
+     "つき"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "使い",
+      "note": "Common variant."
+     }
+    ]
+   },
+   {
+    "id": "f-noun-suffix2-2",
+    "sentence": "川（　　）の道を散歩するのが好きだ。",
+    "hint": "along (the river)",
+    "answer": "沿い",
+    "reading": "ぞい",
+    "explanation": "川沿い.",
+    "translation": "I like walking along the riverside path.",
+    "distractors": [
+     "向き",
+     "おき",
+     "明け"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-noun-suffix2-3",
+    "sentence": "もう大人なのに、親はいつまでも私を子ども（　　）する。",
+    "hint": "treat as",
+    "answer": "扱い",
+    "reading": "あつかい",
+    "explanation": "子ども扱い.",
+    "translation": "I'm an adult, but my parents still treat me like a child.",
+    "distractors": [
+     "連れ",
+     "遣い",
+     "つき"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-noun-suffix2-4",
+    "sentence": "連休（　　）の月曜日は、電車がとても混む。",
+    "hint": "right after (a holiday)",
+    "answer": "明け",
+    "reading": "あけ",
+    "explanation": "連休明け.",
+    "translation": "Trains are packed on the Monday after a long weekend.",
+    "distractors": [
+     "沿い",
+     "おき",
+     "ぶり"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-noun-suffix2-5",
+    "sentence": "日曜日の遊園地は家族（　　）でいっぱいだ。",
+    "hint": "with family",
+    "answer": "連れ",
+    "reading": "づれ",
+    "explanation": "家族連れ.",
+    "translation": "On Sundays the amusement park is full of families.",
+    "distractors": [
+     "扱い",
+     "沿い",
+     "違い"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-noun-suffix2-6",
+    "sentence": "友達だと思って声をかけたら、人（　　）だった。",
+    "hint": "mistaken identity",
+    "answer": "違い",
+    "reading": "ちがい",
+    "explanation": "人違い.",
+    "translation": "I called out, thinking it was my friend, but it was someone else.",
+    "distractors": [
+     "扱い",
+     "連れ",
+     "つき"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-noun-suffix2-7",
+    "sentence": "この薬は一日（　　）に飲んでください。",
+    "hint": "every other (day)",
+    "answer": "おき",
+    "explanation": "一日おき = every other day.",
+    "translation": "Take this medicine every other day.",
+    "distractors": [
+     "ごと",
+     "ぶり",
+     "明け"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "置き",
+      "note": "Kanji."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ごと",
+      "why": "一日ごと = every day. Wrong frequency."
+     }
+    ]
+   },
+   {
+    "id": "f-noun-suffix2-8",
+    "sentence": "十年（　　）に故郷に帰った。",
+    "hint": "for the first time in (ten years)",
+    "answer": "ぶり",
+    "explanation": "〜ぶり = after an interval of.",
+    "translation": "I went back to my hometown for the first time in ten years.",
+    "distractors": [
+     "おき",
+     "明け",
+     "ごと"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "振り",
+      "note": "Kanji."
+     }
+    ]
+   },
+   {
+    "id": "f-noun-suffix2-9",
+    "sentence": "彼の真剣な仕事（　　）は、部長にも高く評価されている。",
+    "hint": "manner (of working)",
+    "answer": "ぶり",
+    "explanation": "仕事ぶり.",
+    "translation": "His serious approach to work is highly rated by the manager.",
+    "distractors": [
+     "つき",
+     "遣い",
+     "扱い"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "振り",
+      "note": "Kanji."
+     }
+    ]
+   },
+   {
+    "id": "f-noun-suffix2-10",
+    "sentence": "娘の顔（　　）が、最近妻に似てきた。",
+    "hint": "features",
+    "answer": "つき",
+    "explanation": "顔つき.",
+    "translation": "My daughter's face has started to look like my wife's.",
+    "distractors": [
+     "ぶり",
+     "遣い",
+     "違い"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "付き",
+      "note": "Kanji."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "f-prefix2",
+  "category": "formation",
+  "level": "N2",
+  "title": "接頭語：副・再・真・逆・反・異・別・初・片・超・最・主・生・半・悪・旧・重・総・諸・現・元・正",
+  "meaning": "prefixes (more)",
+  "nuance": "副作用, 再開発, 真向かい, 逆方向, 反時計回り, 異文化, 別問題, 初優勝, 片手, 超高級, 最優先, 主産地, 生放送, 半そで, 悪条件, 旧正月, 重労働, 総選挙, 諸事情, 現段階, 元首相, 正社員.",
+  "compareWith": [],
+  "comparisonNotes": "Readings to watch: 初 = はつ (初優勝), 生 = なま (生放送), 重 = じゅう (重労働), 諸 = しょ.",
+  "questions": [
+   {
+    "id": "f-prefix2-1",
+    "sentence": "この薬には、眠くなるという（　　）作用がある。",
+    "hint": "side (effect)",
+    "answer": "副",
+    "reading": "ふく",
+    "explanation": "副作用.",
+    "translation": "This medicine has a side effect of making you drowsy.",
+    "distractors": [
+     "反",
+     "再",
+     "逆"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "反",
+      "why": "反作用 = reaction (physics). Not a drug side effect."
+     }
+    ]
+   },
+   {
+    "id": "f-prefix2-2",
+    "sentence": "駅前の商店街の（　　）開発が始まった。",
+    "hint": "re- (development)",
+    "answer": "再",
+    "reading": "さい",
+    "explanation": "再開発.",
+    "translation": "Redevelopment of the shopping street by the station has begun.",
+    "distractors": [
+     "副",
+     "新",
+     "未"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-prefix2-3",
+    "sentence": "このビルの（　　）向かいに銀行がある。",
+    "hint": "directly (opposite)",
+    "answer": "真",
+    "reading": "ま",
+    "explanation": "真向かい.",
+    "translation": "There's a bank directly opposite this building.",
+    "distractors": [
+     "正",
+     "反",
+     "逆"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-prefix2-4",
+    "sentence": "事故の影響で、（　　）方向の車線まで渋滞している。",
+    "hint": "opposite (direction)",
+    "answer": "逆",
+    "reading": "ぎゃく",
+    "explanation": "逆方向.",
+    "translation": "Because of the accident, even the opposite lanes are jammed.",
+    "distractors": [
+     "反",
+     "別",
+     "副"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "反対",
+      "note": "反対方向 = same."
+     }
+    ]
+   },
+   {
+    "id": "f-prefix2-5",
+    "sentence": "ねじを（　　）時計回りに回すと外れる。",
+    "hint": "counter (clockwise)",
+    "answer": "反",
+    "reading": "はん",
+    "explanation": "反時計回り.",
+    "translation": "Turn the screw counterclockwise to remove it.",
+    "distractors": [
+     "副",
+     "別",
+     "異"
+    ],
+    "difficulty": 2,
+    "nuance": [
+     {
+      "answer": "逆",
+      "note": "逆時計回り is heard, but 反時計回り is standard."
+     }
+    ]
+   },
+   {
+    "id": "f-prefix2-6",
+    "sentence": "海外で（　　）文化に触れる。",
+    "hint": "different (culture)",
+    "answer": "異",
+    "reading": "い",
+    "explanation": "異文化.",
+    "translation": "Experience a different culture abroad.",
+    "distractors": [
+     "別",
+     "反",
+     "他"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-prefix2-7",
+    "sentence": "それとこれとは（　　）問題だ。",
+    "hint": "a separate (issue)",
+    "answer": "別",
+    "reading": "べつ",
+    "explanation": "別問題.",
+    "translation": "That's a separate issue.",
+    "distractors": [
+     "異",
+     "反",
+     "副"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-prefix2-8",
+    "sentence": "チームは創立二十年目で（　　）優勝を果たした。",
+    "hint": "first (victory) — reading はつ",
+    "answer": "初",
+    "reading": "はつ",
+    "strict": true,
+    "explanation": "初優勝 (はつゆうしょう).",
+    "translation": "In its 20th year, the team won its first championship.",
+    "distractors": [
+     "しょ",
+     "うい",
+     "そう"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "f-prefix2-9",
+    "sentence": "（　　）手で運べるほど軽い荷物だ。",
+    "hint": "one (hand)",
+    "answer": "片",
+    "reading": "かた",
+    "explanation": "片手.",
+    "translation": "The package is light enough to carry in one hand.",
+    "distractors": [
+     "両",
+     "半",
+     "単"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-prefix2-10",
+    "sentence": "このデパートには（　　）高級ブランドの店が並んでいる。",
+    "hint": "ultra- (luxury)",
+    "answer": "超",
+    "reading": "ちょう",
+    "explanation": "超高級.",
+    "translation": "This department store is lined with ultra-luxury brands.",
+    "distractors": [
+     "最",
+     "高",
+     "大"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-prefix2-11",
+    "sentence": "安全を（　　）優先に考えてください。",
+    "hint": "top (priority)",
+    "answer": "最",
+    "reading": "さい",
+    "explanation": "最優先.",
+    "translation": "Please put safety first.",
+    "distractors": [
+     "超",
+     "主",
+     "第"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-prefix2-12",
+    "sentence": "今夜の番組は（　　）放送だ。",
+    "hint": "live — reading なま",
+    "answer": "生",
+    "reading": "なま",
+    "strict": true,
+    "explanation": "生放送 (なまほうそう).",
+    "translation": "Tonight's show is broadcast live.",
+    "distractors": [
+     "せい",
+     "しょう",
+     "いき"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-prefix2-13",
+    "sentence": "夏は（　　）そでのシャツを着ることが多い。",
+    "hint": "short (sleeves)",
+    "answer": "半",
+    "reading": "はん",
+    "explanation": "半そで.",
+    "translation": "In summer I usually wear short-sleeved shirts.",
+    "distractors": [
+     "片",
+     "短",
+     "小"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-prefix2-14",
+    "sentence": "（　　）条件が重なって、登山は中止になった。",
+    "hint": "bad (conditions)",
+    "answer": "悪",
+    "reading": "あく",
+    "explanation": "悪条件.",
+    "translation": "A combination of bad conditions led to the climb being called off.",
+    "distractors": [
+     "不",
+     "非",
+     "低"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-prefix2-15",
+    "sentence": "中国では（　　）正月を盛大に祝う。",
+    "hint": "lunar (old) (New Year)",
+    "answer": "旧",
+    "reading": "きゅう",
+    "explanation": "旧正月.",
+    "translation": "In China the Lunar New Year is celebrated in style.",
+    "distractors": [
+     "古",
+     "元",
+     "前"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-prefix2-16",
+    "sentence": "長時間の（　　）労働が社会問題になっている。",
+    "hint": "heavy (labour) — reading じゅう",
+    "answer": "重",
+    "reading": "じゅう",
+    "strict": true,
+    "explanation": "重労働 (じゅうろうどう).",
+    "translation": "Long hours of heavy labour have become a social problem.",
+    "distractors": [
+     "ちょう",
+     "おも",
+     "かさ"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "f-prefix2-17",
+    "sentence": "来月、衆議院の（　　）選挙が行われる。",
+    "hint": "general (election)",
+    "answer": "総",
+    "reading": "そう",
+    "explanation": "総選挙.",
+    "translation": "A general election for the House of Representatives will be held next month.",
+    "distractors": [
+     "全",
+     "各",
+     "諸"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "全",
+      "why": "全選挙 isn't a word."
+     }
+    ]
+   },
+   {
+    "id": "f-prefix2-18",
+    "sentence": "（　　）事情により、イベントは中止となりました。",
+    "hint": "various (circumstances)",
+    "answer": "諸",
+    "reading": "しょ",
+    "explanation": "諸事情.",
+    "translation": "Due to various circumstances, the event has been cancelled.",
+    "distractors": [
+     "各",
+     "総",
+     "全"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "各",
+      "why": "各事情 isn't a set phrase."
+     }
+    ]
+   },
+   {
+    "id": "f-prefix2-19",
+    "sentence": "（　　）段階では、まだ何も決まっていない。",
+    "hint": "current (stage)",
+    "answer": "現",
+    "reading": "げん",
+    "explanation": "現段階.",
+    "translation": "Nothing has been decided at this stage.",
+    "distractors": [
+     "今",
+     "前",
+     "元"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "今の",
+      "note": "Plain."
+     }
+    ]
+   },
+   {
+    "id": "f-prefix2-20",
+    "sentence": "（　　）首相が回顧録を出版した。",
+    "hint": "former (not necessarily the last one)",
+    "answer": "元",
+    "reading": "もと",
+    "explanation": "元首相 = a former PM.",
+    "translation": "A former prime minister published a memoir.",
+    "distractors": [
+     "旧",
+     "現",
+     "先"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "前",
+      "note": "前首相 = the immediately preceding PM. Also valid."
+     }
+    ]
+   },
+   {
+    "id": "f-prefix2-21",
+    "sentence": "契約社員から（　　）社員になった。",
+    "hint": "regular (employee)",
+    "answer": "正",
+    "reading": "せい",
+    "explanation": "正社員.",
+    "translation": "I went from contract employee to full-time staff.",
+    "distractors": [
+     "本",
+     "真",
+     "主"
+    ],
+    "difficulty": 1
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "f-strict-dai",
+  "category": "formation",
+  "level": "N2",
+  "title": "大（おお／だい）の読み分け",
+  "meaning": "大 read おお or だい",
+  "nuance": "Native Japanese (和語) words take おお (大掃除, 大雨, 大人数, 大騒ぎ). Sino-Japanese (漢語) words usually take だい (大家族, 大問題, 大成功, 大人気). There are exceptions, so learn them as words.",
+  "compareWith": [],
+  "comparisonNotes": "Typed in kana: the reading is what's tested.",
+  "questions": [
+   {
+    "id": "f-strict-dai-1",
+    "sentence": "年末に家族で（　　）掃除をした。",
+    "hint": "reading of 大 in 大掃除",
+    "answer": "大",
+    "reading": "おお",
+    "strict": true,
+    "explanation": "大掃除 = おおそうじ.",
+    "translation": "We did a big year-end clean as a family.",
+    "distractors": [
+     "だい",
+     "たい",
+     "おう"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "f-strict-dai-2",
+    "sentence": "この料理は（　　）人数のパーティーに向いている。",
+    "hint": "reading of 大 in 大人数",
+    "answer": "大",
+    "reading": "おお",
+    "strict": true,
+    "explanation": "大人数 = おおにんずう.",
+    "translation": "This dish suits a large party.",
+    "distractors": [
+     "だい",
+     "たい",
+     "おう"
+    ],
+    "difficulty": 3
+   },
+   {
+    "id": "f-strict-dai-3",
+    "sentence": "彼の新作映画は（　　）成功を収めた。",
+    "hint": "reading of 大 in 大成功",
+    "answer": "大",
+    "reading": "だい",
+    "strict": true,
+    "explanation": "大成功 = だいせいこう.",
+    "translation": "His new film was a huge success.",
+    "distractors": [
+     "おお",
+     "たい",
+     "おう"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "f-strict-dai-4",
+    "sentence": "祖父の家は十人の（　　）家族だ。",
+    "hint": "reading of 大 in 大家族",
+    "answer": "大",
+    "reading": "だい",
+    "strict": true,
+    "explanation": "大家族 = だいかぞく.",
+    "translation": "My grandfather's household is a big family of ten.",
+    "distractors": [
+     "おお",
+     "たい",
+     "おう"
+    ],
+    "difficulty": 2
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "f-suffix-job",
+  "category": "formation",
+  "level": "N2",
+  "title": "職業の接尾語：〜者・〜家・〜士・〜員・〜官・〜師・〜業",
+  "meaning": "occupation suffixes",
+  "nuance": "〜士 (弁護士, 会計士: qualified profession). 〜師 (看護師, 美容師, 医師: skilled practice). 〜官 (警察官, 外交官: government). 〜員 (銀行員, 会社員: staff member). 〜家 (小説家, 政治家: expert or creator). 〜者 (研究者). 〜業 (観光業: industry).",
+  "compareWith": [],
+  "comparisonNotes": "士 and 師 are both read し, so type them in kanji.",
+  "questions": [
+   {
+    "id": "f-suffix-job-1",
+    "sentence": "弁護（　　）を目指して勉強している。",
+    "hint": "lawyer (type it in kanji: the readings are the same)",
+    "answer": "士",
+    "explanation": "弁護士 (べんごし).",
+    "translation": "I'm studying to become a lawyer.",
+    "distractors": [
+     "師",
+     "官",
+     "家"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "師",
+      "why": "弁護師 isn't a word."
+     }
+    ]
+   },
+   {
+    "id": "f-suffix-job-2",
+    "sentence": "病院で看護（　　）として働いている。",
+    "hint": "nurse (type it in kanji: the readings are the same)",
+    "answer": "師",
+    "explanation": "看護師 (かんごし).",
+    "translation": "I work at a hospital as a nurse.",
+    "distractors": [
+     "士",
+     "員",
+     "官"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "士",
+      "why": "看護士 is an old spelling. The current term is 看護師."
+     }
+    ]
+   },
+   {
+    "id": "f-suffix-job-3",
+    "sentence": "将来は外交（　　）になって、世界で活躍したい。",
+    "hint": "diplomat",
+    "answer": "官",
+    "reading": "かん",
+    "explanation": "外交官.",
+    "translation": "In future I want to be a diplomat and work around the world.",
+    "distractors": [
+     "家",
+     "員",
+     "士"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-suffix-job-4",
+    "sentence": "父は銀行（　　）だ。",
+    "hint": "bank employee",
+    "answer": "員",
+    "reading": "いん",
+    "explanation": "銀行員.",
+    "translation": "My father is a bank employee.",
+    "distractors": [
+     "家",
+     "士",
+     "官"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-suffix-job-5",
+    "sentence": "祖父は小説（　　）として多くの作品を残した。",
+    "hint": "novelist",
+    "answer": "家",
+    "reading": "か",
+    "explanation": "小説家.",
+    "translation": "My grandfather left many works as a novelist.",
+    "distractors": [
+     "者",
+     "士",
+     "員"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-suffix-job-6",
+    "sentence": "この町は観光（　　）で成り立っている。",
+    "hint": "industry",
+    "answer": "業",
+    "reading": "ぎょう",
+    "explanation": "観光業.",
+    "translation": "This town lives off the tourism industry.",
+    "distractors": [
+     "家",
+     "者",
+     "地"
+    ],
+    "difficulty": 1
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "f-suffix-place",
+  "category": "formation",
+  "level": "N2",
+  "title": "場所・お金の接尾語：〜地・〜場・〜所・〜署・〜街・〜金",
+  "meaning": "place and money suffixes",
+  "nuance": "〜署 (警察署, 消防署, 税務署: government offices). 〜所 (研究所, 保育所, 事務所). 〜場 (駐車場, 海水浴場). 〜地 (観光地, 目的地). 〜街 (商店街, 住宅街). 〜金 (入学金, 奨学金, 保証金).",
+  "compareWith": [],
+  "comparisonNotes": "署 and 所 are both read しょ, so type them in kanji.",
+  "questions": [
+   {
+    "id": "f-suffix-place-1",
+    "sentence": "火事を見つけたら、すぐに消防（　　）に連絡してください。",
+    "hint": "fire station (type it in kanji: the readings are the same)",
+    "answer": "署",
+    "explanation": "消防署 (しょうぼうしょ).",
+    "translation": "If you spot a fire, contact the fire station immediately.",
+    "distractors": [
+     "所",
+     "場",
+     "局"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "所",
+      "why": "消防所 isn't a word."
+     }
+    ]
+   },
+   {
+    "id": "f-suffix-place-2",
+    "sentence": "子どもを保育（　　）に預けて働いている。",
+    "hint": "nursery (type it in kanji: the readings are the same)",
+    "answer": "所",
+    "explanation": "保育所 (ほいくしょ).",
+    "translation": "I leave my child at a nursery and work.",
+    "distractors": [
+     "署",
+     "場",
+     "館"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "園",
+      "note": "保育園 = Synonym."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "署",
+      "why": "署 is for government offices like the police."
+     }
+    ]
+   },
+   {
+    "id": "f-suffix-place-3",
+    "sentence": "夏休みは海水浴（　　）がとても混む。",
+    "hint": "beach (bathing area)",
+    "answer": "場",
+    "reading": "じょう",
+    "explanation": "海水浴場.",
+    "translation": "Beaches get very crowded in the summer holidays.",
+    "distractors": [
+     "地",
+     "所",
+     "館"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-suffix-place-4",
+    "sentence": "駅前の商店（　　）は、週末になると人でにぎわう。",
+    "hint": "shopping street",
+    "answer": "街",
+    "reading": "がい",
+    "explanation": "商店街.",
+    "translation": "The shopping street by the station bustles at weekends.",
+    "distractors": [
+     "場",
+     "地",
+     "所"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-suffix-place-5",
+    "sentence": "旅行の目的（　　）は北海道だ。",
+    "hint": "destination",
+    "answer": "地",
+    "reading": "ち",
+    "explanation": "目的地.",
+    "translation": "Our destination is Hokkaido.",
+    "distractors": [
+     "場",
+     "所",
+     "先"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-suffix-place-6",
+    "sentence": "成績がよかったので、奨学（　　）をもらえることになった。",
+    "hint": "scholarship",
+    "answer": "金",
+    "reading": "きん",
+    "explanation": "奨学金.",
+    "translation": "My grades were good, so I'll be getting a scholarship.",
+    "distractors": [
+     "料",
+     "費",
+     "代"
+    ],
+    "difficulty": 1
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "f-suffix-tool-doc",
+  "category": "formation",
+  "level": "N2",
+  "title": "道具・書類の接尾語：〜機・〜器・〜具・〜計 / 〜状・〜証・〜届・〜帳・〜版",
+  "meaning": "tool and document suffixes",
+  "nuance": "〜機 = a machine (洗濯機, 掃除機). 〜器 = an appliance or instrument (充電器, 消火器). 〜具 (釣り具). 〜計 (体温計). 〜状 = a letter (招待状). 〜証 = a certificate or card (免許証). 〜届 = a notification form (変更届). 〜帳 = a notebook (手帳). 〜版 = an edition (限定版).",
+  "compareWith": [],
+  "comparisonNotes": "機 and 器 are both read き, so type them in kanji.",
+  "questions": [
+   {
+    "id": "f-suffix-tool-doc-1",
+    "sentence": "スマホの充電（　　）を忘れてしまった。",
+    "hint": "charger (type it in kanji: the readings are the same)",
+    "answer": "器",
+    "explanation": "充電器 (じゅうでんき).",
+    "translation": "I forgot my phone charger.",
+    "distractors": [
+     "機",
+     "具",
+     "計"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "機",
+      "why": "機 is for large machines with mechanisms (洗濯機)."
+     }
+    ]
+   },
+   {
+    "id": "f-suffix-tool-doc-2",
+    "sentence": "古くなった洗濯（　　）を買い替えた。",
+    "hint": "washing machine (type it in kanji: the readings are the same)",
+    "answer": "機",
+    "explanation": "洗濯機 (せんたくき).",
+    "translation": "I replaced the old washing machine.",
+    "distractors": [
+     "器",
+     "具",
+     "計"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "器",
+      "why": "器 is for appliances and instruments (充電器, 消火器)."
+     }
+    ]
+   },
+   {
+    "id": "f-suffix-tool-doc-3",
+    "sentence": "毎朝、体温（　　）で熱を測っている。",
+    "hint": "thermometer",
+    "answer": "計",
+    "reading": "けい",
+    "explanation": "体温計.",
+    "translation": "I take my temperature with a thermometer every morning.",
+    "distractors": [
+     "器",
+     "機",
+     "具"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-suffix-tool-doc-4",
+    "sentence": "結婚式の招待（　　）が届いた。",
+    "hint": "invitation",
+    "answer": "状",
+    "reading": "じょう",
+    "explanation": "招待状.",
+    "translation": "A wedding invitation arrived.",
+    "distractors": [
+     "証",
+     "届",
+     "書"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "証",
+      "why": "証 is for certificates and cards."
+     }
+    ]
+   },
+   {
+    "id": "f-suffix-tool-doc-5",
+    "sentence": "運転免許（　　）を見せてください。",
+    "hint": "licence (card)",
+    "answer": "証",
+    "reading": "しょう",
+    "explanation": "免許証.",
+    "translation": "Please show your driving licence.",
+    "distractors": [
+     "状",
+     "届",
+     "帳"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-suffix-tool-doc-6",
+    "sentence": "引っ越したら、役所に住所の変更（　　）を出してください。",
+    "hint": "notification form",
+    "answer": "届",
+    "reading": "とどけ",
+    "explanation": "変更届.",
+    "translation": "When you move, submit a change-of-address form to the city office.",
+    "distractors": [
+     "状",
+     "証",
+     "版"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "届け",
+      "note": "Variant spelling."
+     }
+    ]
+   },
+   {
+    "id": "f-suffix-tool-doc-7",
+    "sentence": "このゲームの限定（　　）には、特別なおまけが付いている。",
+    "hint": "edition",
+    "answer": "版",
+    "reading": "ばん",
+    "explanation": "限定版.",
+    "translation": "The limited edition of this game comes with a special extra.",
+    "distractors": [
+     "帳",
+     "状",
+     "品"
+    ],
+    "difficulty": 1
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "f-suffix-compare",
+  "category": "formation",
+  "level": "N2",
+  "title": "比べる・性質の接尾語：〜差・〜量・〜率・〜度・〜別・〜心・〜感・〜力・〜制・〜法",
+  "meaning": "comparison and quality suffixes",
+  "nuance": "〜差 (気温差), 〜量 (収穫量), 〜率 (合格率), 〜度 (満足度), 〜別 (男女別), 〜心 (好奇心), 〜感 (責任感), 〜力 (想像力), 〜制 (会員制), 〜法 (予防法).",
+  "compareWith": [],
+  "comparisonNotes": "率 = ratio or percentage. 度 = degree or level. 量 = amount.",
+  "questions": [
+   {
+    "id": "f-suffix-compare-1",
+    "sentence": "この地域は昼と夜の気温（　　）が大きい。",
+    "hint": "difference",
+    "answer": "差",
+    "reading": "さ",
+    "explanation": "気温差.",
+    "translation": "There's a big temperature difference between day and night here.",
+    "distractors": [
+     "率",
+     "度",
+     "量"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-suffix-compare-2",
+    "sentence": "今年は雨が少なく、米の収穫（　　）が減った。",
+    "hint": "amount",
+    "answer": "量",
+    "reading": "りょう",
+    "explanation": "収穫量.",
+    "translation": "With little rain this year, the rice harvest fell.",
+    "distractors": [
+     "率",
+     "差",
+     "度"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-suffix-compare-3",
+    "sentence": "この大学の合格（　　）は三割ほどだ。",
+    "hint": "rate",
+    "answer": "率",
+    "reading": "りつ",
+    "explanation": "合格率.",
+    "translation": "This university's acceptance rate is about 30%.",
+    "distractors": [
+     "度",
+     "量",
+     "差"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-suffix-compare-4",
+    "sentence": "客の満足（　　）を上げるため、サービスを見直した。",
+    "hint": "level (of satisfaction)",
+    "answer": "度",
+    "reading": "ど",
+    "explanation": "満足度.",
+    "translation": "We reviewed our service to raise customer satisfaction.",
+    "distractors": [
+     "感",
+     "率",
+     "量"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "感",
+      "why": "満足感 = a feeling of satisfaction. A business measures 満足度."
+     }
+    ]
+   },
+   {
+    "id": "f-suffix-compare-5",
+    "sentence": "子どもは好奇（　　）が強い。",
+    "hint": "curiosity",
+    "answer": "心",
+    "reading": "しん",
+    "explanation": "好奇心.",
+    "translation": "Children are full of curiosity.",
+    "distractors": [
+     "感",
+     "力",
+     "性"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-suffix-compare-6",
+    "sentence": "リーダーとしての責任（　　）を持ってほしい。",
+    "hint": "sense of (responsibility)",
+    "answer": "感",
+    "reading": "かん",
+    "explanation": "責任感.",
+    "translation": "I want you to have a leader's sense of responsibility.",
+    "distractors": [
+     "心",
+     "力",
+     "性"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-suffix-compare-7",
+    "sentence": "小説家には豊かな想像（　　）が必要だ。",
+    "hint": "power of (imagination)",
+    "answer": "力",
+    "reading": "りょく",
+    "explanation": "想像力.",
+    "translation": "A novelist needs a rich imagination.",
+    "distractors": [
+     "心",
+     "感",
+     "性"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-suffix-compare-8",
+    "sentence": "このジムは会員（　　）なので、会員しか利用できない。",
+    "hint": "membership-only system",
+    "answer": "制",
+    "reading": "せい",
+    "explanation": "会員制.",
+    "translation": "This gym is members-only.",
+    "distractors": [
+     "法",
+     "式",
+     "用"
+    ],
+    "difficulty": 1
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "f-adj-verbs",
+  "category": "formation",
+  "level": "N2",
+  "title": "形容詞から作る動詞：〜しむ・〜む / 〜まる・〜める（早める・速める・温める・暖める）",
+  "meaning": "verbs made from adjectives",
+  "nuance": "〜しむ / 〜む = feeling verbs (悲しむ, 親しむ, 惜しむ, 怪しむ, 悔やむ, 涼む). 〜まる (intransitive) / 〜める (transitive): 深まる, 高まる, 広める, 静まる. Watch the kanji pairs: 早める (time) vs 速める (speed), 温める (objects, body, food) vs 暖める (rooms, air).",
+  "compareWith": [],
+  "comparisonNotes": "早・速 and 温・暖 have the same readings, so type them in kanji.",
+  "questions": [
+   {
+    "id": "f-adj-verbs-1",
+    "sentence": "突然の別れを、クラスのみんなが（　　）。",
+    "hint": "grieved",
+    "answer": "悲しんだ",
+    "reading": "かなしんだ",
+    "explanation": "悲しむ.",
+    "translation": "The whole class was saddened by the sudden farewell.",
+    "distractors": [
+     "悔やんだ",
+     "惜しんだ",
+     "怪しんだ"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-adj-verbs-2",
+    "sentence": "子どもたちが読書に（　　）機会を増やしたい。",
+    "hint": "become familiar with",
+    "answer": "親しむ",
+    "reading": "したしむ",
+    "explanation": "〜に親しむ.",
+    "translation": "I want to give children more chances to get into reading.",
+    "distractors": [
+     "惜しむ",
+     "悲しむ",
+     "怪しむ"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "f-adj-verbs-3",
+    "sentence": "成功するためなら、努力を（　　）つもりはない。",
+    "hint": "begrudge",
+    "answer": "惜しむ",
+    "reading": "おしむ",
+    "explanation": "努力を惜しまない.",
+    "translation": "I won't spare any effort to succeed.",
+    "distractors": [
+     "親しむ",
+     "悔やむ",
+     "憎む"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "f-adj-verbs-4",
+    "sentence": "夜中に家の前をうろうろしている男を、近所の人が（　　）いた。",
+    "hint": "were suspicious of",
+    "answer": "怪しんで",
+    "reading": "あやしんで",
+    "explanation": "怪しむ.",
+    "translation": "The neighbours were suspicious of a man loitering outside at night.",
+    "distractors": [
+     "親しんで",
+     "惜しんで",
+     "悲しんで"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "f-adj-verbs-5",
+    "sentence": "暑いので、木陰で（　　）ながら本を読んだ。",
+    "hint": "cooling off",
+    "answer": "涼み",
+    "reading": "すずみ",
+    "explanation": "涼む.",
+    "translation": "It was hot, so I read in the shade to cool off.",
+    "distractors": [
+     "休み",
+     "冷やし",
+     "寒がり"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "f-adj-verbs-6",
+    "sentence": "渋滞を避けるため、出発の時間を少し（　　）ことにした。",
+    "hint": "bring forward (time) (type it in kanji: the readings are the same)",
+    "answer": "早める",
+    "explanation": "時間・時期 → 早める.",
+    "translation": "To avoid traffic, we decided to leave a bit earlier.",
+    "distractors": [
+     "速める",
+     "早まる",
+     "高める"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "速める",
+      "why": "速める = speed up (pace or speed), not move a time forward."
+     }
+    ]
+   },
+   {
+    "id": "f-adj-verbs-7",
+    "sentence": "雨が降り出しそうなので、彼は歩くスピードを（　　）。",
+    "hint": "sped up (pace) (type it in kanji: the readings are the same)",
+    "answer": "速めた",
+    "explanation": "スピード・テンポ → 速める.",
+    "translation": "It looked like rain, so he quickened his pace.",
+    "distractors": [
+     "早めた",
+     "高めた",
+     "強めた"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "早めた",
+      "why": "早める = make earlier in time."
+     }
+    ]
+   },
+   {
+    "id": "f-adj-verbs-8",
+    "sentence": "寒い日は、お風呂に入って体を（　　）。",
+    "hint": "warm (the body) (type it in kanji: the readings are the same)",
+    "answer": "温める",
+    "explanation": "Body, food, objects → 温める.",
+    "translation": "On cold days I warm up in the bath.",
+    "distractors": [
+     "暖める",
+     "温まる",
+     "熱する"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "暖める",
+      "why": "暖める is for rooms and air."
+     }
+    ]
+   },
+   {
+    "id": "f-adj-verbs-9",
+    "sentence": "ストーブをつけて部屋を（　　）。",
+    "hint": "warm (a room) (type it in kanji: the readings are the same)",
+    "answer": "暖める",
+    "explanation": "Rooms and air → 暖める.",
+    "translation": "I turn on the heater to warm the room.",
+    "distractors": [
+     "温める",
+     "暖まる",
+     "熱する"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "温める",
+      "why": "温める is for bodies, food and objects."
+     }
+    ]
+   },
+   {
+    "id": "f-adj-verbs-10",
+    "sentence": "交流を通して、両国の相互理解が（　　）。",
+    "hint": "deepened (intransitive)",
+    "answer": "深まった",
+    "reading": "ふかまった",
+    "explanation": "理解が深まる.",
+    "translation": "Mutual understanding between the two countries deepened through exchange.",
+    "distractors": [
+     "深めた",
+     "高めた",
+     "広めた"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-adj-verbs-11",
+    "sentence": "日本の文化を世界に（　　）たい。",
+    "hint": "spread (transitive)",
+    "answer": "広め",
+    "reading": "ひろめ",
+    "explanation": "〜を広める.",
+    "translation": "I want to spread Japanese culture around the world.",
+    "distractors": [
+     "広まり",
+     "高め",
+     "深め"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "広まり",
+      "why": "広まる is intransitive: it can't take を."
+     }
+    ]
+   },
+   {
+    "id": "f-adj-verbs-12",
+    "sentence": "新製品への期待が（　　）いる。",
+    "hint": "rising (intransitive)",
+    "answer": "高まって",
+    "reading": "たかまって",
+    "explanation": "期待が高まる.",
+    "translation": "Expectations for the new product are rising.",
+    "distractors": [
+     "高めて",
+     "深めて",
+     "強めて"
+    ],
+    "difficulty": 1
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ }
+]

@@ -1,0 +1,1160 @@
+[
+ {
+  "id": "g-nikakawarazu",
+  "category": "grammar",
+  "level": "N2",
+  "title": "にかかわらず / にかかわりなく",
+  "meaning": "regardless of; irrespective of",
+  "formation": "N + にかかわらず (天候・年齢・経験・有無…) ・ Vる + Vない + にかかわらず (行く行かないにかかわらず) ・ にかかわりなく = same",
+  "register": "Formal; rules, notices, announcements",
+  "nuance": "B stays the same whatever value A takes. A contains variation: a pair of opposites, or a noun covering a range (天候, 年齢, 経験の有無).",
+  "constraints": "A must allow several values. For one fixed fact that 'should' have prevented B, use にもかかわらず.",
+  "commonMistakes": "Mixing it up with にもかかわらず. One も turns 'regardless of' into 'despite'.",
+  "compareWith": [
+   "g-nimokakawarazu",
+   "g-wotowazu",
+   "g-mokamawazu"
+  ],
+  "comparisonNotes": "にかかわらず = regardless of (A varies, and B is unaffected). にもかかわらず = despite (A is one fact, and B is unexpected). を問わず ≈ にかかわらず, a little stiffer, and typical with 年齢・性別・国籍・経験. もかまわず = a person ignores something they should mind.",
+  "examples": [
+   {
+    "ja": "経験の有無にかかわらず、どなたでも応募できます。",
+    "en": "Anyone can apply, regardless of experience."
+   },
+   {
+    "ja": "結果にかかわらず、挑戦したことに意味がある。",
+    "en": "Whatever the result, trying was worthwhile."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nikakawarazu-1",
+    "sentence": "参加する、しない（　　）、必ず今週中に返事をください。",
+    "hint": "regardless of (a yes/no pair)",
+    "answer": "にかかわらず",
+    "explanation": "A is a pair (参加する／しない). Whichever it is, the request stays the same → にかかわらず.",
+    "translation": "Whether or not you'll attend, please reply by the end of this week.",
+    "distractors": [
+     "にもかかわらず",
+     "からといって",
+     "に限って"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "にかかわりなく",
+      "note": "Same meaning, slightly softer."
+     },
+     {
+      "answer": "を問わず",
+      "note": "Also used after a する・しない pair. A bit stiffer."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "にもかかわらず",
+      "why": "にもかかわらず = despite one fact. 'Despite attending or not attending' makes no sense.",
+      "itemId": "g-nimokakawarazu"
+     }
+    ]
+   },
+   {
+    "id": "g-nikakawarazu-2",
+    "sentence": "このイベントは天候（　　）実施します。雨の場合も中止しません。",
+    "hint": "regardless of the weather",
+    "answer": "にかかわらず",
+    "explanation": "天候 covers every kind of weather, so 'whatever the weather' → にかかわらず.",
+    "translation": "This event will go ahead whatever the weather. It won't be cancelled for rain.",
+    "distractors": [
+     "にもかかわらず",
+     "もかまわず",
+     "に際して"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "を問わず",
+      "note": "Natural and a little stiffer."
+     },
+     {
+      "answer": "にかかわりなく",
+      "note": "Same meaning."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "にもかかわらず",
+      "why": "にもかかわらず needs one specific fact (悪天候にもかかわらず = despite the bad weather). 天候 alone is a range, not a fact.",
+      "itemId": "g-nimokakawarazu"
+     },
+     {
+      "answer": "もかまわず",
+      "why": "もかまわず describes a person ignoring something (雨もかまわず走る). It's not used for an event's policy.",
+      "itemId": "g-mokamawazu"
+     }
+    ]
+   },
+   {
+    "id": "g-nikakawarazu-3",
+    "sentence": "足をけがしていた（　　）、彼は最後まで走りきった。",
+    "hint": "despite (one fact) — not 'regardless'",
+    "answer": "にもかかわらず",
+    "explanation": "Contrast check. A is one fact (he was injured), and B happened against expectation → にもかかわらず. にかかわらず ('regardless of') needs a range of values.",
+    "translation": "Despite his injured leg, he ran all the way to the end.",
+    "distractors": [
+     "にかかわらず",
+     "を問わず",
+     "にかけては"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "のに",
+      "note": "Conversational, and it adds the speaker's feeling."
+     },
+     {
+      "answer": "ものの",
+      "note": "Written 'although'."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "にかかわらず",
+      "why": "にかかわらず = regardless of a range (天候・年齢). 'Regardless of having been injured' isn't Japanese. You need も: にもかかわらず.",
+      "itemId": "g-nikakawarazu"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-mokamawazu",
+  "category": "grammar",
+  "level": "N2",
+  "title": "もかまわず",
+  "meaning": "without caring about; heedless of",
+  "formation": "N + もかまわず ・ V plain + の + もかまわず (服が汚れるのもかまわず)",
+  "register": "Neutral–written. Describes someone's behaviour, often a little critical or surprised",
+  "nuance": "The subject ignores something people would normally worry about (人目, 雨, 汚れ, 時間).",
+  "constraints": "Describes a person's action (usually someone else, or the speaker in the past). Not used for rules or policies; for those use を問わず or にかかわらず.",
+  "commonMistakes": "Using it for rules ('applications accepted もかまわず age' ✗).",
+  "compareWith": [
+   "g-nikakawarazu",
+   "g-wotowazu"
+  ],
+  "comparisonNotes": "もかまわず = a person doesn't care about A (人目もかまわず泣く). にかかわらず / を問わず = a rule or outcome doesn't depend on A.",
+  "examples": [
+   {
+    "ja": "彼は雨にぬれるのもかまわず、走って帰った。",
+    "en": "He ran home without caring about getting wet in the rain."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-mokamawazu-1",
+    "sentence": "彼女は人目（　　）、駅のホームで大声で泣き出した。",
+    "hint": "not caring about (other people's eyes)",
+    "answer": "もかまわず",
+    "explanation": "She ignored something people normally mind (人目 = other people's eyes) → もかまわず.",
+    "translation": "Not caring who was watching, she burst into loud tears on the platform.",
+    "distractors": [
+     "を問わず",
+     "にかかわらず",
+     "にもかかわらず"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "も気にせず",
+      "note": "Plain paraphrase ('without worrying about'). Natural."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "にかかわらず",
+      "why": "にかかわらず is for rules and outcomes that don't depend on a variable, not for a person ignoring something.",
+      "itemId": "g-nikakawarazu"
+     },
+     {
+      "answer": "を問わず",
+      "why": "を問わず = 'regardless of' for policies (年齢を問わず). It doesn't describe a person's careless behaviour.",
+      "itemId": "g-wotowazu"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-toha",
+  "category": "grammar",
+  "level": "N2",
+  "title": "とは",
+  "meaning": "(1) X means… (definition)  (2) I can't believe that… (surprise)",
+  "formation": "N + とは〜のことだ / という意味だ ・ plain + とは (驚いた・思わなかった・…)",
+  "register": "(1) neutral/written  (2) written, emotional",
+  "nuance": "(1) Introduces something to define. (2) Expresses shock that A is true; the rest is often left unsaid (まさか彼が犯人だったとは).",
+  "constraints": "In use (1), the end is typically 〜のことだ or 〜という意味だ.",
+  "commonMistakes": "Using といえば for definitions. といえば brings up an association, not a definition.",
+  "compareWith": [
+   "g-toieba",
+   "g-nado"
+  ],
+  "comparisonNotes": "とは = definition or shocked surprise. といえば / というと = 'speaking of X' (an association). なんて = casual version of the surprise use.",
+  "examples": [
+   {
+    "ja": "「一期一会」とは、一生に一度の出会いという意味だ。",
+    "en": "'Ichigo ichie' means a once-in-a-lifetime encounter."
+   },
+   {
+    "ja": "まさかあの二人が結婚するとは。",
+    "en": "I never imagined those two would get married."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-toha-1",
+    "sentence": "「ノマド」（　　）、決まった職場を持たずに働く人のことだ。",
+    "hint": "definition — X means…",
+    "answer": "とは",
+    "explanation": "〜のことだ at the end shows a definition → とは.",
+    "translation": "A 'nomad' is someone who works without a fixed workplace.",
+    "distractors": [
+     "といえば",
+     "にとって",
+     "として"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "というのは",
+      "note": "More conversational, same meaning."
+     },
+     {
+      "answer": "って",
+      "note": "Casual spoken."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "といえば",
+      "why": "といえば introduces an association ('speaking of nomads…'), not a definition.",
+      "itemId": "g-toieba"
+     },
+     {
+      "answer": "にとって",
+      "why": "にとって = 'for/to someone'. A word can't be the person something matters to.",
+      "itemId": "g-nitotte"
+     }
+    ]
+   },
+   {
+    "id": "g-toha-2",
+    "sentence": "あんなに練習したのに、一回戦で負ける（　　）思ってもみなかった。",
+    "hint": "that… — with surprise",
+    "answer": "とは",
+    "explanation": "Shock that A happened: 〜とは思ってもみなかった.",
+    "translation": "After all that practice, I never dreamed we'd lose in the first round.",
+    "distractors": [
+     "といえば",
+     "からといって",
+     "としても"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "なんて",
+      "note": "Casual, same surprise."
+     },
+     {
+      "answer": "と",
+      "note": "A plain quotation. とは adds emphasis and surprise."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "といえば",
+      "why": "といえば changes the topic by association. It can't be the content of 思う.",
+      "itemId": "g-toieba"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-toieba",
+  "category": "grammar",
+  "level": "N2",
+  "title": "といえば / というと / といったら（話題）",
+  "meaning": "speaking of X; when you say X (the first thing that comes to mind)",
+  "formation": "N + といえば / というと / といったら ・ 〜というと？ = 'You mean…?'",
+  "register": "Conversational–neutral",
+  "nuance": "Brings up X as a topic and names its typical association. というと also asks for clarification of what was just said.",
+  "constraints": "B is the speaker's association or comment, not a definition.",
+  "commonMistakes": "Confusing it with とは (a definition) and with といったら (exclaiming how great the degree is).",
+  "compareWith": [
+   "g-toha",
+   "g-toittara",
+   "g-tonaruto"
+  ],
+  "comparisonNotes": "といえば / というと / といったら + association = 'speaking of'. N(さ)といったら(ない) = 'the degree of X is beyond words'. とは = definition. となると = 'when it comes to X, things change'.",
+  "examples": [
+   {
+    "ja": "京都といえば、やっぱりお寺だね。",
+    "en": "Speaking of Kyoto, it's temples, right?"
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-toieba-1",
+    "sentence": "日本の夏の果物（　　）、やっぱりスイカでしょう。",
+    "hint": "speaking of…",
+    "answer": "といえば",
+    "explanation": "The first association that comes to mind → といえば.",
+    "translation": "When it comes to Japanese summer fruit, it has to be watermelon.",
+    "distractors": [
+     "とは",
+     "にとって",
+     "にかけては"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "というと",
+      "note": "Same use."
+     },
+     {
+      "answer": "といったら",
+      "note": "Same use, a bit more emphatic."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "とは",
+      "why": "とは defines X. Watermelon isn't the definition of 'summer fruit'.",
+      "itemId": "g-toha"
+     },
+     {
+      "answer": "にとって",
+      "why": "にとって needs a person or group for whom something matters.",
+      "itemId": "g-nitotte"
+     }
+    ]
+   },
+   {
+    "id": "g-toieba-2",
+    "sentence": "A「来週の会議、場所が変わったそうですよ。」B「場所が変わった（　　）、どこになったんですか。」",
+    "hint": "you mean…? (asking for details)",
+    "answer": "というと",
+    "explanation": "B echoes what A said and asks for details → というと.",
+    "translation": "A: 'Apparently next week's meeting has moved.' B: 'Moved, you say? Where to?'",
+    "distractors": [
+     "とは",
+     "にしては",
+     "からには"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "といいますと",
+      "note": "Polite form."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "といえば",
+      "note": "Heard in casual speech, but といえば sounds like a topic change. というと is the standard way to ask 'you mean…?'"
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "とは",
+      "why": "とは here would express shock ('it moved?!'). It doesn't lead into a question about where.",
+      "itemId": "g-toha"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-toittara",
+  "category": "grammar",
+  "level": "N2",
+  "title": "といったら（程度）",
+  "meaning": "talk about X! — the degree is beyond words",
+  "formation": "N (often 〜さ: 寒さ・美しさ・うれしさ) + といったら(ない / ありはしない / 言葉にできない)",
+  "register": "Spoken and written; emotional",
+  "nuance": "The speaker is overwhelmed by how great (or how bad) A is.",
+  "constraints": "A is usually a degree noun (〜さ) or an adjective. B describes the extreme degree.",
+  "commonMistakes": "Reading it as the topic-association といったら ('speaking of'). Here it's about degree.",
+  "compareWith": [
+   "g-toieba"
+  ],
+  "comparisonNotes": "N(さ)といったら(ない) = 'unbelievably…'. Topic といったら / といえば = 'speaking of'.",
+  "examples": [
+   {
+    "ja": "あの時の恥ずかしさといったらなかった。",
+    "en": "I can't tell you how embarrassed I was then."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-toittara-1",
+    "sentence": "合格の知らせを聞いたときのうれしさ（　　）なかった。",
+    "hint": "the degree was beyond words",
+    "answer": "といったら",
+    "explanation": "〜さといったらない = it was unbelievably (happy).",
+    "translation": "I can't describe how happy I was when I heard I'd passed.",
+    "distractors": [
+     "といえば",
+     "からして",
+     "とは"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "ったら",
+      "note": "Casual contraction."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "といえば",
+      "why": "といえば + ない isn't a pattern. Only といったらない expresses an extreme degree.",
+      "itemId": "g-toieba"
+     },
+     {
+      "answer": "ことか",
+      "why": "ことか needs a question word (どんなに〜ことか) and follows a verb or adjective, not a noun like うれしさ.",
+      "itemId": "g-kotoka"
+     }
+    ]
+   },
+   {
+    "id": "g-toittara-2",
+    "sentence": "山頂から見た朝日の美しさ（　　）、言葉では表せないほどだった。",
+    "hint": "talk about beauty!",
+    "answer": "といったら",
+    "explanation": "Emphasizing the overwhelming degree of 美しさ.",
+    "translation": "The beauty of the sunrise from the summit was beyond words.",
+    "distractors": [
+     "とは",
+     "にしても",
+     "をはじめ"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "は",
+      "note": "Plain topic. Grammatical, but without the emphasis."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "とは",
+      "why": "とは would define 'beauty'. B isn't a definition.",
+      "itemId": "g-toha"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-tonaruto",
+  "category": "grammar",
+  "level": "N2",
+  "title": "（のこと）となると / となれば / となったら",
+  "meaning": "when it comes to X; if it turns out that X",
+  "formation": "N + (のこと)となると ・ V plain + となると",
+  "register": "Neutral",
+  "nuance": "Once the situation or topic becomes X, things are different: a person changes, or new consequences follow.",
+  "constraints": "B is a natural consequence or a change, often 'then it's a different story'.",
+  "commonMistakes": "Using といえば. That only names an association; it doesn't say that things change.",
+  "compareWith": [
+   "g-toieba",
+   "g-toshitara"
+  ],
+  "comparisonNotes": "となると = 'when it comes to X / if X is the case, then…' (consequence). としたら = a pure hypothesis with a judgment. といえば = association.",
+  "examples": [
+   {
+    "ja": "いざ本番となると、緊張してしまう。",
+    "en": "When the real thing comes, I get nervous."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-tonaruto-1",
+    "sentence": "普段はおとなしい彼も、サッカーのこと（　　）急に熱く語り出す。",
+    "hint": "when it comes to…, he changes",
+    "answer": "となると",
+    "explanation": "His behaviour changes once the topic becomes soccer → (のこと)となると.",
+    "translation": "He's usually quiet, but when it comes to soccer he suddenly talks passionately.",
+    "distractors": [
+     "といえば",
+     "とは",
+     "にとって"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "となれば",
+      "note": "Same."
+     },
+     {
+      "answer": "になると",
+      "note": "Natural, slightly plainer."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "といえば",
+      "why": "といえば offers an association. It doesn't express 'when it comes to X, he changes'.",
+      "itemId": "g-toieba"
+     },
+     {
+      "answer": "とは",
+      "why": "とは = definition or surprise.",
+      "itemId": "g-toha"
+     }
+    ]
+   },
+   {
+    "id": "g-tonaruto-2",
+    "sentence": "海外に引っ越す（　　）、まずビザを取らなければならない。",
+    "hint": "if it comes to (moving abroad), then…",
+    "answer": "となると",
+    "explanation": "If that becomes reality, a consequence follows → となると.",
+    "translation": "If we're going to move abroad, we'll first have to get a visa.",
+    "distractors": [
+     "といえば",
+     "とは",
+     "にしては"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "となれば",
+      "note": "Same."
+     },
+     {
+      "answer": "となったら",
+      "note": "Same, a bit more colloquial."
+     },
+     {
+      "answer": "なら",
+      "note": "Plain conditional."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "としたら",
+      "note": "Possible, but more purely hypothetical ('supposing we moved…')."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "といえば",
+      "why": "Topic association. It can't introduce a condition with a consequence.",
+      "itemId": "g-toieba"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-toshitara",
+  "category": "grammar",
+  "level": "N2",
+  "title": "としたら / とすれば / とすると",
+  "meaning": "if we suppose that…; assuming…",
+  "formation": "plain (N / なA + だ) + としたら / とすれば / とすると",
+  "register": "Neutral",
+  "nuance": "Sets up a hypothetical premise, then gives the speaker's judgment, guess or question. とすると also means 'that being so' (inferring from what was just said).",
+  "constraints": "B is a judgment, guess or question, not something that follows automatically.",
+  "commonMistakes": "Using ものなら. That needs a potential or volitional verb and a wish or threat.",
+  "compareWith": [
+   "g-tonaruto",
+   "g-monaraba",
+   "g-toshitemo"
+  ],
+  "comparisonNotes": "としたら / とすれば = 'supposing'. となると = 'when it comes to that, then…'. としても = 'even supposing' (concessive). ものなら = 'if (it were) possible'.",
+  "examples": [
+   {
+    "ja": "もし生まれ変われるとしたら、鳥になりたい。",
+    "en": "If I could be reborn, I'd like to be a bird."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-toshitara-1",
+    "sentence": "もし一億円当たった（　　）、何に使いますか。",
+    "hint": "supposing (hypothetical)",
+    "answer": "としたら",
+    "explanation": "A pure supposition followed by a question → としたら / とすれば.",
+    "translation": "If you won 100 million yen, what would you spend it on?",
+    "distractors": [
+     "ものなら",
+     "としても",
+     "からには"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "とすれば",
+      "note": "Same."
+     },
+     {
+      "answer": "ら",
+      "note": "Plain 〜たら."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "とすると",
+      "note": "Possible, but it leans toward logical inference ('given that…')."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ものなら",
+      "why": "ものなら follows potential or volitional forms (当たるものなら). It doesn't follow 当たった.",
+      "itemId": "g-monaraba"
+     },
+     {
+      "answer": "としても",
+      "why": "としても = even if. That doesn't fit a 'what would you…' question.",
+      "itemId": "g-toshitemo"
+     }
+    ]
+   },
+   {
+    "id": "g-toshitara-2",
+    "sentence": "彼の話が本当だ（　　）、すぐ警察に知らせるべきだ。",
+    "hint": "if that's true",
+    "answer": "としたら",
+    "explanation": "Hypothesis plus the speaker's judgment (べきだ) → としたら.",
+    "translation": "If what he says is true, we should tell the police right away.",
+    "distractors": [
+     "としても",
+     "からといって",
+     "ものの"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "とすれば",
+      "note": "Same."
+     },
+     {
+      "answer": "とすると",
+      "note": "Same here (logical inference)."
+     },
+     {
+      "answer": "となると",
+      "note": "Natural: 'if it comes to that'."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "としても",
+      "why": "としても = 'even if'. That would mean you should report it even if it's true. The logic is wrong.",
+      "itemId": "g-toshitemo"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-wonukinishite",
+  "category": "grammar",
+  "level": "N2",
+  "title": "を抜きにしては / を抜きにして / は抜きにして",
+  "meaning": "(without X, … impossible) / leaving X out",
+  "formation": "N + を抜きにしては + negative (語れない・考えられない) ・ N + は抜きにして (堅い話は抜きにして)",
+  "register": "Neutral–formal",
+  "nuance": "を抜きにしては〜ない = X is essential. は抜きにして = let's drop X.",
+  "constraints": "を抜きにしては is followed by impossibility (〜ない・できない).",
+  "commonMistakes": "Using はさておき for 'without X it's impossible'. はさておき only postpones a topic.",
+  "compareWith": [
+   "g-naikotoniha",
+   "g-hasateoki"
+  ],
+  "comparisonNotes": "を抜きにしては〜ない ≈ なしには〜ない = X is indispensable. は抜きにして ≈ はさておき = drop X for now.",
+  "examples": [
+   {
+    "ja": "彼の協力を抜きにしては、この計画は成功しなかった。",
+    "en": "Without his cooperation, this plan would not have succeeded."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-wonukinishite-1",
+    "sentence": "この町の歴史は、鉄道の発展（　　）語れない。",
+    "hint": "without X — impossible to talk about",
+    "answer": "を抜きにしては",
+    "explanation": "X is indispensable → を抜きにしては + negative.",
+    "translation": "You can't tell this town's history without the development of the railway.",
+    "distractors": [
+     "はさておき",
+     "を問わず",
+     "をめぐって"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "を抜きにして",
+      "note": "Same."
+     },
+     {
+      "answer": "なしには",
+      "note": "Same, slightly more formal."
+     },
+     {
+      "answer": "なくしては",
+      "note": "Formal, same meaning."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "はさておき",
+      "why": "はさておき sets a topic aside for now. It doesn't mean 'without it, impossible'.",
+      "itemId": "g-hasateoki"
+     },
+     {
+      "answer": "を問わず",
+      "why": "を問わず = 'regardless of'. The meaning is wrong.",
+      "itemId": "g-wotowazu"
+     }
+    ]
+   },
+   {
+    "id": "g-wonukinishite-2",
+    "sentence": "今日は堅い話（　　）、楽しく飲みましょう。",
+    "hint": "leaving (formal talk) aside",
+    "answer": "は抜きにして",
+    "explanation": "Let's drop serious talk → は抜きにして.",
+    "translation": "Let's leave the serious talk aside today and enjoy our drinks.",
+    "distractors": [
+     "を抜きにしては",
+     "を問わず",
+     "に限って"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "は抜きで",
+      "note": "Casual."
+     },
+     {
+      "answer": "はさておき",
+      "note": "Natural here too ('setting serious talk aside')."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "を抜きにしては",
+      "why": "The ては form needs a negative 'impossible' ending.",
+      "itemId": "g-wonukinishite"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-toshitemo",
+  "category": "grammar",
+  "level": "N2",
+  "title": "としても / にしても / にしろ / にせよ",
+  "meaning": "even if; even supposing; granted that",
+  "formation": "plain + としても ・ N / plain + にしても / にしろ / にせよ (にしろ・にせよ are more written)",
+  "register": "Neutral; にしろ / にせよ formal",
+  "nuance": "Even assuming or granting A, B still holds.",
+  "constraints": "B is unaffected by A. It's often a judgment or a command.",
+  "commonMistakes": "Using としたら. That takes A as a premise leading to B, which is the opposite logic.",
+  "compareWith": [
+   "g-toshitara",
+   "g-toittemo",
+   "g-nishiro-pair"
+  ],
+  "comparisonNotes": "としても / にしても = even if (concessive). としたら = supposing (premise → result). といっても = 'although I say A, the reality is less'.",
+  "examples": [
+   {
+    "ja": "たとえ反対されたとしても、私は留学するつもりだ。",
+    "en": "Even if they oppose it, I intend to study abroad."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-toshitemo-1",
+    "sentence": "たとえ今から急いだ（　　）、もう終電には間に合わないだろう。",
+    "hint": "even if",
+    "answer": "としても",
+    "explanation": "たとえ… + B is unchanged → としても.",
+    "translation": "Even if we hurried now, we probably wouldn't make the last train.",
+    "distractors": [
+     "としたら",
+     "からといって",
+     "ばかりに"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "にしても",
+      "note": "Same."
+     },
+     {
+      "answer": "にせよ",
+      "note": "Formal, same."
+     },
+     {
+      "answer": "にしろ",
+      "note": "Formal, same."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "としたら",
+      "why": "としたら treats A as the premise of B ('if we hurried, we'd miss it'). たとえ needs a concessive.",
+      "itemId": "g-toshitara"
+     },
+     {
+      "answer": "からといって",
+      "why": "からといって needs a partial-negative ending (〜わけではない).",
+      "itemId": "g-karatoitte"
+     }
+    ]
+   },
+   {
+    "id": "g-toshitemo-2",
+    "sentence": "冗談だった（　　）、言っていいことと悪いことがある。",
+    "hint": "granted it was a joke, still…",
+    "answer": "にしても",
+    "explanation": "Granting A, B still holds → にしても.",
+    "translation": "Even if it was a joke, there are things you shouldn't say.",
+    "distractors": [
+     "ばかりに",
+     "としたら",
+     "だけに"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "としても",
+      "note": "Same."
+     },
+     {
+      "answer": "にせよ",
+      "note": "Formal."
+     },
+     {
+      "answer": "にしろ",
+      "note": "Formal."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ばかりに",
+      "why": "ばかりに = 'just because of A (a bad result)'. The logic doesn't fit.",
+      "itemId": "g-bakarini"
+     },
+     {
+      "answer": "としたら",
+      "why": "'Supposing it was a joke' → there are things you shouldn't say? The logic is wrong.",
+      "itemId": "g-toshitara"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-nishiro-pair",
+  "category": "grammar",
+  "level": "N2",
+  "title": "AにしろBにしろ / AにせよBにせよ / AにしてもBにしても",
+  "meaning": "whether A or B; both A and B",
+  "formation": "N / V + にしろ + N / V + にしろ (same form both times)",
+  "register": "Neutral–formal",
+  "nuance": "Lists two cases, often opposites, and says the conclusion applies to either.",
+  "constraints": "Use the same form twice. Don't mix にしろ with にせよ.",
+  "commonMistakes": "Mixing forms, or using やら (which piles up events).",
+  "compareWith": [
+   "g-toshitemo",
+   "g-yara",
+   "g-nikakawarazu"
+  ],
+  "comparisonNotes": "AにしろBにしろ = whichever. やら〜やら = a messy pile of A and B. にかかわらず = regardless of (often with a する・しない pair).",
+  "examples": [
+   {
+    "ja": "ビールにしろワインにしろ、飲みすぎは体に悪い。",
+    "en": "Whether it's beer or wine, drinking too much is bad for you."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nishiro-pair-1",
+    "sentence": "行くにしろ行かない（　　）、早めに連絡してください。",
+    "hint": "whether… or… (same form twice)",
+    "answer": "にしろ",
+    "explanation": "Repeat the same form: 行くにしろ行かないにしろ.",
+    "translation": "Whether you go or not, let me know early.",
+    "distractors": [
+     "やら",
+     "にかかわらず",
+     "とか"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "やら",
+      "why": "やら〜やら piles up events ('what with…'). It isn't 'whether or not'.",
+      "itemId": "g-yara"
+     },
+     {
+      "answer": "にせよ",
+      "why": "Don't mix forms: the first half used にしろ, so the second must too."
+     }
+    ]
+   },
+   {
+    "id": "g-nishiro-pair-2",
+    "sentence": "大人（　　）子どもにせよ、ルールは守らなければならない。",
+    "hint": "whether adult or child",
+    "answer": "にせよ",
+    "explanation": "Match the second half: 大人にせよ子どもにせよ.",
+    "translation": "Adults and children alike must follow the rules.",
+    "distractors": [
+     "やら",
+     "として",
+     "とか"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "にしろ",
+      "why": "Grammatical alone, but the pair should match the second にせよ."
+     },
+     {
+      "answer": "やら",
+      "why": "やら lists a hectic pile of things. It isn't 'whether A or B'.",
+      "itemId": "g-yara"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-toittemo",
+  "category": "grammar",
+  "level": "N2",
+  "title": "といっても",
+  "meaning": "although I say A, (it's actually less than you'd think)",
+  "formation": "plain / N + といっても",
+  "register": "Neutral",
+  "nuance": "Corrects the expectation that A creates. B is smaller or less impressive than A suggests.",
+  "constraints": "B usually scales A down.",
+  "commonMistakes": "Using からといって, which needs a partial-negative ending (〜わけではない).",
+  "compareWith": [
+   "g-toshitemo",
+   "g-karatoitte",
+   "g-toiedomo"
+  ],
+  "comparisonNotes": "といっても = 'I said A, but don't imagine too much'. からといって = 'just because A doesn't mean B'. とはいえ = 'granted A, still B'.",
+  "examples": [
+   {
+    "ja": "社長といっても、社員三人の小さな会社だ。",
+    "en": "I'm the president, but it's a small company with three employees."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-toittemo-1",
+    "sentence": "料理ができる（　　）、簡単な炒め物くらいしか作れません。",
+    "hint": "I can cook, but only…",
+    "answer": "といっても",
+    "explanation": "Scaling A down → といっても.",
+    "translation": "I say I can cook, but I can only make simple stir-fries.",
+    "distractors": [
+     "からといって",
+     "としても",
+     "だけあって"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "とはいっても",
+      "note": "Same, slightly more emphatic."
+     },
+     {
+      "answer": "とはいえ",
+      "note": "Natural: 'granted I can cook…'."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "からといって",
+      "why": "からといって needs an ending like 〜わけではない ('just because…doesn't mean').",
+      "itemId": "g-karatoitte"
+     },
+     {
+      "answer": "としても",
+      "why": "'Even if I can cook' doesn't scale the claim down. The logic is off.",
+      "itemId": "g-toshitemo"
+     }
+    ]
+   },
+   {
+    "id": "g-toittemo-2",
+    "sentence": "休みを取った（　　）、たった二日だけだ。",
+    "hint": "I took time off, but only…",
+    "answer": "といっても",
+    "explanation": "A sounds big; B (two days) scales it down.",
+    "translation": "I did take time off, but just two days.",
+    "distractors": [
+     "からといって",
+     "ものなら",
+     "からには"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "とはいっても",
+      "note": "Same."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "からといって",
+      "why": "Needs a partial-negative conclusion.",
+      "itemId": "g-karatoitte"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "g-nagaramo",
+  "category": "grammar",
+  "level": "N2",
+  "title": "ながら（も）（逆接）",
+  "meaning": "although; while (concessive)",
+  "formation": "V-stem / いA / なA / N + ながら(も) (狭いながらも, 残念ながら, 子どもながら)",
+  "register": "Written, neutral",
+  "nuance": "A and B contrast but are both true, usually of the same subject. Common with states.",
+  "constraints": "Fixed phrases: 残念ながら, 勝手ながら, 及ばずながら.",
+  "commonMistakes": "Using つつも with adjectives. つつも only takes a V-stem.",
+  "compareWith": [
+   "g-tsutsumo",
+   "g-nimokakawarazu",
+   "g-monono"
+  ],
+  "comparisonNotes": "ながら(も) attaches to V, adjectives and N. つつ(も) only to V-stems, and is more written. にもかかわらず = 'despite', for objective reports.",
+  "examples": [
+   {
+    "ja": "狭いながらも楽しい我が家。",
+    "en": "Our home, small but happy."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nagaramo-1",
+    "sentence": "この店は小さい（　　）、地元でとても人気がある。",
+    "hint": "although small (adj + concessive)",
+    "answer": "ながらも",
+    "explanation": "いA + ながらも = although.",
+    "translation": "Although this shop is small, it's very popular locally.",
+    "distractors": [
+     "つつも",
+     "からこそ",
+     "ばかりに"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "ながら",
+      "note": "Same, slightly lighter."
+     },
+     {
+      "answer": "ものの",
+      "note": "Natural, written."
+     },
+     {
+      "answer": "けれど",
+      "note": "Plain."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "のに",
+      "note": "Grammatical, but it adds surprise or dissatisfaction."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "つつも",
+      "why": "つつも only attaches to V-stems. 小さいつつも ✗.",
+      "itemId": "g-tsutsumo"
+     }
+    ]
+   },
+   {
+    "id": "g-nagaramo-2",
+    "sentence": "残念（　　）、今回は参加を見送らせていただきます。",
+    "hint": "unfortunately (set phrase)",
+    "answer": "ながら",
+    "explanation": "Set phrase: 残念ながら.",
+    "translation": "Unfortunately, I will have to decline this time.",
+    "distractors": [
+     "つつ",
+     "ものの",
+     "だけに"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "つつ",
+      "why": "つつ needs a verb stem."
+     },
+     {
+      "answer": "ながらも",
+      "why": "残念ながらも isn't used. The set phrase is 残念ながら."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ }
+]

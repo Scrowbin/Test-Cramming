@@ -5,3 +5,4 @@ playwright-report/
 *.local
 # Pre-existing question file: kept out of the repo (only vetted questions are adapted into /content)
 JLPT_N2_Formation_and_Nuance_Exam.html
+mats/

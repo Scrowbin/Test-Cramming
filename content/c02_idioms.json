@@ -1,0 +1,1167 @@
+[
+ {
+  "id": "c-atama",
+  "category": "collocation",
+  "level": "N2",
+  "title": "頭（頭が上がらない・頭が固い・頭に来る・頭を冷やす・頭が痛い）",
+  "meaning": "head idioms",
+  "nuance": "頭が上がらない = feel indebted, can't stand up to someone. 頭が固い = inflexible. 頭に来る = get angry. 頭を冷やす = cool down. 頭が痛い = troubled by a problem.",
+  "compareWith": [],
+  "comparisonNotes": "頭が固い (stubborn) ≠ 口が堅い (keeps secrets). 頭に来る ≈ 腹が立つ. 頭が痛い (a worry) ≠ 耳が痛い (criticism hurts to hear).",
+  "questions": [
+   {
+    "id": "c-atama-1",
+    "sentence": "学生時代にずいぶん世話になったので、あの先輩には今でも（　　）が上がらない。",
+    "hint": "can't stand up to (indebted)",
+    "answer": "頭",
+    "reading": "あたま",
+    "explanation": "頭が上がらない = feel indebted.",
+    "translation": "She helped me so much at school that I still feel indebted to her.",
+    "distractors": [
+     "顔",
+     "手",
+     "口"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "顔",
+      "why": "顔が上がらない isn't the idiom."
+     }
+    ]
+   },
+   {
+    "id": "c-atama-2",
+    "sentence": "父は（　　）が固くて、新しい考えをなかなか受け入れない。",
+    "hint": "inflexible, stubborn",
+    "answer": "頭",
+    "reading": "あたま",
+    "explanation": "頭が固い = inflexible.",
+    "translation": "My father is stubborn and slow to accept new ideas.",
+    "distractors": [
+     "口",
+     "腰",
+     "気"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "口",
+      "why": "口が堅い = can keep a secret. Different meaning.",
+      "itemId": "c-kuchi-ga-katai"
+     }
+    ]
+   },
+   {
+    "id": "c-atama-3",
+    "sentence": "何度注意しても無視されて、本当に頭に（　　）。",
+    "hint": "got angry",
+    "answer": "来た",
+    "reading": "きた",
+    "explanation": "頭に来る = get angry.",
+    "translation": "I warned them again and again and was ignored. It really made me mad.",
+    "distractors": [
+     "立った",
+     "上がった",
+     "入った"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "立った",
+      "why": "立つ goes with 腹: 腹が立つ.",
+      "itemId": "c-hara-ga-tatsu"
+     }
+    ]
+   },
+   {
+    "id": "c-atama-4",
+    "sentence": "少し頭を（　　）から、もう一度話し合おう。",
+    "hint": "cool down",
+    "answer": "冷やして",
+    "reading": "ひやして",
+    "explanation": "頭を冷やす = calm down.",
+    "translation": "Let's cool our heads a bit and talk again.",
+    "distractors": [
+     "冷まして",
+     "下げて",
+     "抱えて"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "冷まして",
+      "why": "The idiom is 頭を冷やす."
+     }
+    ]
+   },
+   {
+    "id": "c-atama-5",
+    "sentence": "来月の家賃のことを考えると（　　）が痛い。",
+    "hint": "worried, troubled",
+    "answer": "頭",
+    "reading": "あたま",
+    "explanation": "頭が痛い = troubled by a problem.",
+    "translation": "Thinking about next month's rent gives me a headache.",
+    "distractors": [
+     "耳",
+     "胸",
+     "腹"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "耳",
+      "why": "耳が痛い = criticism hurts to hear."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "c-me2",
+  "category": "collocation",
+  "level": "N2",
+  "title": "目（目がない・目に浮かぶ・目を付ける）",
+  "meaning": "eye idioms",
+  "nuance": "目がない = love something, can't resist it. 目に浮かぶ = picture it vividly. 目を付ける = take notice of, single out. 目に付く = catch the eye.",
+  "compareWith": [],
+  "comparisonNotes": "Also known: 目を通す = look over.",
+  "questions": [
+   {
+    "id": "c-me2-1",
+    "sentence": "姉は甘いものに（　　）がなくて、ケーキを見るとすぐ買ってしまう。",
+    "hint": "can't resist",
+    "answer": "目",
+    "reading": "め",
+    "explanation": "〜に目がない = can't resist.",
+    "translation": "My sister can't resist sweets. She buys cake the moment she sees it.",
+    "distractors": [
+     "口",
+     "手",
+     "気"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "c-me2-2",
+    "sentence": "合格を知った両親の喜ぶ顔が目に（　　）。",
+    "hint": "picture vividly",
+    "answer": "浮かぶ",
+    "reading": "うかぶ",
+    "explanation": "目に浮かぶ.",
+    "translation": "I can just picture my parents' happy faces when they hear I passed.",
+    "distractors": [
+     "付く",
+     "入る",
+     "かかる"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "浮かんだ",
+      "note": "Past."
+     }
+    ]
+   },
+   {
+    "id": "c-me2-3",
+    "sentence": "その会社は早くから環境ビジネスに目を（　　）いた。",
+    "hint": "had an eye on",
+    "answer": "付けて",
+    "reading": "つけて",
+    "explanation": "目を付ける = take notice of.",
+    "translation": "That company had its eye on the environmental business early on.",
+    "distractors": [
+     "通して",
+     "かけて",
+     "向けて"
+    ],
+    "difficulty": 2
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "c-kuchi2",
+  "category": "collocation",
+  "level": "N2",
+  "title": "口（口が軽い・口が重い・口が滑る・口に合う・口がうまい）",
+  "meaning": "mouth idioms",
+  "nuance": "口が軽い = can't keep secrets. 口が重い = reluctant to talk. 口が滑る = let slip. 口に合う = suits one's taste. 口がうまい = smooth-talking.",
+  "compareWith": [],
+  "comparisonNotes": "口が堅い (keeps secrets) ↔ 口が軽い (blabs). 口が重い = doesn't want to talk.",
+  "questions": [
+   {
+    "id": "c-kuchi2-1",
+    "sentence": "彼は（　　）が軽いから、大事な話はしないほうがいい。",
+    "hint": "can't keep secrets",
+    "answer": "口",
+    "reading": "くち",
+    "explanation": "口が軽い.",
+    "translation": "He can't keep a secret, so don't tell him anything important.",
+    "distractors": [
+     "気",
+     "手",
+     "頭"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "c-kuchi2-2",
+    "sentence": "つい口が（　　）、秘密をしゃべってしまった。",
+    "hint": "let slip",
+    "answer": "滑って",
+    "reading": "すべって",
+    "explanation": "口が滑る.",
+    "translation": "It slipped out and I blurted the secret.",
+    "distractors": [
+     "軽くて",
+     "出て",
+     "回って"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "c-kuchi2-3",
+    "sentence": "日本の料理はお口に（　　）か。",
+    "hint": "suit your taste",
+    "answer": "合います",
+    "reading": "あいます",
+    "explanation": "口に合う.",
+    "translation": "Is Japanese food to your taste?",
+    "distractors": [
+     "入ります",
+     "付きます",
+     "向きます"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "合う",
+      "note": "Plain."
+     }
+    ]
+   },
+   {
+    "id": "c-kuchi2-4",
+    "sentence": "店員が（　　）がうまくて、つい高い服を買ってしまった。",
+    "hint": "smooth-talking",
+    "answer": "口",
+    "reading": "くち",
+    "explanation": "口がうまい.",
+    "translation": "The shop assistant was such a smooth talker that I ended up buying expensive clothes.",
+    "distractors": [
+     "手",
+     "腕",
+     "気"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "話",
+      "note": "話がうまい is close."
+     }
+    ]
+   },
+   {
+    "id": "c-kuchi2-5",
+    "sentence": "家族の話になると、彼女は急に口が（　　）なる。",
+    "hint": "reluctant to talk",
+    "answer": "重く",
+    "reading": "おもく",
+    "explanation": "口が重い.",
+    "translation": "When the subject of family comes up, she suddenly goes quiet.",
+    "distractors": [
+     "堅く",
+     "軽く",
+     "悪く"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "堅く",
+      "why": "口が堅い = keeps secrets. Not 'reluctant to talk'.",
+      "itemId": "c-kuchi-ga-katai"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "c-mimi",
+  "category": "collocation",
+  "level": "N2",
+  "title": "耳・鼻（耳が痛い・耳が早い・耳にする・鼻で笑う）",
+  "meaning": "ear and nose idioms",
+  "nuance": "耳が痛い = criticism hits home. 耳が早い = hears news quickly. 耳にする = happen to hear. 鼻で笑う = sneer at.",
+  "compareWith": [],
+  "comparisonNotes": "Also known: 耳を傾ける, 鼻が高い.",
+  "questions": [
+   {
+    "id": "c-mimi-1",
+    "sentence": "自分の欠点をはっきり指摘されて、（　　）が痛かった。",
+    "hint": "criticism hits home",
+    "answer": "耳",
+    "reading": "みみ",
+    "explanation": "耳が痛い.",
+    "translation": "Having my faults pointed out so plainly stung.",
+    "distractors": [
+     "頭",
+     "胸",
+     "腹"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "頭",
+      "why": "頭が痛い = worried about a problem."
+     }
+    ]
+   },
+   {
+    "id": "c-mimi-2",
+    "sentence": "もう知っているの？ 本当に（　　）が早いね。",
+    "hint": "hears news fast",
+    "answer": "耳",
+    "reading": "みみ",
+    "explanation": "耳が早い.",
+    "translation": "You already know? You really hear things fast.",
+    "distractors": [
+     "気",
+     "手",
+     "足"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "気",
+      "why": "気が早い = jumps the gun."
+     }
+    ]
+   },
+   {
+    "id": "c-mimi-3",
+    "sentence": "最近、その店のうわさをよく（　　）にする。",
+    "hint": "hear (about)",
+    "answer": "耳",
+    "reading": "みみ",
+    "explanation": "耳にする.",
+    "translation": "Lately I keep hearing about that shop.",
+    "distractors": [
+     "口",
+     "手",
+     "気"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "目",
+      "note": "目にする = see. Also natural."
+     }
+    ]
+   },
+   {
+    "id": "c-mimi-4",
+    "sentence": "一生懸命考えたアイデアを、課長に（　　）で笑われた。",
+    "hint": "sneered at",
+    "answer": "鼻",
+    "reading": "はな",
+    "explanation": "鼻で笑う.",
+    "translation": "The section chief sneered at the idea I'd worked so hard on.",
+    "distractors": [
+     "口",
+     "目",
+     "腹"
+    ],
+    "difficulty": 1
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "c-te2",
+  "category": "collocation",
+  "level": "N2",
+  "title": "手（手がかかる・手が空く・手が出ない・手につかない・手を組む・手を付ける）",
+  "meaning": "hand idioms",
+  "nuance": "手がかかる = needs lots of care. 手が空く = be free. 手が足りない = short-handed. 手が出ない = can't afford or can't manage. 手につかない = can't concentrate. 手を組む = team up. 手を付ける = start on.",
+  "compareWith": [],
+  "comparisonNotes": "Also known: 手を抜く, 手が離せない.",
+  "questions": [
+   {
+    "id": "c-te2-1",
+    "sentence": "この子は小さいころ、本当に（　　）がかかった。",
+    "hint": "needed lots of care",
+    "answer": "手",
+    "reading": "て",
+    "explanation": "手がかかる.",
+    "translation": "This child was a real handful when little.",
+    "distractors": [
+     "気",
+     "目",
+     "口"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "手間",
+      "note": "手間がかかる also natural."
+     }
+    ]
+   },
+   {
+    "id": "c-te2-2",
+    "sentence": "（　　）が空いたら、こっちを手伝ってくれる？",
+    "hint": "free (from work)",
+    "answer": "手",
+    "reading": "て",
+    "explanation": "手が空く.",
+    "translation": "When you're free, can you help over here?",
+    "distractors": [
+     "目",
+     "気",
+     "席"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "c-te2-3",
+    "sentence": "今日はアルバイトが二人休んで、（　　）が足りない。",
+    "hint": "short-handed",
+    "answer": "手",
+    "reading": "て",
+    "explanation": "手が足りない.",
+    "translation": "Two part-timers are off today, so we're short-handed.",
+    "distractors": [
+     "気",
+     "腕",
+     "足"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "人手",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "c-te2-4",
+    "sentence": "欲しいけれど、学生の私には高すぎて（　　）が出ない。",
+    "hint": "can't afford",
+    "answer": "手",
+    "reading": "て",
+    "explanation": "手が出ない.",
+    "translation": "I want it, but it's way beyond a student's budget.",
+    "distractors": [
+     "口",
+     "足",
+     "顔"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "c-te2-5",
+    "sentence": "結果が気になって、何も手に（　　）。",
+    "hint": "can't concentrate",
+    "answer": "つかない",
+    "explanation": "手につかない.",
+    "translation": "I'm so anxious about the results I can't focus on anything.",
+    "distractors": [
+     "入らない",
+     "負えない",
+     "合わない"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "付かない",
+      "note": "Kanji."
+     }
+    ]
+   },
+   {
+    "id": "c-te2-6",
+    "sentence": "ライバル同士の二社が手を（　　）、新しい車を開発した。",
+    "hint": "teamed up",
+    "answer": "組んで",
+    "reading": "くんで",
+    "explanation": "手を組む.",
+    "translation": "Two rival companies teamed up to develop a new car.",
+    "distractors": [
+     "貸して",
+     "付けて",
+     "抜いて"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "c-te2-7",
+    "sentence": "宿題が多すぎて、どこから手を（　　）いいかわからない。",
+    "hint": "start on",
+    "answer": "付けたら",
+    "reading": "つけたら",
+    "explanation": "手を付ける.",
+    "translation": "There's so much homework I don't know where to start.",
+    "distractors": [
+     "出したら",
+     "組んだら",
+     "抜いたら"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "付ければ",
+      "note": "Same."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "c-ude-kata",
+  "category": "collocation",
+  "level": "N2",
+  "title": "腕・肩（腕がいい・腕を上げる・肩を落とす・肩を貸す）",
+  "meaning": "arm and shoulder idioms",
+  "nuance": "腕がいい = skilled. 腕を上げる = improve your skill. 肩を落とす = be dejected. 肩を貸す = lend a shoulder to lean on.",
+  "compareWith": [],
+  "comparisonNotes": "",
+  "questions": [
+   {
+    "id": "c-ude-kata-1",
+    "sentence": "あの店の職人は（　　）がいいと評判だ。",
+    "hint": "skilled",
+    "answer": "腕",
+    "reading": "うで",
+    "explanation": "腕がいい.",
+    "translation": "The craftsman at that shop is known for being skilled.",
+    "distractors": [
+     "手",
+     "頭",
+     "顔"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "c-ude-kata-2",
+    "sentence": "一年間の練習で、彼女は料理の腕を（　　）。",
+    "hint": "improved (skill)",
+    "answer": "上げた",
+    "reading": "あげた",
+    "explanation": "腕を上げる.",
+    "translation": "After a year's practice, her cooking has really improved.",
+    "distractors": [
+     "磨いた",
+     "伸ばした",
+     "立てた"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "c-ude-kata-3",
+    "sentence": "試合に負けた選手たちは、（　　）を落として帰っていった。",
+    "hint": "dejected",
+    "answer": "肩",
+    "reading": "かた",
+    "explanation": "肩を落とす.",
+    "translation": "The defeated players went home with their shoulders slumped.",
+    "distractors": [
+     "腰",
+     "首",
+     "胸"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "気",
+      "why": "気を落とす also means 'be discouraged', but it doesn't describe posture."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "c-hara-mune",
+  "category": "collocation",
+  "level": "N2",
+  "title": "腹・胸（腹を決める・胸がいっぱい・胸を打つ）",
+  "meaning": "belly and chest idioms",
+  "nuance": "腹を決める = make up your mind. 胸がいっぱいになる = be overwhelmed with emotion. 胸を打つ = be moving. 胸に納める = keep to yourself.",
+  "compareWith": [],
+  "comparisonNotes": "Also known: 腹が立つ, 胸を張る.",
+  "questions": [
+   {
+    "id": "c-hara-mune-1",
+    "sentence": "長い間迷ったが、（　　）を決めて会社を辞めることにした。",
+    "hint": "made up my mind",
+    "answer": "腹",
+    "reading": "はら",
+    "explanation": "腹を決める.",
+    "translation": "I hesitated a long time, but I made up my mind to quit.",
+    "distractors": [
+     "気",
+     "頭",
+     "手"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "心",
+      "note": "心を決める also natural."
+     },
+     {
+      "answer": "覚悟",
+      "note": "覚悟を決める = brace yourself."
+     }
+    ]
+   },
+   {
+    "id": "c-hara-mune-2",
+    "sentence": "卒業式で先生の言葉を聞き、（　　）がいっぱいになった。",
+    "hint": "overwhelmed with emotion",
+    "answer": "胸",
+    "reading": "むね",
+    "explanation": "胸がいっぱいになる.",
+    "translation": "Hearing my teacher's words at graduation, I was overcome with emotion.",
+    "distractors": [
+     "頭",
+     "腹",
+     "目"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "c-hara-mune-3",
+    "sentence": "被災者の体験談は、多くの人の胸を（　　）。",
+    "hint": "moved (people)",
+    "answer": "打った",
+    "reading": "うった",
+    "explanation": "胸を打つ.",
+    "translation": "The disaster survivors' stories moved many people.",
+    "distractors": [
+     "張った",
+     "叩いた",
+     "込めた"
+    ],
+    "difficulty": 1
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "c-ashi-mi",
+  "category": "collocation",
+  "level": "N2",
+  "title": "足・身（足を運ぶ・足を延ばす・身が入る・身につける）",
+  "meaning": "foot and body idioms",
+  "nuance": "足を運ぶ = go somewhere in person. 足を延ばす = go further than planned. 身が入る = get into it, focus. 身につける = acquire (a skill).",
+  "compareWith": [],
+  "comparisonNotes": "Also known: 足を引っ張る.",
+  "questions": [
+   {
+    "id": "c-ashi-mi-1",
+    "sentence": "何度も現場に足を（　　）、住民の声を聞いた。",
+    "hint": "go in person",
+    "answer": "運んで",
+    "reading": "はこんで",
+    "explanation": "足を運ぶ.",
+    "translation": "I visited the site many times to hear from residents.",
+    "distractors": [
+     "延ばして",
+     "引っ張って",
+     "向けて"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "c-ashi-mi-2",
+    "sentence": "京都まで来たので、奈良まで足を（　　）ことにした。",
+    "hint": "go further",
+    "answer": "延ばす",
+    "reading": "のばす",
+    "explanation": "足を延ばす.",
+    "translation": "Since I'd come as far as Kyoto, I decided to go on to Nara.",
+    "distractors": [
+     "運ぶ",
+     "向ける",
+     "引っ張る"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "伸ばす",
+      "note": "Kanji variant."
+     }
+    ]
+   },
+   {
+    "id": "c-ashi-mi-3",
+    "sentence": "試験が近づいて、ようやく勉強に（　　）が入ってきた。",
+    "hint": "started to focus",
+    "answer": "身",
+    "reading": "み",
+    "explanation": "身が入る.",
+    "translation": "With the exam coming up, I've finally started to study seriously.",
+    "distractors": [
+     "気",
+     "手",
+     "腕"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "気合",
+      "note": "気合が入る is close."
+     }
+    ]
+   },
+   {
+    "id": "c-ashi-mi-4",
+    "sentence": "留学中に、正しいマナーを（　　）につけたい。",
+    "hint": "acquire",
+    "answer": "身",
+    "reading": "み",
+    "explanation": "身につける.",
+    "translation": "While abroad, I want to pick up proper manners.",
+    "distractors": [
+     "手",
+     "気",
+     "腕"
+    ],
+    "difficulty": 1
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "c-ki2",
+  "category": "collocation",
+  "level": "N2",
+  "title": "気（気が合う・気が重い・気が散る・気が早い・気が短い・気を遣う…）",
+  "meaning": "気 idioms",
+  "nuance": "気が合う = get along. 気が重い = feel down about something coming up. 気が散る = be distracted. 気が早い = jump the gun. 気が短い = short-tempered. 気が向く = feel like it. 気を落とす = be discouraged. 気を取られる = be distracted by. 気を遣う = be considerate. 気に食わない = dislike. 気にかかる = be on your mind.",
+  "compareWith": [],
+  "comparisonNotes": "気が早い (too early) ≠ 気が短い (quick-tempered). Also known: 気が済む, 気が利く, 気が進まない, 気を配る.",
+  "questions": [
+   {
+    "id": "c-ki2-1",
+    "sentence": "彼とは趣味も同じで、とても気が（　　）。",
+    "hint": "get along",
+    "answer": "合う",
+    "reading": "あう",
+    "explanation": "気が合う.",
+    "translation": "We have the same hobbies and get along really well.",
+    "distractors": [
+     "向く",
+     "済む",
+     "利く"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "c-ki2-2",
+    "sentence": "明日は苦手な人と会わなければならず、気が（　　）。",
+    "hint": "dreading it",
+    "answer": "重い",
+    "reading": "おもい",
+    "explanation": "気が重い.",
+    "translation": "I have to meet someone I can't stand tomorrow. I'm dreading it.",
+    "distractors": [
+     "早い",
+     "短い",
+     "小さい"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "進まない",
+      "note": "気が進まない = reluctant. Also natural."
+     }
+    ]
+   },
+   {
+    "id": "c-ki2-3",
+    "sentence": "隣でテレビがついていると、気が（　　）勉強できない。",
+    "hint": "distracted",
+    "answer": "散って",
+    "reading": "ちって",
+    "explanation": "気が散る.",
+    "translation": "With the TV on next to me, I get distracted and can't study.",
+    "distractors": [
+     "済んで",
+     "向いて",
+     "利いて"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "c-ki2-4",
+    "sentence": "まだ一か月も先なのに、もう荷物を詰めているなんて、気が（　　）ね。",
+    "hint": "jumping the gun",
+    "answer": "早い",
+    "reading": "はやい",
+    "explanation": "気が早い.",
+    "translation": "It's still a month away and you're packing already? You're jumping the gun.",
+    "distractors": [
+     "短い",
+     "重い",
+     "小さい"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "短い",
+      "why": "気が短い = short-tempered."
+     }
+    ]
+   },
+   {
+    "id": "c-ki2-5",
+    "sentence": "父は気が（　　）ので、待たされるとすぐ怒る。",
+    "hint": "short-tempered",
+    "answer": "短い",
+    "reading": "みじかい",
+    "explanation": "気が短い.",
+    "translation": "My father is short-tempered and gets angry if kept waiting.",
+    "distractors": [
+     "早い",
+     "重い",
+     "小さい"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "早い",
+      "why": "気が早い = acts too soon."
+     }
+    ]
+   },
+   {
+    "id": "c-ki2-6",
+    "sentence": "その本は、気が（　　）ときに読めばいい。",
+    "hint": "when you feel like it",
+    "answer": "向いた",
+    "reading": "むいた",
+    "explanation": "気が向く.",
+    "translation": "Read that book whenever you feel like it.",
+    "distractors": [
+     "済んだ",
+     "合った",
+     "散った"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "c-ki2-7",
+    "sentence": "試験に落ちた友人は、すっかり気を（　　）いる。",
+    "hint": "discouraged",
+    "answer": "落として",
+    "reading": "おとして",
+    "explanation": "気を落とす.",
+    "translation": "My friend who failed the exam is really discouraged.",
+    "distractors": [
+     "取られて",
+     "遣って",
+     "配って"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "c-ki2-8",
+    "sentence": "スマホに気を（　　）、駅の階段で転んでしまった。",
+    "hint": "distracted by",
+    "answer": "取られて",
+    "reading": "とられて",
+    "explanation": "気を取られる.",
+    "translation": "I was absorbed in my phone and fell on the station stairs.",
+    "distractors": [
+     "落として",
+     "遣って",
+     "配って"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "c-ki2-9",
+    "sentence": "体調の悪い私に気を（　　）、友人が食事を作ってくれた。",
+    "hint": "being considerate",
+    "answer": "遣って",
+    "reading": "つかって",
+    "explanation": "気を遣う.",
+    "translation": "Out of concern for me being unwell, my friend cooked for me.",
+    "distractors": [
+     "取られて",
+     "落として",
+     "済ませて"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "使って",
+      "note": "Common spelling."
+     }
+    ]
+   },
+   {
+    "id": "c-ki2-10",
+    "sentence": "あの人のやり方は、どうも気に（　　）。",
+    "hint": "dislike",
+    "answer": "食わない",
+    "reading": "くわない",
+    "explanation": "気に食わない.",
+    "translation": "Something about that person's way of doing things rubs me the wrong way.",
+    "distractors": [
+     "かからない",
+     "ならない",
+     "しない"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "入らない",
+      "note": "気に入らない = Synonym."
+     }
+    ]
+   },
+   {
+    "id": "c-ki2-11",
+    "sentence": "元気のない友達のことが気に（　　）、電話をかけてみた。",
+    "hint": "on my mind",
+    "answer": "かかって",
+    "explanation": "気にかかる.",
+    "translation": "My friend seemed down and it was on my mind, so I called.",
+    "distractors": [
+     "入って",
+     "食わなくて",
+     "向いて"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "掛かって",
+      "note": "Kanji."
+     },
+     {
+      "answer": "なって",
+      "note": "気になる = Synonym."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ },
+ {
+  "id": "c-misc-idioms",
+  "category": "collocation",
+  "level": "N2",
+  "title": "息・心・その他（息が合う・心を込める・名が売れる・虫の居所が悪い…）",
+  "meaning": "other idioms",
+  "nuance": "息が合う = in sync. 息が切れる = be out of breath. 息が長い = long-running. 心が広い = generous-hearted. 心を込める = do with heart. 名が売れる = become well known. 力を入れる = put effort into. 虫の居所が悪い = in a bad mood. 首になる = get fired.",
+  "compareWith": [],
+  "comparisonNotes": "",
+  "questions": [
+   {
+    "id": "c-misc-idioms-1",
+    "sentence": "二人の（　　）がぴったり合ったダンスに、観客は大きな拍手を送った。",
+    "hint": "perfectly in sync",
+    "answer": "息",
+    "reading": "いき",
+    "explanation": "息が合う.",
+    "translation": "The audience applauded the pair's perfectly synchronised dance.",
+    "distractors": [
+     "気",
+     "心",
+     "腕"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "気",
+      "why": "気が合う = get along. It isn't about timing."
+     }
+    ]
+   },
+   {
+    "id": "c-misc-idioms-2",
+    "sentence": "階段を少し上っただけで（　　）が切れる。",
+    "hint": "out of breath",
+    "answer": "息",
+    "reading": "いき",
+    "explanation": "息が切れる.",
+    "translation": "I get out of breath after climbing just a few stairs.",
+    "distractors": [
+     "気",
+     "足",
+     "腰"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "c-misc-idioms-3",
+    "sentence": "この番組は三十年も続く、（　　）の長い番組だ。",
+    "hint": "long-running",
+    "answer": "息",
+    "reading": "いき",
+    "explanation": "息が長い.",
+    "translation": "This programme has run for thirty years.",
+    "distractors": [
+     "気",
+     "手",
+     "首"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "c-misc-idioms-4",
+    "sentence": "失敗した部下を責めないなんて、部長は（　　）が広い。",
+    "hint": "generous-hearted",
+    "answer": "心",
+    "reading": "こころ",
+    "explanation": "心が広い.",
+    "translation": "Not blaming a subordinate for a mistake: the manager is big-hearted.",
+    "distractors": [
+     "顔",
+     "気",
+     "手"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "顔",
+      "why": "顔が広い = knows lots of people.",
+      "itemId": "c-kao-ga-hiroi"
+     }
+    ]
+   },
+   {
+    "id": "c-misc-idioms-5",
+    "sentence": "母の誕生日に、心を（　　）手紙を書いた。",
+    "hint": "heartfelt",
+    "answer": "込めて",
+    "reading": "こめて",
+    "explanation": "心を込める.",
+    "translation": "I wrote a heartfelt letter for my mother's birthday.",
+    "distractors": [
+     "入れて",
+     "痛めて",
+     "決めて"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "c-misc-idioms-6",
+    "sentence": "テレビに出るようになって、彼は少しずつ（　　）が売れてきた。",
+    "hint": "become known",
+    "answer": "名",
+    "reading": "な",
+    "explanation": "名が売れる.",
+    "translation": "Since appearing on TV, he's gradually become well known.",
+    "distractors": [
+     "声",
+     "手",
+     "気"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "顔",
+      "note": "顔が売れる = Synonym."
+     }
+    ]
+   },
+   {
+    "id": "c-misc-idioms-7",
+    "sentence": "うちの学校は英語教育に（　　）を入れている。",
+    "hint": "put effort into",
+    "answer": "力",
+    "reading": "ちから",
+    "explanation": "力を入れる.",
+    "translation": "Our school puts a lot of effort into English education.",
+    "distractors": [
+     "気",
+     "手",
+     "身"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "c-misc-idioms-8",
+    "sentence": "今日の部長は（　　）の居所が悪いから、話しかけないほうがいい。",
+    "hint": "in a bad mood",
+    "answer": "虫",
+    "reading": "むし",
+    "explanation": "虫の居所が悪い.",
+    "translation": "The boss is in a foul mood today, so better not talk to him.",
+    "distractors": [
+     "気",
+     "腹",
+     "鬼"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "c-misc-idioms-9",
+    "sentence": "会社の業績が悪化して、彼は（　　）になった。",
+    "hint": "got fired",
+    "answer": "首",
+    "reading": "くび",
+    "explanation": "首になる.",
+    "translation": "The company's results worsened and he got fired.",
+    "distractors": [
+     "手",
+     "腹",
+     "足"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "クビ",
+      "note": "Common spelling."
+     }
+    ]
+   },
+   {
+    "id": "c-misc-idioms-10",
+    "sentence": "帰る前に、ちょっと事務所に（　　）を出していこう。",
+    "hint": "drop by",
+    "answer": "顔",
+    "reading": "かお",
+    "explanation": "顔を出す.",
+    "translation": "Let's drop by the office before heading home.",
+    "distractors": [
+     "手",
+     "口",
+     "足"
+    ],
+    "difficulty": 1
+   }
+  ],
+  "tags": [
+   "skm-syllabus"
+  ]
+ }
+]

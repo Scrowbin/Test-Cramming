@@ -1,0 +1,634 @@
+[
+  {
+    "id": "f-neg-prefix",
+    "category": "formation",
+    "level": "N2",
+    "title": "未・非・不・無（否定の接頭語）",
+    "meaning": "未 = not yet ・ 非 = non-/outside a category ・ 不 = un-/not (negative state) ・ 無 = without/absence",
+    "nuance": "未 implies the action is expected but hasn't happened: 未開封, 未定, 未経験, 未完成, 未成年. 非 places something outside a category: 非公式, 非常識, 非公開, 非常口. 不 negates a quality or state: 不便, 不安, 不足, 不明, 不正確. 無 marks absence: 無料, 無理, 無責任, 無関係, 無駄.",
+    "constraints": "These are word families, not free rules. Learn whole words. 無責任 (irresponsible) vs 不責任 ✗. 非常識 vs 不常識 ✗.",
+    "commonMistakes": "不明 = unknown; 未明 = before dawn (a different word!). 不安 = anxiety; 非安 ✗. 無関心 = indifference; 不関心 ✗.",
+    "compareWith": ["f-misc-prefix"],
+    "examples": [
+      { "ja": "未経験者歓迎", "en": "Inexperienced applicants welcome" },
+      { "ja": "非公開の会議", "en": "A closed (non-public) meeting" },
+      { "ja": "無責任な発言", "en": "An irresponsible remark" }
+    ],
+    "questions": [
+      {
+        "id": "f-neg-1",
+        "sentence": "すでに配った分と区別するため、封を切っていない分に「（　　）開封」と書いた。",
+        "hint": "not yet (opened)",
+        "answer": "未",
+        "reading": "み",
+        "wrong": [
+          { "answer": "非", "reading": "ひ", "why": "非 puts something outside a category (非公式). It isn't 'not yet'." },
+          { "answer": "不", "reading": "ふ", "why": "不開封 isn't a word." },
+          { "answer": "無", "reading": "む", "why": "無開封 isn't a word." }
+        ],
+        "explanation": "未開封（みかいふう）= unopened. 未 = the action hasn't happened yet. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["非", "不", "無"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-neg-2",
+        "sentence": "会社の正式な発表ではない。担当者が（　　）公式の場で話した内容だ。",
+        "hint": "unofficial (outside the official category)",
+        "answer": "非",
+        "reading": "ひ",
+        "wrong": [
+          { "answer": "未", "reading": "み", "why": "未公式 ✗. 未 = not yet." },
+          { "answer": "不", "reading": "ふ", "why": "不公式 isn't a word." },
+          { "answer": "無", "reading": "む", "why": "無公式 isn't a word." }
+        ],
+        "explanation": "非公式（ひこうしき）= unofficial. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["未", "不", "無"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-neg-3",
+        "sentence": "番号の一部が消えていて、持ち主が（　　）明だ。",
+        "hint": "unknown",
+        "answer": "不",
+        "reading": "ふ",
+        "wrong": [
+          { "answer": "未", "reading": "み", "why": "未明 is a real word, but it means 'before dawn'." },
+          { "answer": "無", "reading": "む", "why": "無明 is a Buddhist term (ignorance). It's not 'unknown'." },
+          { "answer": "非", "reading": "ひ", "why": "非明 isn't a word." }
+        ],
+        "explanation": "不明（ふめい）= unknown. Watch out: 未明（みめい）= before dawn. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["未", "無", "非"],
+        "difficulty": 2
+      },
+      {
+        "id": "f-neg-4",
+        "sentence": "あの人は自分のミスを人のせいにする、本当に（　　）責任な人だ。",
+        "hint": "irresponsible",
+        "answer": "無",
+        "reading": "む",
+        "wrong": [
+          { "answer": "不", "reading": "ふ", "why": "不責任 isn't standard. The word is 無責任." },
+          { "answer": "非", "reading": "ひ", "why": "非責任 isn't a word." }
+        ],
+        "explanation": "無責任（むせきにん）= irresponsible.",
+        "distractors": ["不", "非", "未"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-neg-5",
+        "sentence": "電車の中で大声で電話するのは（　　）常識だ。",
+        "hint": "lacking common sense (outside the norm)",
+        "answer": "非",
+        "reading": "ひ",
+        "wrong": [
+          { "answer": "不", "reading": "ふ", "why": "不常識 isn't a word." },
+          { "answer": "無", "reading": "む", "why": "無常識 isn't standard." }
+        ],
+        "explanation": "非常識（ひじょうしき）= lacking common sense.",
+        "distractors": ["不", "無", "未"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-neg-6",
+        "sentence": "この病気の治療法はまだ確立されておらず、（　　）解決の問題が多い。",
+        "hint": "unsolved (not yet solved)",
+        "answer": "未",
+        "reading": "み",
+        "wrong": [
+          { "answer": "不", "reading": "ふ", "why": "不解決 isn't a word." },
+          { "answer": "無", "reading": "む", "why": "無解決 isn't a word." }
+        ],
+        "explanation": "未解決（みかいけつ）= unsolved.",
+        "distractors": ["不", "無", "非"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-neg-7",
+        "sentence": "入場券を買う必要はない。展示は（　　）料だ。",
+        "hint": "free of charge",
+        "answer": "無",
+        "reading": "む",
+        "wrong": [{ "answer": "不", "reading": "ふ", "why": "不料 isn't a word." }],
+        "explanation": "無料（むりょう）= free. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["不", "未", "非"],
+        "difficulty": 1
+      }
+    ]
+  },
+  {
+    "id": "f-misc-prefix",
+    "category": "formation",
+    "level": "N2",
+    "title": "元・現・前・翌・当・両・諸・各・総・好・低・高（接頭語）",
+    "meaning": "元 = former ・ 現 = current ・ 前 = previous ・ 翌 = following/next ・ 当 = the said/this ・ 両 = both ・ 諸 = various ・ 各 = each ・ 総 = total ・ 好 = good/favourable ・ 低/高 = low/high",
+    "nuance": "元部長 (former head), 現社長 (current president), 翌日/翌朝/翌年 (the following day/morning/year), 当日 (the day in question), 両チーム (both teams), 諸問題 (various problems), 各国 (each country), 総人口 (total population), 好景気 (economic boom), 低価格 (low price), 高収入 (high income).",
+    "compareWith": ["f-neg-prefix"],
+    "questions": [
+      {
+        "id": "f-pre-1",
+        "sentence": "以前の部長で、今は別の会社にいる。紹介欄には「（　　）部長」とある。",
+        "hint": "former",
+        "answer": "元",
+        "reading": "もと",
+        "accept": [{ "answer": "前", "reading": "ぜん", "note": "前部長 = previous (immediately preceding) head. Also natural." }],
+        "wrong": [{ "answer": "現", "reading": "げん", "why": "現部長 = the current head." }],
+        "explanation": "元部長（もとぶちょう）= former department head. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["現", "副", "当"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-pre-2",
+        "sentence": "事故が起きた日の次の朝、つまり（　　）朝に現場を訪れた。",
+        "hint": "the following (morning)",
+        "answer": "翌",
+        "reading": "よく",
+        "wrong": [
+          { "answer": "当", "reading": "とう", "why": "当朝 isn't standard. 当日 = the day itself." },
+          { "answer": "毎", "reading": "まい", "why": "毎朝 = every morning." }
+        ],
+        "explanation": "翌朝（よくあさ）= the next morning. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["当", "毎", "前"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-pre-3",
+        "sentence": "対戦した二つのチームの双方に賞を贈った。記録には「（　　）チームに授与」とある。",
+        "hint": "both (of two)",
+        "answer": "両",
+        "reading": "りょう",
+        "wrong": [
+          { "answer": "諸", "reading": "しょ", "why": "諸 = various members of a larger group, not 'both of two'." },
+          { "answer": "各", "reading": "かく", "why": "各チーム = each team. That's possible but less precise for two teams." }
+        ],
+        "explanation": "両チーム（りょうチーム）= both teams. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["諸", "各", "副"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-pre-4",
+        "sentence": "市内に住む人を地区別ではなく一つにまとめ、（　　）人口を算出した。",
+        "hint": "total / aggregate",
+        "answer": "総",
+        "reading": "そう",
+        "wrong": [{ "answer": "各", "reading": "かく", "why": "各 = each, which divides rather than totals." }, { "answer": "全", "reading": "ぜん", "why": "全人口 is used too, but 総人口 is the standard statistical term. 全 here is borderline." }],
+        "explanation": "総人口（そうじんこう）= total population. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["各", "半", "最"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-pre-5",
+        "sentence": "景気がよく、新しい仕事も増えている。この状態を「（　　）景気」と呼ぶ。",
+        "hint": "favourable (economy)",
+        "answer": "好",
+        "reading": "こう",
+        "wrong": [{ "answer": "不", "reading": "ふ", "why": "不景気 = recession. That's the opposite." }],
+        "explanation": "好景気（こうけいき）= economic boom. Opposite: 不景気. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["不", "当", "旧"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-pre-6",
+        "sentence": "電力消費量が少ないという特徴を「（　　）消費電力」と表す。",
+        "hint": "low (power consumption)",
+        "answer": "低",
+        "reading": "てい",
+        "wrong": [{ "answer": "最", "reading": "さい", "why": "最消費電力 isn't a word (最低 would be)." }],
+        "explanation": "低消費電力（ていしょうひでんりょく）. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["最", "高", "超"],
+        "difficulty": 1
+      }
+    ]
+  },
+  {
+    "id": "f-suffix-label",
+    "category": "formation",
+    "level": "N2",
+    "title": "〜宛て・〜向け・〜向き・〜行き・〜発・〜着・〜込み・〜別・〜済み・〜中",
+    "meaning": "宛て = addressed to ・ 向け = aimed at (audience) ・ 向き = suited to / facing ・ 行き = bound for ・ 発 = departing from ・ 着 = arriving at ・ 込み = included ・ 別 = excluded/separate ・ 済み = done ・ 中 = in progress",
+    "nuance": "私宛ての手紙 (a letter addressed to me), 子ども向けの番組 (a programme for children), 初心者向きのコース (a course suited to beginners), 南向きの部屋 (a south-facing room), 東京行き (bound for Tokyo), 成田発 (departing Narita), 税込み (tax included), 送料別 (shipping not included), 支払い済み (paid), 工事中 (under construction).",
+    "commonMistakes": "向け vs 向き: 向け = designed for (the maker's intention). 向き = suitable for (a judgment of fit). 宛て vs 行き: 宛て names a person or organization receiving something. 行き names a destination of travel.",
+    "questions": [
+      {
+        "id": "f-suf-1",
+        "sentence": "この書類の受取人は営業部です。封筒に「営業部（　　）」と書いてください。",
+        "hint": "addressed to (recipient)",
+        "answer": "宛て",
+        "reading": "あて",
+        "accept": [{ "answer": "宛", "reading": "あて", "note": "Without okurigana — common on envelopes. Correct." }],
+        "wrong": [
+          { "answer": "向け", "reading": "むけ", "why": "向け = aimed at an audience, not a mail recipient." },
+          { "answer": "行き", "reading": "ゆき", "why": "行き = travel destination. On reply envelopes, 行 is used humbly for yourself, but the recipient here is 宛て." }
+        ],
+        "explanation": "宛て names the recipient. Compare 私宛ての手紙 = a letter addressed to me. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["向け", "向き", "行き"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-suf-2",
+        "sentence": "母から届いた私（　　）の手紙を、姉が勝手に開けてしまった。",
+        "hint": "addressed to (me)",
+        "answer": "宛て",
+        "reading": "あて",
+        "accept": [{ "answer": "宛", "reading": "あて", "note": "Correct." }],
+        "wrong": [{ "answer": "向け", "reading": "むけ", "why": "私向けの手紙 is odd. 向け is for target audiences of products or programmes." }],
+        "explanation": "N + 宛ての + 手紙/メール = addressed to N.",
+        "distractors": ["向け", "向き", "行き"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-suf-3",
+        "sentence": "この番組は小学生（　　）に作られているので、説明がとても分かりやすい。",
+        "hint": "aimed at / made for (target audience)",
+        "answer": "向け",
+        "reading": "むけ",
+        "wrong": [
+          { "answer": "向き", "reading": "むき", "why": "向き = 'suits' (a judgment of fit). 作られている signals the maker's intention, so 向け is the answer." },
+          { "answer": "宛て", "reading": "あて", "why": "宛て = a mail recipient." }
+        ],
+        "explanation": "Designed with a target audience in mind → 向け.",
+        "distractors": ["向き", "宛て", "用"],
+        "difficulty": 2
+      },
+      {
+        "id": "f-suf-4",
+        "sentence": "この部屋は南（　　）なので、冬でも日当たりがいい。",
+        "hint": "facing (a direction)",
+        "answer": "向き",
+        "reading": "むき",
+        "wrong": [{ "answer": "向け", "reading": "むけ", "why": "向け = aimed at an audience. Direction-facing is 向き." }],
+        "explanation": "Direction + 向き = facing.",
+        "distractors": ["向け", "行き", "沿い"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-suf-5",
+        "sentence": "商品代金に配送料は含まれず、別に請求される。表示は「送料（　　）」だ。",
+        "hint": "separate / not included",
+        "answer": "別",
+        "reading": "べつ",
+        "wrong": [
+          { "answer": "込み", "reading": "こみ", "why": "込み = included. That's the opposite." },
+          { "answer": "済み", "reading": "ずみ", "why": "済み = already done." }
+        ],
+        "explanation": "送料別（そうりょうべつ）= shipping not included. Opposite: 送料込み. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["込み", "済み", "内"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-suf-6",
+        "sentence": "領収書はもう発行した。二重に発行しないように「発行（　　）」と表示した。",
+        "hint": "already done",
+        "answer": "済み",
+        "reading": "ずみ",
+        "accept": [{ "answer": "済", "reading": "ずみ", "note": "Without okurigana — common on labels." }, { "answer": "すみ", "note": "Unvoiced reading — accepted (済み is read ずみ in compounds)." }],
+        "wrong": [{ "answer": "中", "reading": "ちゅう", "why": "発行中 = being issued (in progress)." }],
+        "explanation": "N + 済み = completed: 支払い済み, 確認済み. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["中", "込み", "向き"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-suf-7",
+        "sentence": "飛行機の「福岡（　　）」は、福岡が出発地だという表示です。",
+        "hint": "departing from",
+        "answer": "発",
+        "reading": "はつ",
+        "wrong": [
+          { "answer": "着", "reading": "ちゃく", "why": "着 = arrival." },
+          { "answer": "行き", "reading": "ゆき", "why": "行き = bound for (the destination)." }
+        ],
+        "explanation": "Place + 発 = departing from. Place + 着 = arriving at. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["着", "行き", "経由"],
+        "difficulty": 1
+      }
+    ]
+  },
+  {
+    "id": "f-suffix-cost",
+    "category": "formation",
+    "level": "N2",
+    "title": "〜料・〜費・〜代・〜賃（料金の接尾語）",
+    "meaning": "料 = fee/charge for a service ・ 費 = expense (category) ・ 代 = payment for goods/services (everyday) ・ 賃 = fare/rent/wages (fixed words)",
+    "nuance": "料: 手数料, 入場料, 授業料, 送料, 使用料. 費: 交通費, 生活費, 食費, 医療費, 学費. 代: 電気代, 電話代, 食事代, バス代, 修理代. 賃: 運賃, 家賃, 賃金, 電車賃.",
+    "constraints": "These are collocations: learn them as whole words.",
+    "questions": [
+      {
+        "id": "f-cost-1",
+        "sentence": "銀行の窓口で振り込むと、手数（　　）が330円かかる。",
+        "hint": "service charge",
+        "answer": "料",
+        "reading": "りょう",
+        "wrong": [{ "answer": "費", "reading": "ひ", "why": "手数費 isn't a word." }, { "answer": "代", "reading": "だい", "why": "手数代 isn't standard." }],
+        "explanation": "手数料（てすうりょう）= handling fee. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["費", "代", "賃"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-cost-2",
+        "sentence": "鉄道会社が決めた乗車料金は、時刻表の「運（　　）」の欄にある。",
+        "hint": "fare",
+        "answer": "賃",
+        "reading": "ちん",
+        "wrong": [{ "answer": "費", "reading": "ひ", "why": "運費 isn't a word." }, { "answer": "料", "reading": "りょう", "why": "運料 isn't a word." }],
+        "explanation": "運賃（うんちん）= fare. Compare 交通費 (transport expenses). Source: adapted from an earlier question set (vetted).",
+        "distractors": ["費", "代", "料"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-cost-3",
+        "sentence": "給料から食費や家賃を引いて、毎月の生活（　　）を見直した。",
+        "hint": "cost of living (expense category)",
+        "answer": "費",
+        "reading": "ひ",
+        "wrong": [{ "answer": "代", "reading": "だい", "why": "生活代 isn't standard." }, { "answer": "料", "reading": "りょう", "why": "生活料 isn't a word." }],
+        "explanation": "生活費（せいかつひ）= living expenses. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["代", "料", "賃"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-cost-4",
+        "sentence": "先月はエアコンを一日中つけていたので、電気（　　）が高かった。",
+        "hint": "(everyday) bill / charge",
+        "answer": "代",
+        "reading": "だい",
+        "accept": [{ "answer": "料金", "reading": "りょうきん", "note": "電気料金 — the formal word, also correct." }],
+        "wrong": [{ "answer": "費", "reading": "ひ", "why": "電気費 isn't standard (光熱費 is the category word)." }],
+        "explanation": "電気代（でんきだい）= electricity bill (everyday word).",
+        "distractors": ["費", "賃", "料"],
+        "difficulty": 1
+      }
+    ]
+  },
+  {
+    "id": "f-suffix-abstract",
+    "category": "formation",
+    "level": "N2",
+    "title": "〜性・〜化・〜的・〜率・〜度・〜感・〜制・〜式・〜風・〜製・〜産",
+    "meaning": "性 = property/-ity ・ 化 = -ization (change) ・ 的 = -ic/-al (な-adj) ・ 率 = rate ・ 度 = degree ・ 感 = sense/feeling ・ 制 = system ・ 式 = style/method ・ 風 = style/look ・ 製 = made of/in ・ 産 = produced in",
+    "nuance": "安全性, 自動化, 経済的, 合格率, 満足度, 安心感, 予約制, 和式/洋式, 和風/洋風, 日本製/金属製, 北海道産.",
+    "questions": [
+      {
+        "id": "f-abs-1",
+        "sentence": "作業が簡単かどうかという性質を調べる。今回の評価項目は操作（　　）だ。",
+        "hint": "property / -ity",
+        "answer": "性",
+        "reading": "せい",
+        "wrong": [{ "answer": "化", "reading": "か", "why": "操作化 = operationalization. That's a change, not a property." }, { "answer": "的", "reading": "てき", "why": "操作的 is an adjective. It doesn't name the evaluation item." }],
+        "explanation": "操作性（そうさせい）= usability. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["化", "的", "率"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-abs-2",
+        "sentence": "以前は人が操作していたが、今は機械が処理する。作業を自動（　　）した。",
+        "hint": "-ize (convert to)",
+        "answer": "化",
+        "reading": "か",
+        "wrong": [{ "answer": "的", "reading": "てき", "why": "自動的にした = did it automatically. It doesn't mean converting to automation." }],
+        "explanation": "自動化する（じどうか）= automate. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["的", "性", "度"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-abs-3",
+        "sentence": "応募した100人のうち60人が採用された。採用（　　）は60％だ。",
+        "hint": "rate / proportion",
+        "answer": "率",
+        "reading": "りつ",
+        "wrong": [{ "answer": "度", "reading": "ど", "why": "度 = degree (理解度). It isn't a percentage of a group." }],
+        "explanation": "採用率（さいようりつ）= hiring rate. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["度", "性", "感"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-abs-4",
+        "sentence": "この制度は予約しない人は利用できない。「（　　）」と案内する。",
+        "hint": "reservation-only system (2 kanji + 1)",
+        "answer": "予約制",
+        "reading": "よやくせい",
+        "wrong": [{ "answer": "予約式", "reading": "よやくしき", "why": "式 = method or style. A system that requires reservations is 制." }],
+        "explanation": "予約制（よやくせい）= reservation system. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["予約式", "予約風", "予約製"],
+        "difficulty": 2
+      },
+      {
+        "id": "f-abs-5",
+        "sentence": "「見た目が西洋っぽい」という意味で、この店では料理に「洋（　　）」とつけている。",
+        "hint": "-style (look)",
+        "answer": "風",
+        "reading": "ふう",
+        "wrong": [{ "answer": "製", "reading": "せい", "why": "洋製 isn't standard. 製 = manufactured." }, { "answer": "式", "reading": "しき", "why": "洋式 = Western-type (toilets, buildings), a type or method. Food 'Western-looking' is 洋風." }],
+        "explanation": "洋風（ようふう）= Western-style. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["製", "式", "産"],
+        "difficulty": 2
+      },
+      {
+        "id": "f-abs-6",
+        "sentence": "この新しい薬が使えるようになって、患者にも大きな安心（　　）が生まれた。",
+        "hint": "sense / feeling of",
+        "answer": "感",
+        "reading": "かん",
+        "wrong": [{ "answer": "性", "reading": "せい", "why": "安心性 isn't standard. A feeling is 感." }],
+        "explanation": "安心感（あんしんかん）= sense of security.",
+        "distractors": ["性", "度", "化"],
+        "difficulty": 1
+      }
+    ]
+  },
+  {
+    "id": "f-gachi",
+    "category": "formation",
+    "level": "N2",
+    "title": "〜がち・〜気味・〜っぽい・〜げ・〜だらけ・〜たて・〜っぱなし",
+    "meaning": "がち = tends to (often, bad) ・ 気味 = slight sign of ・ っぽい = -ish/tends to ・ げ = looking (feeling) ・ だらけ = covered in/full of (bad) ・ たて = freshly done ・ っぱなし = left (in a state)",
+    "nuance": "遅れがち (tends to be late), 風邪気味 (a bit of a cold), 忘れっぽい (forgetful), 子どもっぽい (childish), 寂しげ (looking lonely), 間違いだらけ (full of mistakes), 焼きたて (freshly baked), 開けっぱなし (left open).",
+    "commonMistakes": "がち = recurring tendency. 気味 = slight current state. 遅れがち (often late) vs 遅れ気味 (running a bit behind).",
+    "questions": [
+      {
+        "id": "f-gachi-1",
+        "sentence": "雨の日は集合時間に遅れ（　　）なので、最近は早めに家を出ている。",
+        "hint": "tends to (habitually, bad)",
+        "answer": "がち",
+        "reading": "がち",
+        "nuance": [{ "answer": "気味", "note": "遅れ気味 = running a bit late (a current slight state), rather than a recurring tendency on rainy days." }],
+        "wrong": [{ "answer": "っぱなし", "why": "遅れっぱなし = continuously late without recovering. That's odd here." }],
+        "explanation": "V-stem + がち = recurring tendency. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["済み", "たて", "抜き"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-gachi-2",
+        "sentence": "ここ数日、熱はないが喉が少し痛く、風邪（　　）だ。",
+        "hint": "slight sign of",
+        "answer": "気味",
+        "reading": "ぎみ",
+        "accept": [{ "answer": "きみ", "note": "Unvoiced — accepted (read ぎみ as a suffix)." }],
+        "wrong": [{ "answer": "がち", "why": "風邪がち (prone to colds) is possible, but 'a bit of a cold now' is 気味." }, { "answer": "だらけ", "why": "だらけ = covered in." }],
+        "explanation": "風邪気味（かぜぎみ）= a touch of a cold. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["だらけ", "たて", "ぶり"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-gachi-3",
+        "sentence": "ソースが薄くて水（　　）。もう少し煮詰めよう。",
+        "hint": "-ish (watery quality)",
+        "answer": "っぽい",
+        "reading": "っぽい",
+        "wrong": [{ "answer": "げ", "why": "水げ ✗. げ shows a visible feeling (寂しげ)." }],
+        "explanation": "水っぽい（みずっぽい）= watery. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["げ", "がち", "気味"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-gachi-4",
+        "sentence": "彼女は何も言わず、寂し（　　）に笑った。",
+        "hint": "looking (as if feeling…)",
+        "answer": "げ",
+        "reading": "げ",
+        "wrong": [{ "answer": "っぽい", "why": "寂しっぽい ✗. っぽい doesn't attach to いA stems like this." }],
+        "explanation": "寂しげに（さびしげに）= with a lonely look. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["がち", "っぽい", "たて"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-gachi-5",
+        "sentence": "急いで出たため、蛇口を開け（　　）で水が流れ続けていた。",
+        "hint": "left (in that state)",
+        "answer": "っぱなし",
+        "reading": "っぱなし",
+        "accept": [{ "answer": "たまま", "note": "開けたまま — correct, but needs た. Accepted as the meaning is the same." }],
+        "wrong": [{ "answer": "たて", "why": "開けたて = freshly opened." }],
+        "explanation": "V-stem + っぱなし = left in a state (often careless). Source: adapted from an earlier question set (vetted).",
+        "distractors": ["たて", "がち", "気味"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-gachi-6",
+        "sentence": "完成したばかりで、まだ温かい焼き（　　）のパンです。",
+        "hint": "freshly (done)",
+        "answer": "たて",
+        "reading": "たて",
+        "wrong": [{ "answer": "かけ", "why": "焼きかけ = half-baked (started but not finished)." }],
+        "explanation": "焼きたて = freshly baked. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["かけ", "っぱなし", "気味"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-gachi-7",
+        "sentence": "何度も書き直したので、答案は消しゴムの跡（　　）だった。",
+        "hint": "covered in / full of (unwanted)",
+        "answer": "だらけ",
+        "reading": "だらけ",
+        "wrong": [{ "answer": "っぽい", "why": "跡っぽい ✗." }],
+        "explanation": "N + だらけ = covered in (bad things): 間違いだらけ, 泥だらけ. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["気味", "がち", "っぽい"],
+        "difficulty": 1
+      }
+    ]
+  },
+  {
+    "id": "f-compound-verbs",
+    "category": "formation",
+    "level": "N2",
+    "title": "複合動詞（〜出す・〜直す・〜込む・〜切る・〜抜く・〜合う・〜損ねる・〜遅れる…）",
+    "meaning": "V-stem + second verb changes the meaning: 出す (start / bring out), 直す (redo), 込む (into / thoroughly), 切る (completely), 抜く (through to the end), 合う (mutually), 損ねる (miss the chance), 遅れる (be too late), 忘れる (forget to), 張る (insist), かける (half-done)",
+    "nuance": "思い出す (recall) vs 思いつく (think of an idea) vs 思い込む (believe firmly, wrongly) vs 思い直す (reconsider). 書き込む (fill in) vs 書き直す (rewrite) vs 書き換える (replace text).",
+    "questions": [
+      {
+        "id": "f-cv-1",
+        "sentence": "彼女の顔を見た瞬間に、十年前の出来事を思い（　　）。",
+        "hint": "recalled (a memory)",
+        "answer": "出した",
+        "reading": "だした",
+        "wrong": [
+          { "answer": "ついた", "why": "思いつく = come up with an idea, not a memory." },
+          { "answer": "込んだ", "why": "思い込む = be convinced (often wrongly)." },
+          { "answer": "直した", "why": "思い直す = reconsider." }
+        ],
+        "explanation": "思い出す = recall. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["ついた", "込んだ", "直した"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-cv-2",
+        "sentence": "別の説明を聞いて、申し込みをやめるという最初の判断を思い（　　）。",
+        "hint": "reconsidered (changed my mind)",
+        "answer": "直した",
+        "reading": "なおした",
+        "wrong": [{ "answer": "出した", "why": "思い出した = recalled." }, { "answer": "込んだ", "why": "思い込んだ = was convinced." }],
+        "explanation": "思い直す = reconsider. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["ついた", "込んだ", "出した"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-cv-3",
+        "sentence": "余ったポイントを全部使い（　　）。残高はゼロだ。",
+        "hint": "used up completely",
+        "answer": "切った",
+        "reading": "きった",
+        "accept": [{ "answer": "果たした", "reading": "はたした", "note": "使い果たす = use up entirely. Correct." }],
+        "wrong": [{ "answer": "かけた", "why": "使いかけ = half-used." }],
+        "explanation": "V-stem + 切る = do completely. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["かけた", "合った", "直した"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-cv-4",
+        "sentence": "駅には着いたが、発車時刻を一分過ぎていて、電車に乗り（　　）。",
+        "hint": "missed (too late for)",
+        "answer": "遅れた",
+        "reading": "おくれた",
+        "wrong": [{ "answer": "越した", "why": "乗り越す = ride past your stop." }, { "answer": "換えた", "why": "乗り換える = change trains." }],
+        "explanation": "乗り遅れる = miss (a train). Source: adapted from an earlier question set (vetted).",
+        "distractors": ["換えた", "込んだ", "越した"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-cv-5",
+        "sentence": "満席で入れず、楽しみにしていた公演を見（　　）。",
+        "hint": "missed the chance to see",
+        "answer": "損ねた",
+        "reading": "そこねた",
+        "accept": [{ "answer": "逃した", "reading": "のがした", "note": "見逃した — correct." }, { "answer": "損なった", "reading": "そこなった", "note": "見損なった can mean this, but also 'misjudged someone'. Accepted." }],
+        "wrong": [{ "answer": "直した", "why": "見直す = re-examine / see someone in a better light." }],
+        "explanation": "見損ねる = miss seeing. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["回した", "続けた", "直した"],
+        "difficulty": 2
+      },
+      {
+        "id": "f-cv-6",
+        "sentence": "何を聞かれても認めず、最後まで「知らない」と言い（　　）。",
+        "hint": "insisted",
+        "answer": "張った",
+        "reading": "はった",
+        "accept": [{ "answer": "通した", "reading": "とおした", "note": "言い通す = stick to (a claim) throughout. Correct." }],
+        "wrong": [{ "answer": "直した", "why": "言い直す = rephrase." }],
+        "explanation": "言い張る = insist. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["かけた", "直した", "忘れた"],
+        "difficulty": 2
+      },
+      {
+        "id": "f-cv-7",
+        "sentence": "帰ってから、伝えるつもりだった場所を言い（　　）ことに気づいた。",
+        "hint": "forgot to say",
+        "answer": "忘れた",
+        "reading": "わすれた",
+        "wrong": [{ "answer": "切った", "why": "言い切る = state definitively." }],
+        "explanation": "V-stem + 忘れる = forget to do. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["直した", "通した", "切った"],
+        "difficulty": 1
+      },
+      {
+        "id": "f-cv-8",
+        "sentence": "メールに「お断りします」と書き（　　）、やはり言い方を変えようと途中で手を止めた。",
+        "hint": "started to (but stopped halfway)",
+        "answer": "かけたが",
+        "reading": "かけたが",
+        "accept": [{ "answer": "かけて", "note": "書きかけて — correct." }],
+        "wrong": [{ "answer": "終えたので", "why": "'Finished writing' contradicts 途中で手を止めた." }],
+        "explanation": "V-stem + かける = start but not finish. Source: adapted from an earlier question set (vetted).",
+        "distractors": ["尽くしたので", "終えたので", "続けたため"],
+        "difficulty": 1
+      }
+    ]
+  }
+]

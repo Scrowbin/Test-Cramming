@@ -1,0 +1,1240 @@
+[
+ {
+  "id": "g-shidai",
+  "category": "grammar",
+  "level": "N2",
+  "title": "次第（V-stem 次第 / N次第だ・で）",
+  "meaning": "V-stem + 次第: as soon as (then I'll do) ・ N + 次第だ/次第で: depends on N",
+  "formation": "V-stem + 次第 ・ N + 次第だ / 次第で(は) ・ (事の)次第 = circumstances",
+  "register": "Formal / business",
+  "nuance": "V-stem 次第 announces a planned next action right after A completes: 'as soon as… I will…'. B is the speaker's intention, a request or an instruction, never an accidental past event. N次第 = 'it all depends on N'.",
+  "constraints": "V-stem 次第 is not used for past accidental events. ✗家に着き次第、雨が降った → use とたん.",
+  "compareWith": [
+   "g-totanni",
+   "g-ya-inaya",
+   "g-tsutsumo"
+  ],
+  "comparisonNotes": "次第 = planned follow-up (future/instruction). とたん(に) = past, sudden, unexpected event right after A. や否や = written, 'no sooner had A than B' (past narration).",
+  "examples": [
+   {
+    "ja": "資料が届き次第、ご連絡いたします。",
+    "en": "I'll contact you as soon as the materials arrive."
+   },
+   {
+    "ja": "合格できるかどうかは、あなたの努力次第だ。",
+    "en": "Whether you pass depends on your effort."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-shidai-1",
+    "sentence": "最終版を確認し（　　）、午後の便でお送りします。",
+    "hint": "as soon as (planned next action, business)",
+    "answer": "次第",
+    "accept": [
+     {
+      "answer": "しだい",
+      "note": "Kana — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "たとたん",
+      "why": "とたん narrates a sudden past event. It can't take a planned future action, and it doesn't attach to the stem.",
+      "itemId": "g-totanni"
+     },
+     {
+      "answer": "つつある",
+      "why": "つつある = ongoing change. It doesn't fit.",
+      "itemId": "g-tsutsuaru"
+     },
+     {
+      "answer": "て以来",
+      "why": "て以来 = 'ever since'. It's a duration, not a next step."
+     }
+    ],
+    "explanation": "V-stem + 次第 + planned action (お送りします) = 'as soon as I've checked, I'll send it'. Source: adapted from an earlier question set (vetted).",
+    "translation": "As soon as I've checked the final version, I'll send it on the afternoon flight.",
+    "distractors": [
+     "とたん",
+     "つつある",
+     "かねて"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "g-shidai-2",
+    "sentence": "実施できるかどうかは、天候（　　）だ。",
+    "hint": "it depends on (N)",
+    "answer": "次第",
+    "accept": [
+     {
+      "answer": "しだい",
+      "note": "Kana — correct."
+     },
+     {
+      "answer": "による",
+      "note": "天候による / 天候によります — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "直後",
+      "why": "直後 = 'right after'. That's time, not dependence."
+     },
+     {
+      "answer": "最中",
+      "why": "最中 = 'in the middle of'. It doesn't fit.",
+      "itemId": "g-saichuu"
+     },
+     {
+      "answer": "ばかり",
+      "why": "天候ばかりだ = 'it's all weather'. That's meaningless here."
+     }
+    ],
+    "explanation": "N + 次第だ = 'depends on N'. Source: adapted from an earlier question set (vetted).",
+    "translation": "Whether it can go ahead depends on the weather.",
+    "distractors": [
+     "直後",
+     "最中",
+     "以来"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-totanni",
+  "category": "grammar",
+  "level": "N2",
+  "title": "たとたん（に）",
+  "meaning": "just as; the moment (something unexpected happened)",
+  "formation": "Vた + とたん(に)",
+  "register": "Neutral; narrative",
+  "nuance": "Right after A, an unexpected or sudden B happens. It describes a past or habitual fact, often with surprise.",
+  "constraints": "B is not the speaker's intention, request or command. ✗家に帰ったとたん、宿題をしよう.",
+  "compareWith": [
+   "g-shidai",
+   "g-ya-inaya",
+   "g-kanaikanoka"
+  ],
+  "comparisonNotes": "とたん = observed sudden event (past). 次第 = planned next action (future). や否や = literary 'no sooner… than'. かと思うと = 'just as I thought A, B (contrasting/quick change)'.",
+  "examples": [
+   {
+    "ja": "窓を開けたとたん、強い風が吹き込んできた。",
+    "en": "The moment I opened the window, a strong wind blew in."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-totanni-1",
+    "sentence": "箱を開けた（　　）、中から鳥が飛び出してきた。",
+    "hint": "the instant (sudden, unexpected)",
+    "answer": "とたん",
+    "accept": [
+     {
+      "answer": "とたんに",
+      "note": "Correct."
+     },
+     {
+      "answer": "瞬間",
+      "note": "開けた瞬間 — correct."
+     },
+     {
+      "answer": "途端に",
+      "note": "Kanji form — correct."
+     },
+     {
+      "answer": "途端",
+      "note": "Kanji form — correct."
+     },
+     {
+      "answer": "ら",
+      "note": "開けたら — natural discovery-conditional ('when I opened it'). Correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "上で",
+      "why": "Vた上で = after doing A as a step, then a deliberate B. A bird flying out isn't planned.",
+      "itemId": "g-uede"
+     },
+     {
+      "answer": "ところで",
+      "why": "Vたところで = 'even if'. That's a futile hypothetical.",
+      "itemId": "g-tatokorode"
+     },
+     {
+      "answer": "末に",
+      "why": "末に = after a long process. Opening a box isn't one.",
+      "itemId": "g-sueni"
+     }
+    ],
+    "explanation": "A sudden, unexpected event right after an action → たとたん(に). Source: adapted from an earlier question set (vetted).",
+    "translation": "The moment I opened the box, a bird flew out.",
+    "distractors": [
+     "上で",
+     "ところで",
+     "末に"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-ya-inaya",
+  "category": "grammar",
+  "level": "N1",
+  "title": "や否や / やいなや",
+  "meaning": "no sooner had A than B; as soon as",
+  "formation": "Vる + や否や (or Vる + や)",
+  "register": "Written, literary",
+  "nuance": "B happens immediately after A. It's a past narrative and not used for the speaker's own intentions.",
+  "compareWith": [
+   "g-totanni",
+   "g-shidai",
+   "g-kanaikanoka"
+  ],
+  "comparisonNotes": "Note that it attaches to the dictionary form (Vる), unlike Vたとたん.",
+  "examples": [
+   {
+    "ja": "ベルが鳴るや否や、生徒たちは教室を飛び出した。",
+    "en": "No sooner had the bell rung than the students dashed out of the classroom."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-ya-inaya-1",
+    "sentence": "社長が会議室に入る（　　）、全員が一斉に立ち上がった。",
+    "hint": "no sooner had… than (literary; dictionary form)",
+    "answer": "や否や",
+    "accept": [
+     {
+      "answer": "やいなや",
+      "note": "Kana — correct."
+     },
+     {
+      "answer": "なり",
+      "note": "Vる + なり = 'as soon as' (N1) — correct."
+     },
+     {
+      "answer": "と同時に",
+      "note": "'At the same time as' — correct paraphrase."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "とたん",
+      "why": "とたん attaches to Vた (入ったとたん), not 入る.",
+      "itemId": "g-totanni"
+     },
+     {
+      "answer": "次第",
+      "why": "次第 takes the V-stem (入り次第), and B must be planned, not a narrated past event.",
+      "itemId": "g-shidai"
+     }
+    ],
+    "explanation": "Vる + や否や is literary narration of an instant reaction. The dictionary form 入る is the clue.",
+    "translation": "No sooner had the president entered the meeting room than everyone stood up at once.",
+    "distractors": [
+     "とたん",
+     "次第",
+     "うちに"
+    ],
+    "difficulty": 3
+   }
+  ]
+ },
+ {
+  "id": "g-kanaikanoka",
+  "category": "grammar",
+  "level": "N2",
+  "title": "VるかVないかのうちに",
+  "meaning": "almost at the same moment as; before A was even finished",
+  "formation": "Vる + か + Vない + か + のうちに",
+  "register": "Neutral-written",
+  "nuance": "B starts at the very moment A happens, even before A is complete.",
+  "compareWith": [
+   "g-totanni",
+   "g-ya-inaya"
+  ],
+  "examples": [
+   {
+    "ja": "彼は横になるかならないかのうちに、眠ってしまった。",
+    "en": "He fell asleep almost the moment he lay down."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-kanaikanoka-1",
+    "sentence": "確認ボタンを押すか押さないか（　　）、画面が切り替わった。",
+    "hint": "VるかVないか ___ = at almost the same instant",
+    "answer": "のうちに",
+    "accept": [
+     {
+      "answer": "の内に",
+      "note": "Kanji — correct."
+     },
+     {
+      "answer": "のうち",
+      "note": "Correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "の際に",
+      "why": "の際に = 'on the occasion of'. It doesn't combine with VるかVないか.",
+      "itemId": "g-nisaishite"
+     },
+     {
+      "answer": "の末に",
+      "why": "末に = after long effort. That's the opposite of instant.",
+      "itemId": "g-sueni"
+     },
+     {
+      "answer": "の上で",
+      "why": "上で = after/in doing. It doesn't fit this fixed pattern.",
+      "itemId": "g-uede"
+     }
+    ],
+    "explanation": "Fixed pattern: VるかVないかのうちに. B happens as A is barely happening. Source: adapted from an earlier question set (vetted).",
+    "translation": "The screen switched almost before I'd even pressed the confirm button.",
+    "distractors": [
+     "の際に",
+     "の末に",
+     "の上で"
+    ],
+    "difficulty": 2
+   }
+  ]
+ },
+ {
+  "id": "g-uchini",
+  "category": "grammar",
+  "level": "N3",
+  "title": "うちに",
+  "meaning": "while (still) A; before A ends ・ (Vている/Vる + うちに) in the course of (change happened unnoticed)",
+  "formation": "Vる/Vている/Vない + うちに ・ いA + うちに ・ なA な / Nの + うちに",
+  "register": "Neutral",
+  "nuance": "1) Do B while condition A lasts, before it changes: 若いうちに, 暖かいうちに. 2) While doing A, B happened gradually or without noticing: 話しているうちに仲良くなった.",
+  "compareWith": [
+   "g-aida",
+   "g-saichuu"
+  ],
+  "comparisonNotes": "うちに = within a limited window (do it before it's too late), or an unnoticed change. 間に = at some point during a fixed period. 最中に = right in the middle of (interruption).",
+  "examples": [
+   {
+    "ja": "冷めないうちに召し上がってください。",
+    "en": "Please eat it before it gets cold."
+   },
+   {
+    "ja": "何度も聞いているうちに、歌詞を覚えてしまった。",
+    "en": "From listening so many times, I ended up memorizing the lyrics."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-uchini-1",
+    "sentence": "閉店までまだ時間がある。店が開いている（　　）、部品を買いに行こう。",
+    "hint": "while (it's still possible) — before the window closes",
+    "answer": "うちに",
+    "accept": [
+     {
+      "answer": "内に",
+      "note": "Kanji — correct."
+     },
+     {
+      "answer": "間に",
+      "note": "Grammatical, but うちに better expresses 'before it's too late'."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "最中に",
+      "why": "最中に = 'in the very middle of', usually an interruption. It doesn't express 'before it closes'.",
+      "itemId": "g-saichuu"
+     },
+     {
+      "answer": "たびに",
+      "why": "たびに = 'every time'. It doesn't fit a one-off plan."
+     },
+     {
+      "answer": "につれて",
+      "why": "につれて = 'as A changes, B changes'. It's not a time window.",
+      "itemId": "g-nitsurete"
+     }
+    ],
+    "explanation": "Act before the opportunity ends → うちに. Source: adapted from an earlier question set (vetted).",
+    "translation": "There's still time before closing. Let's go and buy the parts while the shop is open.",
+    "distractors": [
+     "最中に",
+     "たびに",
+     "につれて"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "g-uchini-2",
+    "sentence": "何度も話している（　　）、だんだん彼の考えが理解できるようになった。",
+    "hint": "in the course of (doing) → gradual change",
+    "answer": "うちに",
+    "accept": [
+     {
+      "answer": "内に",
+      "note": "Kanji — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "最中に",
+      "why": "最中に = something interrupted the middle of an event. It doesn't express gradual change.",
+      "itemId": "g-saichuu"
+     },
+     {
+      "answer": "以上は",
+      "why": "以上は = 'since'. That's resolve, not change over time.",
+      "itemId": "g-ijouha"
+     }
+    ],
+    "explanation": "Vている + うちに + (だんだん/いつの間にか) change → うちに.",
+    "translation": "As we talked many times, I gradually came to understand his way of thinking.",
+    "distractors": [
+     "最中に",
+     "以上は",
+     "とたん"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-aida",
+  "category": "grammar",
+  "level": "N3",
+  "title": "間 / 間に",
+  "meaning": "間: throughout (the whole period) ・ 間に: at some point during",
+  "formation": "Vている/Vる + 間(に) ・ Nの + 間(に)",
+  "register": "Neutral",
+  "nuance": "間 + continuous B: B lasts the whole period. 間に + point action B: B happens at some point within it.",
+  "compareWith": [
+   "g-uchini"
+  ],
+  "examples": [
+   {
+    "ja": "夏休みの間、ずっと実家にいた。",
+    "en": "I was at my parents' place the whole summer break."
+   },
+   {
+    "ja": "留守の間に、泥棒が入った。",
+    "en": "A burglar broke in while I was out."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-aida-1",
+    "sentence": "私が買い物に行っている（　　）、子どもたちは部屋を片付けておいてくれた。",
+    "hint": "at some point during (a fixed period)",
+    "answer": "間に",
+    "accept": [
+     {
+      "answer": "あいだに",
+      "note": "Kana — correct."
+     },
+     {
+      "answer": "うちに",
+      "note": "Also natural here."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "間",
+      "why": "間 alone implies B continues throughout the period. 片付けておいた is a completed action within it, so 間に is needed."
+     }
+    ],
+    "explanation": "Completed action B within period A → 間に.",
+    "translation": "While I was out shopping, the kids tidied up the room for me.",
+    "distractors": [
+     "間",
+     "最中に",
+     "とたんに"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-saichuu",
+  "category": "grammar",
+  "level": "N2",
+  "title": "最中（に）",
+  "meaning": "right in the middle of (when something interrupted)",
+  "formation": "Vている + 最中(に/だ) ・ Nの + 最中(に/だ)",
+  "register": "Neutral",
+  "nuance": "B (often unexpected or disruptive) happens at the peak of activity A.",
+  "compareWith": [
+   "g-uchini",
+   "g-aida"
+  ],
+  "examples": [
+   {
+    "ja": "会議の最中に、電話が鳴った。",
+    "en": "The phone rang right in the middle of the meeting."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-saichuu-1",
+    "sentence": "大事なプレゼンの（　　）に、パソコンの電源が落ちた。",
+    "hint": "right in the middle of (interruption)",
+    "answer": "最中",
+    "accept": [
+     {
+      "answer": "さいちゅう",
+      "note": "Kana — correct."
+     },
+     {
+      "answer": "途中",
+      "note": "プレゼンの途中に/で — natural."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "うち",
+      "why": "プレゼンのうちに suggests 'while there's still time'. It doesn't express interruption.",
+      "itemId": "g-uchini"
+     },
+     {
+      "answer": "次第",
+      "why": "Nの次第 isn't a time expression here.",
+      "itemId": "g-shidai"
+     }
+    ],
+    "explanation": "Disruption at the peak of an activity → の最中に.",
+    "translation": "Right in the middle of an important presentation, my computer shut down.",
+    "distractors": [
+     "うち",
+     "次第",
+     "末"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-sueni",
+  "category": "grammar",
+  "level": "N2",
+  "title": "末（に）",
+  "meaning": "after a long (process of) A, finally B",
+  "formation": "Vた + 末(に) ・ Nの + 末(に)",
+  "register": "Written-neutral",
+  "nuance": "After much effort, thought or difficulty, a result is reached. The result can be good or bad, but is often neutral or positive. Typical phrases: 悩んだ末に, 検討の末, 苦労の末.",
+  "compareWith": [
+   "g-ageku",
+   "g-uede"
+  ],
+  "comparisonNotes": "末に = a long process leads to a result (any valence). あげく = a long, troublesome process leads to a bad or disappointing result (often regretful). The fixed phrase あげくの果て intensifies it.",
+  "examples": [
+   {
+    "ja": "何度も話し合った末に、ようやく結論が出た。",
+    "en": "After discussing it many times, we finally reached a conclusion."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-sueni-1",
+    "sentence": "長年の交渉の（　　）、両社にとって望ましい合意に達した。",
+    "hint": "after a long process → (good) outcome; Nの + ___",
+    "answer": "末に",
+    "accept": [
+     {
+      "answer": "末",
+      "note": "Correct."
+     },
+     {
+      "answer": "すえに",
+      "note": "Kana — correct."
+     },
+     {
+      "answer": "結果",
+      "note": "交渉の結果 — correct, neutral."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "あげく",
+      "note": "Grammatical with の, but あげく implies a disappointing outcome. That clashes with 望ましい合意."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "とたんに",
+      "why": "とたん needs Vた and an instant event.",
+      "itemId": "g-totanni"
+     },
+     {
+      "answer": "次第で",
+      "why": "交渉の次第で ✗. 次第で attaches to bare N, and it means 'depending on'.",
+      "itemId": "g-shidai"
+     }
+    ],
+    "explanation": "A long process (years of negotiation) leads to a desirable result → 末に. Source: adapted from an earlier question set (vetted).",
+    "translation": "After years of negotiation, the two companies reached an agreement that was good for both.",
+    "distractors": [
+     "とたんに",
+     "次第で",
+     "あげく"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-ageku",
+  "category": "grammar",
+  "level": "N2",
+  "title": "あげく（に）",
+  "meaning": "after (a lot of trouble), in the end (unfortunately)",
+  "formation": "Vた + あげく(に) ・ Nの + あげく(に) ・ あげくの果て(に)",
+  "register": "Neutral",
+  "nuance": "After a long, frustrating process, the outcome is bad, disappointing or annoying.",
+  "compareWith": [
+   "g-sueni"
+  ],
+  "examples": [
+   {
+    "ja": "さんざん迷ったあげく、何も買わずに帰った。",
+    "en": "After agonizing for ages, I went home without buying anything."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-ageku-1",
+    "sentence": "何時間も待たされた（　　）、結局予約を取り消された。",
+    "hint": "after all that (trouble), in the end — bad outcome",
+    "answer": "あげく",
+    "accept": [
+     {
+      "answer": "あげくに",
+      "note": "Correct."
+     },
+     {
+      "answer": "挙句",
+      "note": "Kanji — correct."
+     },
+     {
+      "answer": "挙げ句",
+      "note": "Kanji — correct."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "末に",
+      "note": "Grammatical, but neutral. It loses the frustration that あげく carries."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ばかりか",
+      "why": "ばかりか = 'not only… but also'. That's addition, not sequence.",
+      "itemId": "g-bakarika"
+     },
+     {
+      "answer": "て以来",
+      "why": "以来 = 'since then'. It doesn't attach to 待たされた, and the meaning is wrong."
+     }
+    ],
+    "explanation": "A long wait followed by a bad outcome (cancellation) → あげく. Source: adapted from an earlier question set (vetted).",
+    "translation": "After being made to wait for hours, in the end my reservation was cancelled.",
+    "distractors": [
+     "ばかりか",
+     "以来",
+     "とおり"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-tsutsuaru",
+  "category": "grammar",
+  "level": "N2",
+  "title": "つつある",
+  "meaning": "is in the process of (changing); is gradually …ing",
+  "formation": "V-stem + つつある",
+  "register": "Written / news",
+  "nuance": "A gradual change in progress, used with change verbs: 増える, 変わる, 回復する.",
+  "compareWith": [
+   "g-tsutsumo"
+  ],
+  "comparisonNotes": "つつある = change in progress. つつも = 'although'. The shapes are similar but the meanings are completely different.",
+  "examples": [
+   {
+    "ja": "景気は回復しつつある。",
+    "en": "The economy is gradually recovering."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-tsutsuaru-1",
+    "sentence": "以前は少なかった利用者が、今、少しずつ増え（　　）。",
+    "hint": "is in the process of (gradual change, written)",
+    "answer": "つつある",
+    "accept": [
+     {
+      "answer": "てきている",
+      "note": "増えてきている — natural spoken equivalent."
+     },
+     {
+      "answer": "ている",
+      "note": "増えている — correct, plainer."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "つつも",
+      "why": "つつも = 'although'. The sentence would be left unfinished.",
+      "itemId": "g-tsutsumo"
+     },
+     {
+      "answer": "ざるを得ない",
+      "why": "'Must increase (reluctantly)' doesn't fit.",
+      "itemId": "g-zaruwoenai"
+     }
+    ],
+    "explanation": "少しずつ + change verb (増える) → V-stem + つつある. Source: adapted from an earlier question set (vetted).",
+    "translation": "Users, who used to be few, are now gradually increasing.",
+    "distractors": [
+     "つつも",
+     "ざるを得ない",
+     "かねない"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-niwatatte",
+  "category": "grammar",
+  "level": "N2",
+  "title": "にわたって / にわたる",
+  "meaning": "over; spanning; throughout (a whole period/area)",
+  "formation": "N (period/range/count) + にわたって/にわたり + V ・ N + にわたる + N",
+  "register": "Written / formal",
+  "nuance": "Emphasizes a large scale: the whole span or range is covered (三日間にわたって, 全国にわたる).",
+  "compareWith": [
+   "g-nikakete",
+   "g-wotooshite"
+  ],
+  "comparisonNotes": "にわたって = the whole span, emphasizing scale. AからBにかけて = a rough range between two points, with fuzzy edges. を通じて/を通して = throughout (a period), or 'through' (a medium).",
+  "examples": [
+   {
+    "ja": "会議は三日間にわたって行われた。",
+    "en": "The conference was held over three days."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-niwatatte-1",
+    "sentence": "観測は合計二週間（　　）続いた。",
+    "hint": "spanning (a whole duration — emphasizes scale)",
+    "answer": "にわたって",
+    "accept": [
+     {
+      "answer": "にわたり",
+      "note": "Formal variant — correct."
+     },
+     {
+      "answer": "に渡って",
+      "note": "Kanji — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "にかけて",
+      "why": "にかけて needs a range 'AからBにかけて' or a rough endpoint. A duration like 二週間 calls for にわたって.",
+      "itemId": "g-nikakete"
+     },
+     {
+      "answer": "にあたって",
+      "why": "にあたって = 'on the occasion of (starting)'. It doesn't fit.",
+      "itemId": "g-niatatte"
+     },
+     {
+      "answer": "に先立って",
+      "why": "に先立って = 'prior to'. It doesn't fit.",
+      "itemId": "g-nisakidatte"
+     }
+    ],
+    "explanation": "Duration noun (二週間) + continuous verb (続いた) → にわたって. Source: adapted from an earlier question set (vetted).",
+    "translation": "The observations continued over a total of two weeks.",
+    "distractors": [
+     "にかけて",
+     "にあたって",
+     "に先立って"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "g-niwatatte-2",
+    "sentence": "三年間（　　）調査の成果を、来月発表する。",
+    "hint": "spanning — this time modifying a NOUN (調査)",
+    "answer": "にわたる",
+    "accept": [
+     {
+      "answer": "に渡る",
+      "note": "Kanji — correct."
+     },
+     {
+      "answer": "にわたった",
+      "note": "Past attributive — also correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "にわたって",
+      "why": "にわたって links to a verb or predicate. To modify the noun 調査 you need にわたる.",
+      "itemId": "g-niwatatte"
+     },
+     {
+      "answer": "にかけて",
+      "why": "にかけて doesn't modify nouns this way, and it needs a range.",
+      "itemId": "g-nikakete"
+     }
+    ],
+    "explanation": "The gap is followed by a noun → attributive にわたる + N. Source: adapted from an earlier question set (vetted).",
+    "translation": "We'll publish the results of the three-year survey next month.",
+    "distractors": [
+     "にわたって",
+     "にかけて",
+     "にわたり"
+    ],
+    "difficulty": 2
+   }
+  ]
+ },
+ {
+  "id": "g-nikakete",
+  "category": "grammar",
+  "level": "N2",
+  "title": "（から）にかけて / にかけては",
+  "meaning": "AからBにかけて: from A through (around) B ・ Nにかけては: when it comes to (skill)",
+  "formation": "N(time/place)から + N(time/place) + にかけて ・ N + にかけては (右に出る者がいない / 自信がある)",
+  "register": "Neutral",
+  "nuance": "にかけて: a range between two rough points ('from tonight into tomorrow morning'). にかけては: praises an area of skill, followed by a superlative claim.",
+  "compareWith": [
+   "g-niwatatte"
+  ],
+  "examples": [
+   {
+    "ja": "今夜から明日の朝にかけて、雪が降るでしょう。",
+    "en": "Snow is expected from tonight through tomorrow morning."
+   },
+   {
+    "ja": "料理の腕にかけては、彼女に勝てる人はいない。",
+    "en": "When it comes to cooking, nobody can beat her."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nikakete-1",
+    "sentence": "今夜から明日の明け方（　　）、山沿いで雪が降る見込みです。",
+    "hint": "from A through (into) B — range with fuzzy edges",
+    "answer": "にかけて",
+    "accept": [
+     {
+      "answer": "まで",
+      "note": "からまで — correct, but sharper endpoints."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "にわたって",
+      "why": "にわたって takes a span noun (三日間). It doesn't pair with AからB.",
+      "itemId": "g-niwatatte"
+     },
+     {
+      "answer": "にあたって",
+      "why": "'On the occasion of' doesn't fit.",
+      "itemId": "g-niatatte"
+     },
+     {
+      "answer": "に応じて",
+      "why": "'According to' doesn't fit.",
+      "itemId": "g-nioujite"
+     }
+    ],
+    "explanation": "AからBにかけて is a forecast-style range. Source: adapted from an earlier question set (vetted).",
+    "translation": "Snow is expected along the mountains from tonight into early tomorrow morning.",
+    "distractors": [
+     "にわたって",
+     "にあたって",
+     "に応じて"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "g-nikakete-2",
+    "sentence": "彼女は交渉力（　　）、社内で右に出る者がいない。",
+    "hint": "when it comes to (an area of skill)",
+    "answer": "にかけては",
+    "accept": [
+     {
+      "answer": "にかけても",
+      "note": "'Also when it comes to' — correct."
+     },
+     {
+      "answer": "では",
+      "note": "Plainer — correct."
+     },
+     {
+      "answer": "に関しては",
+      "note": "'Regarding' — correct, but without the praise nuance."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "にわたって",
+      "why": "Not a span.",
+      "itemId": "g-niwatatte"
+     },
+     {
+      "answer": "に応じて",
+      "why": "'According to' doesn't fit.",
+      "itemId": "g-nioujite"
+     },
+     {
+      "answer": "にかけて",
+      "why": "Without は it's a range expression. 'When it comes to (a skill)' needs にかけては.",
+      "itemId": "g-nikakete"
+     }
+    ],
+    "explanation": "Skill + にかけては + superlative (右に出る者がいない). Source: adapted from an earlier question set (vetted).",
+    "translation": "When it comes to negotiating skill, nobody in the company can match her.",
+    "distractors": [
+     "にわたって",
+     "に応じて",
+     "にかけて"
+    ],
+    "difficulty": 2
+   }
+  ]
+ },
+ {
+  "id": "g-wotooshite",
+  "category": "grammar",
+  "level": "N2",
+  "title": "を通じて / を通して",
+  "meaning": "throughout (a period); through, via (a medium/person)",
+  "formation": "N + を通じて / を通して",
+  "register": "Neutral-written",
+  "nuance": "1) For the whole period: 一年を通じて. 2) By means of: 友人を通じて知り合った.",
+  "compareWith": [
+   "g-niwatatte"
+  ],
+  "examples": [
+   {
+    "ja": "この地域は一年を通じて温暖だ。",
+    "en": "This area is mild all year round."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-wotooshite-1",
+    "sentence": "共通の友人（　　）、今の妻と知り合った。",
+    "hint": "through / via (an intermediary)",
+    "answer": "を通じて",
+    "accept": [
+     {
+      "answer": "を通して",
+      "note": "Equivalent — correct."
+     },
+     {
+      "answer": "の紹介で",
+      "note": "'Through the introduction of' — correct paraphrase."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "にわたって",
+      "why": "にわたって = spanning a range. A person isn't a range.",
+      "itemId": "g-niwatatte"
+     },
+     {
+      "answer": "にとって",
+      "why": "にとって = 'for / from the standpoint of'. It doesn't fit.",
+      "itemId": "g-nitotte"
+     }
+    ],
+    "explanation": "Medium or intermediary → を通じて / を通して.",
+    "translation": "I met my wife through a mutual friend.",
+    "distractors": [
+     "にわたって",
+     "にとって",
+     "に対して"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-niatatte",
+  "category": "grammar",
+  "level": "N2",
+  "title": "にあたって / に際して",
+  "meaning": "on the occasion of; when (undertaking something important)",
+  "formation": "Vる / N + にあたって (にあたり) ・ Vる / N + に際して (に際し)",
+  "register": "Formal (speeches, notices, business)",
+  "nuance": "Marks a significant occasion or start, often with preparations or attitudes: 開店にあたって, 出発に際して. Not used for everyday trivial actions.",
+  "compareWith": [
+   "g-nisakidatte",
+   "g-nisaishite"
+  ],
+  "comparisonNotes": "にあたって ≈ に際して. Both mean 'at the time of (an important event)'. にあたって has a slightly stronger 'facing/ready to start' feel. に先立って strictly means BEFORE the event.",
+  "examples": [
+   {
+    "ja": "新しい事業を始めるにあたって、市場調査を行った。",
+    "en": "In starting the new business, we did market research."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-niatatte-1",
+    "sentence": "海外で事業を始める（　　）、現地の規則を確認した。",
+    "hint": "on undertaking (an important step) — formal",
+    "answer": "にあたって",
+    "accept": [
+     {
+      "answer": "にあたり",
+      "note": "Formal variant — correct."
+     },
+     {
+      "answer": "に際して",
+      "note": "Near-synonym — correct."
+     },
+     {
+      "answer": "に際し",
+      "note": "Correct."
+     },
+     {
+      "answer": "に先立って",
+      "note": "'Prior to' — also logical here, since the checking happens before the start."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "にかけて",
+      "why": "Not a range.",
+      "itemId": "g-nikakete"
+     },
+     {
+      "answer": "にわたって",
+      "why": "Not a span.",
+      "itemId": "g-niwatatte"
+     }
+    ],
+    "explanation": "A significant undertaking (starting a business abroad) → にあたって / に際して. Source: adapted from an earlier question set (vetted).",
+    "translation": "On starting the business overseas, we checked the local regulations.",
+    "distractors": [
+     "にかけて",
+     "にわたって",
+     "に応じて"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-nisaishite",
+  "category": "grammar",
+  "level": "N2",
+  "title": "に際して",
+  "meaning": "on the occasion of; at the time of",
+  "formation": "Vる / N + に際して(は) / に際し / に際しての + N",
+  "register": "Formal",
+  "nuance": "Very close to にあたって. Common in notices: ご利用に際してのご注意.",
+  "compareWith": [
+   "g-niatatte",
+   "g-nisakidatte"
+  ],
+  "examples": [
+   {
+    "ja": "ご入場に際しては、チケットをご提示ください。",
+    "en": "Please show your ticket when entering."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nisaishite-1",
+    "sentence": "ご利用（　　）、以下の注意事項を必ずお読みください。",
+    "hint": "on the occasion of (formal notice) — N + ___",
+    "answer": "に際して",
+    "accept": [
+     {
+      "answer": "に際し",
+      "note": "Correct."
+     },
+     {
+      "answer": "にあたって",
+      "note": "Correct."
+     },
+     {
+      "answer": "の際は",
+      "note": "ご利用の際は — very common notice phrasing. Correct."
+     },
+     {
+      "answer": "の前に",
+      "note": "'Before use' — correct paraphrase."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "に限って",
+      "why": "に限って = 'of all times'. It doesn't fit.",
+      "itemId": "g-nikagitte"
+     }
+    ],
+    "explanation": "Formal notices: ご利用に際して / ご利用の際は.",
+    "translation": "Before using this, please be sure to read the following precautions.",
+    "distractors": [
+     "に限って",
+     "にかけて",
+     "に反して"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-nisakidatte",
+  "category": "grammar",
+  "level": "N2",
+  "title": "に先立って",
+  "meaning": "prior to; before (an event, as preparation)",
+  "formation": "N / Vる + に先立って / に先立ち / に先立つ + N",
+  "register": "Formal",
+  "nuance": "A preparatory action done BEFORE a formal event.",
+  "compareWith": [
+   "g-niatatte"
+  ],
+  "examples": [
+   {
+    "ja": "映画の公開に先立って、試写会が行われた。",
+    "en": "Prior to the film's release, a preview screening was held."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nisakidatte-1",
+    "sentence": "開館式（　　）、招待客だけに展示室を公開した。式はその翌日だった。",
+    "hint": "prior to (strictly before the event)",
+    "answer": "に先立って",
+    "accept": [
+     {
+      "answer": "に先立ち",
+      "note": "Correct."
+     },
+     {
+      "answer": "の前に",
+      "note": "Plain 'before' — correct."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "にあたって",
+      "note": "Grammatical. It means 'on the occasion of', which doesn't encode that the opening came BEFORE (式は翌日)."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "に続いて",
+      "why": "'Following' — the event came before the ceremony, not after."
+     },
+     {
+      "answer": "を皮切りに",
+      "why": "'Starting with' a series. It doesn't fit."
+     }
+    ],
+    "explanation": "The ceremony was the next day, so the opening came strictly before → に先立って. Source: adapted from an earlier question set (vetted).",
+    "translation": "Ahead of the opening ceremony, the exhibition rooms were shown to invited guests only. The ceremony was the next day.",
+    "distractors": [
+     "に続いて",
+     "を皮切りに",
+     "の最中に"
+    ],
+    "difficulty": 2
+   }
+  ]
+ },
+ {
+  "id": "g-nitsurete",
+  "category": "grammar",
+  "level": "N2",
+  "title": "につれて / にしたがって / に伴って / とともに",
+  "meaning": "as (A changes, B changes proportionally)",
+  "formation": "Vる / N + につれて ・ Vる / N + にしたがって ・ N / Vる(の) + に伴って ・ N / Vる + とともに",
+  "register": "につれて/にしたがって neutral; に伴って formal/written; とともに formal",
+  "nuance": "Proportional change: as A progresses, B changes too. Both sides express change.",
+  "constraints": "B shouldn't be a single one-off event or the speaker's intention (for につれて).",
+  "compareWith": [
+   "g-uchini"
+  ],
+  "comparisonNotes": "につれて: natural, gradual correlation. にしたがって: same, and can also mean 'following (instructions)'. に伴って: formal, often social or technical change (人口の増加に伴って). とともに: also 'together with'.",
+  "examples": [
+   {
+    "ja": "年をとるにつれて、記憶力が衰えてきた。",
+    "en": "As I've got older, my memory has declined."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nitsurete-1",
+    "sentence": "日本語が上達する（　　）、日本での生活が楽しくなってきた。",
+    "hint": "as A progresses, B changes (proportional)",
+    "answer": "につれて",
+    "accept": [
+     {
+      "answer": "にしたがって",
+      "note": "Equivalent — correct."
+     },
+     {
+      "answer": "にともなって",
+      "note": "Grammatical, a bit formal for a personal feeling."
+     },
+     {
+      "answer": "に伴って",
+      "note": "Grammatical, a bit formal."
+     },
+     {
+      "answer": "とともに",
+      "note": "Correct (formal)."
+     },
+     {
+      "answer": "につれ",
+      "note": "Correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "うちに",
+      "why": "上達するうちに is unnatural. うちに takes ongoing states (Vている) or time windows, not proportional change.",
+      "itemId": "g-uchini"
+     },
+     {
+      "answer": "とたんに",
+      "why": "とたん needs Vた and a sudden event, not gradual change.",
+      "itemId": "g-totanni"
+     }
+    ],
+    "explanation": "Both clauses are gradual changes (上達する / 楽しくなってきた) → につれて family.",
+    "translation": "As my Japanese has improved, life in Japan has become more fun.",
+    "distractors": [
+     "うちに",
+     "とたんに",
+     "次第で"
+    ],
+    "difficulty": 1
+   }
+  ]
+ }
+]

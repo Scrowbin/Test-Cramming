@@ -54,6 +54,10 @@ export function CatTag({ item }: { item: Item }) {
 
 /** Full answer explanation shown after reveal (review) and in test results. */
 export function Explanation({ q, item, g, given }: { q: Question; item: Item; g?: GradeResult; given?: string }) {
+  const shown = (a: { answer: string }) => !(g?.note && g.matched === a.answer)
+  const accept = (q.accept ?? []).filter(shown)
+  const nuance = (q.nuance ?? []).filter(shown)
+  const wrong = (q.wrong ?? []).filter(shown)
   return (
     <div class="explain">
       {g && (
@@ -74,30 +78,30 @@ export function Explanation({ q, item, g, given }: { q: Question; item: Item; g?
       </p>
       {q.translation && <p class="translation">{q.translation}</p>}
       <p>{q.explanation}</p>
-      {!!q.accept?.length && (
-        <div class="alts ok">
+      {!!accept.length && (
+        <div class="alts alt-ok">
           <h4>Also accepted</h4>
-          {q.accept.map((a) => (
+          {accept.map((a) => (
             <p>
               <Ja>{a.answer}</Ja> — {a.note}
             </p>
           ))}
         </div>
       )}
-      {!!q.nuance?.length && (
-        <div class="alts nuance">
+      {!!nuance.length && (
+        <div class="alts alt-nuance">
           <h4>Possible, but changes the meaning</h4>
-          {q.nuance.map((a) => (
+          {nuance.map((a) => (
             <p>
               <Ja>{a.answer}</Ja> — {a.note}
             </p>
           ))}
         </div>
       )}
-      {!!q.wrong?.length && (
-        <div class="alts bad">
+      {!!wrong.length && (
+        <div class="alts alt-bad">
           <h4>Why not…</h4>
-          {q.wrong.map((w) => (
+          {wrong.map((w) => (
             <p>
               <Ja>{w.answer}</Ja> — {w.why}
               {w.itemId && (

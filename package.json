@@ -8,6 +8,7 @@
     "build": "node scripts/validate-content.mjs && tsc --noEmit && vite build",
     "preview": "vite preview --host",
     "test": "vitest run",
+    "e2e": "playwright test",
     "validate-content": "node scripts/validate-content.mjs"
   },
   "dependencies": {
@@ -16,6 +17,7 @@
     "ts-fsrs": "^6.0.1"
   },
   "devDependencies": {
+    "@playwright/test": "^1.65.2",
     "@preact/preset-vite": "^2.10.6",
     "fake-indexeddb": "^6.2.8",
     "typescript": "~5.9",

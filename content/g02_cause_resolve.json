@@ -1,0 +1,1109 @@
+[
+ {
+  "id": "g-bakarini",
+  "category": "grammar",
+  "level": "N2",
+  "title": "ばかりに",
+  "meaning": "just because (of A), (something bad) happened",
+  "formation": "V/いA plain (often Vた) + ばかりに ・ なA な/である ・ N である + ばかりに ・ 〜たいばかりに = out of the desire to",
+  "register": "Neutral-written",
+  "nuance": "A (often trivial, or a regretted choice) caused an undesirable result B. Regret or blame. Exception: 〜たいばかりに = 'wanting A so much that (one went to great lengths)'.",
+  "constraints": "B is a negative result that already happened (fact). It's not for positive results.",
+  "compareWith": [
+   "g-dakeni",
+   "g-karakoso",
+   "g-amari",
+   "g-monodakara"
+  ],
+  "comparisonNotes": "ばかりに = regretted cause → bad result. だけに = 'precisely because A, B is all the more' (intensification, good or bad). からこそ = emphasizes A as the (often positive) true reason. あまり = excess of a feeling or state → result.",
+  "examples": [
+   {
+    "ja": "一言多かったばかりに、彼女を怒らせてしまった。",
+    "en": "Just because I said one word too many, I made her angry."
+   },
+   {
+    "ja": "子どもに会いたいばかりに、彼は無理をして帰国した。",
+    "en": "Desperate to see his children, he pushed himself to return home."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-bakarini-1",
+    "sentence": "安さだけで選んだ（　　）、修理代がかさんで結局高くついた。",
+    "hint": "just because (regretted cause → bad result)",
+    "answer": "ばかりに",
+    "accept": [
+     {
+      "answer": "せいで",
+      "note": "'Because of (blame)' — natural and correct."
+     },
+     {
+      "answer": "ために",
+      "note": "Neutral 'because' — correct but without the regret nuance."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "から",
+      "note": "Plain 'because' — grammatical, but it loses the regret nuance."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "だけあって",
+      "why": "だけあって = 'as you'd expect from A' (usually positive praise).",
+      "itemId": "g-dakeatte"
+     },
+     {
+      "answer": "からこそ",
+      "why": "からこそ highlights A as THE good or meaningful reason. It doesn't fit a regretted mistake.",
+      "itemId": "g-karakoso"
+     },
+     {
+      "answer": "にしては",
+      "why": "にしては = 'for (a standard), surprisingly'. That's not causal.",
+      "itemId": "g-nishiteha"
+     }
+    ],
+    "explanation": "A regretted choice (choosing only on price) led to a bad outcome → ばかりに. Source: adapted from an earlier question set (vetted).",
+    "translation": "Just because I chose it only for the low price, the repair costs piled up and it ended up costing more.",
+    "distractors": [
+     "だけあって",
+     "からこそ",
+     "にしては"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "g-bakarini-2",
+    "sentence": "パスワードを一文字間違えた（　　）、アカウントがロックされてしまった。",
+    "hint": "all because of (a small thing) → unfortunate result",
+    "answer": "ばかりに",
+    "accept": [
+     {
+      "answer": "せいで",
+      "note": "Correct: blame-cause."
+     },
+     {
+      "answer": "ために",
+      "note": "Correct, but neutral."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "ので",
+      "note": "Plain reason — grammatical, but it loses 'all because of one small slip'."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "だけに",
+      "why": "だけに = 'all the more because'. It intensifies, but 'all the more locked' is meaningless.",
+      "itemId": "g-dakeni"
+     },
+     {
+      "answer": "おかげで",
+      "why": "おかげで is for good results (or sarcasm). A lockout isn't good."
+     }
+    ],
+    "explanation": "Trivial cause (one wrong character) led to a bad result. てしまった signals regret. This is the classic ばかりに pattern.",
+    "translation": "All because I got one character of my password wrong, my account got locked.",
+    "distractors": [
+     "だけに",
+     "おかげで",
+     "からこそ"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-dakeni",
+  "category": "grammar",
+  "level": "N2",
+  "title": "だけに",
+  "meaning": "precisely because; (all the more) because",
+  "formation": "Plain form + だけに ・ なA な ・ N (である) + だけに",
+  "register": "Neutral-written",
+  "nuance": "Because of A, B is correspondingly stronger, or as expected. Often used for an intensified emotional reaction, good or bad: 期待していただけに、がっかりした.",
+  "compareWith": [
+   "g-dakeatte",
+   "g-bakarini",
+   "g-karakoso"
+  ],
+  "comparisonNotes": "だけに = A makes B all the more so (positive or negative). だけあって = A fittingly leads to a good result (praise only). ばかりに = A caused a regretted result.",
+  "examples": [
+   {
+    "ja": "期待していただけに、落選したときのショックは大きかった。",
+    "en": "Precisely because I'd had high hopes, the shock of failing was great."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-dakeni-1",
+    "sentence": "期待が大きかった（　　）、失敗が分かったときの落胆も大きかった。",
+    "hint": "all the more because (intensified reaction)",
+    "answer": "だけに",
+    "wrong": [
+     {
+      "answer": "だけあって",
+      "why": "だけあって praises a fitting good result ('as you'd expect of a pro'). It can't introduce disappointment.",
+      "itemId": "g-dakeatte"
+     },
+     {
+      "answer": "ばかりに",
+      "why": "ばかりに = A caused a bad result. But high expectations didn't cause the failure; they intensified the disappointment.",
+      "itemId": "g-bakarini"
+     },
+     {
+      "answer": "に反して",
+      "why": "に反して = 'contrary to'. It needs a noun like 予想, and it's about the result, not the reaction.",
+      "itemId": "g-nihanshite"
+     }
+    ],
+    "explanation": "The background (big expectations) makes the reaction (disappointment) proportionally bigger → だけに. Source: adapted from an earlier question set (vetted).",
+    "translation": "Precisely because expectations were so high, the disappointment on learning of the failure was all the greater.",
+    "distractors": [
+     "だけあって",
+     "ばかりに",
+     "に反して"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "g-dakeni-2",
+    "sentence": "この店は有名な（　　）、平日でも行列ができている。",
+    "hint": "precisely because (as you'd expect from that) — な-adj/N + な",
+    "answer": "だけに",
+    "accept": [
+     {
+      "answer": "だけあって",
+      "note": "Also natural: fame → fittingly crowded (implicitly praising the shop)."
+     },
+     {
+      "answer": "ので",
+      "note": "Plain 'because' — correct, but without the nuance."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ばかりに",
+      "why": "ばかりに implies a regretted bad result. A queue isn't presented as a misfortune here.",
+      "itemId": "g-bakarini"
+     },
+     {
+      "answer": "わりに",
+      "why": "わりに = 'considering A, unexpectedly B'. Fame → queue is expected, not unexpected.",
+      "itemId": "g-warini"
+     }
+    ],
+    "explanation": "A (famous) leads naturally to B (queues). だけに and だけあって both work. だけに is more neutral; だけあって slightly praises.",
+    "translation": "Precisely because this shop is famous, there's a queue even on weekdays.",
+    "distractors": [
+     "ばかりに",
+     "わりに",
+     "くせに"
+    ],
+    "difficulty": 2
+   }
+  ]
+ },
+ {
+  "id": "g-dakeatte",
+  "category": "grammar",
+  "level": "N2",
+  "title": "だけあって",
+  "meaning": "as you'd expect from…; befitting",
+  "formation": "Plain form + だけあって ・ N + だけあって ・ (だけのことはある = sentence-final)",
+  "register": "Neutral; praise / admiration",
+  "nuance": "A (status, effort, price) naturally and fittingly leads to a good result B. The speaker is impressed. Often with さすが.",
+  "compareWith": [
+   "g-dakeni",
+   "g-nishiteha",
+   "g-warini"
+  ],
+  "comparisonNotes": "だけあって = result matches expectations (positive). にしては / わりに = result does NOT match the standard you'd expect. さすが〜だけあって is a fixed combination.",
+  "examples": [
+   {
+    "ja": "さすがプロだけあって、仕事が速くて丁寧だ。",
+    "en": "As you'd expect from a pro, the work is fast and careful."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-dakeatte-1",
+    "sentence": "十年も修業した（　　）、新人とは包丁さばきが違う。さすがだ。",
+    "hint": "as you'd expect from (praise)",
+    "answer": "だけあって",
+    "accept": [
+     {
+      "answer": "だけに",
+      "note": "Also possible: 'precisely because he trained 10 years'. だけあって sounds more like praise."
+     },
+     {
+      "answer": "だけのことはあって",
+      "note": "Emphatic version — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "にしては",
+      "why": "にしては = 'for someone who…, surprisingly'. It contradicts さすが.",
+      "itemId": "g-nishiteha"
+     },
+     {
+      "answer": "ばかりに",
+      "why": "ばかりに gives a regretted cause of a bad result, but here the result is good.",
+      "itemId": "g-bakarini"
+     }
+    ],
+    "explanation": "Long training leads, as expected, to excellent knife skills. さすが confirms admiration → だけあって. Source: adapted from an earlier question set (vetted).",
+    "translation": "As you'd expect from someone who trained for ten years, his knife skills are on another level from a newcomer's. Impressive.",
+    "distractors": [
+     "にしては",
+     "ばかりに",
+     "わりに"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-karakoso",
+  "category": "grammar",
+  "level": "N2",
+  "title": "からこそ",
+  "meaning": "precisely because (and no other reason)",
+  "formation": "Plain form + からこそ ・ N/なA + だからこそ",
+  "register": "Neutral, emphatic",
+  "nuance": "Emphasizes that A is the real reason, often against expectation: 'It's BECAUSE I care that I'm strict'. Usually a positive or meaningful reason.",
+  "constraints": "Not used for a plain regretted cause. Use ばかりに or せいで for that.",
+  "compareWith": [
+   "g-bakarini",
+   "g-dakeni"
+  ],
+  "comparisonNotes": "からこそ = THE reason (emphasis). ばかりに = unlucky cause. だけに = 'all the more'.",
+  "examples": [
+   {
+    "ja": "あなたのことを思っているからこそ、厳しく言うのです。",
+    "en": "It's precisely because I care about you that I'm being strict."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-karakoso-1",
+    "sentence": "失敗を経験した（　　）、人の痛みが分かるようになった。",
+    "hint": "precisely because (emphasizing the real reason)",
+    "answer": "からこそ",
+    "nuance": [
+     {
+      "answer": "から",
+      "note": "Grammatical: plain 'because', without the emphasis."
+     },
+     {
+      "answer": "だけに",
+      "note": "Possible, but reads as 'all the more'. からこそ captures 'it's BECAUSE of failure that…' best."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ばかりに",
+      "why": "ばかりに implies a regretted bad result, but understanding others is positive.",
+      "itemId": "g-bakarini"
+     },
+     {
+      "answer": "くせに",
+      "why": "くせに = critical 'even though'. It doesn't express a reason.",
+      "itemId": "g-kuseni"
+     }
+    ],
+    "explanation": "The point is that failure (normally negative) is the real reason for growth (positive). からこそ emphasizes this.",
+    "translation": "It's precisely because I've experienced failure that I've come to understand other people's pain.",
+    "distractors": [
+     "ばかりに",
+     "くせに",
+     "ものの"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-amari",
+  "category": "grammar",
+  "level": "N2",
+  "title": "あまり（に）",
+  "meaning": "so (much) that…; out of excessive…",
+  "formation": "Nの + あまり ・ Vる/Vた + あまり ・ あまりのN + に",
+  "register": "Written-neutral",
+  "nuance": "An excessive feeling or degree of A leads to an unusual, often bad, result B. Typical nouns: 緊張, 心配, 喜び, 驚き, 悲しみ.",
+  "compareWith": [
+   "g-bakarini"
+  ],
+  "comparisonNotes": "緊張のあまり = 'from too much tension'. あまりの緊張に = 'at the overwhelming tension' (different structure). ばかりに = regretted cause, not necessarily an excess of feeling.",
+  "examples": [
+   {
+    "ja": "うれしさのあまり、泣いてしまった。",
+    "en": "I was so happy that I cried."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-amari-1",
+    "sentence": "緊張の（　　）、自分の名前さえ言えなかった。",
+    "hint": "out of excessive (feeling) — Nの + ___",
+    "answer": "あまり",
+    "accept": [
+     {
+      "answer": "あまりに",
+      "note": "緊張のあまりに — also used, slightly more emphatic."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "末に",
+      "why": "末に = 'after long effort'. Tension isn't a process.",
+      "itemId": "g-sueni"
+     },
+     {
+      "answer": "ばかりに",
+      "why": "ばかりに doesn't take Nの (緊張のばかりに ✗).",
+      "itemId": "g-bakarini"
+     }
+    ],
+    "explanation": "Feeling noun + の + あまり = too much of that feeling caused an unusual result. Source: adapted from an earlier question set (vetted).",
+    "translation": "I was so nervous I couldn't even say my own name.",
+    "distractors": [
+     "末に",
+     "ばかりに",
+     "次第"
+    ],
+    "difficulty": 1,
+    "nuance": [
+     {
+      "answer": "せいで",
+      "note": "緊張のせいで is grammatical: 'because of nerves' (blame). It doesn't carry the 'too much / excessive' meaning that あまり adds."
+     },
+     {
+      "answer": "ために",
+      "note": "緊張のために — grammatical, neutral cause."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g-monodakara",
+  "category": "grammar",
+  "level": "N2",
+  "title": "ものだから / もので",
+  "meaning": "because (excuse / personal explanation)",
+  "formation": "Plain form + ものだから ・ なA な / N な + ものだから ・ casual: もんだから / もんで",
+  "register": "Spoken; polite form ものですから",
+  "nuance": "Gives a personal reason, often as an excuse or apology ('I'm sorry, it's just that…'). It implies 'it couldn't be helped'.",
+  "constraints": "B is not a command, request or intention.",
+  "compareWith": [
+   "g-bakarini",
+   "g-kotokara"
+  ],
+  "comparisonNotes": "ものだから = excuse or explanation (spoken). ことから = factual grounds for an inference or a name (written). ばかりに = regretted cause.",
+  "examples": [
+   {
+    "ja": "道が混んでいたものですから、遅れてしまいました。",
+    "en": "The roads were busy, you see, so I ended up being late."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-monodakara-1",
+    "sentence": "欠席してすみません。子どもが急に熱を出した（　　）。",
+    "hint": "it's because (polite excuse)",
+    "answer": "ものですから",
+    "accept": [
+     {
+      "answer": "ものだから",
+      "note": "Plain form — correct but less polite after すみません."
+     },
+     {
+      "answer": "もので",
+      "note": "Correct, polite-casual."
+     },
+     {
+      "answer": "ので",
+      "note": "Neutral reason — correct, but ものですから is the typical excuse form."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ことから",
+      "why": "ことから = 'from the fact that (we infer)'. It's written and not used for apologies.",
+      "itemId": "g-kotokara"
+     },
+     {
+      "answer": "ものの",
+      "why": "ものの = 'although'. That's concession, not reason.",
+      "itemId": "g-monono"
+     },
+     {
+      "answer": "ところで",
+      "why": "ところで after Vた = 'even if'. It's not a reason.",
+      "itemId": "g-tatokorode"
+     }
+    ],
+    "explanation": "Apology + personal explanation → ものですから. Source: adapted from an earlier question set (vetted).",
+    "translation": "Sorry for being absent. My child suddenly came down with a fever.",
+    "distractors": [
+     "ことから",
+     "ものの",
+     "ところで"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-kotokara",
+  "category": "grammar",
+  "level": "N2",
+  "title": "ことから",
+  "meaning": "from the fact that; because (basis of a judgement / name origin)",
+  "formation": "Plain form + ことから ・ なA な/である ・ N である + ことから",
+  "register": "Written",
+  "nuance": "A is the factual basis for a conclusion, decision or name. 〜ことから〜と呼ばれている = named this because…",
+  "compareWith": [
+   "g-monodakara"
+  ],
+  "comparisonNotes": "ことから = objective grounds for judgment or naming (written). ものだから = personal excuse (spoken).",
+  "examples": [
+   {
+    "ja": "富士山が見えることから、この町は「富士見町」と呼ばれている。",
+    "en": "Because you can see Mt. Fuji from it, this town is called 'Fujimi-cho'."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-kotokara-1",
+    "sentence": "この異常が試験中にも繰り返された（　　）、担当者は偶然ではないと判断した。",
+    "hint": "from the fact that (grounds for a judgement, written)",
+    "answer": "ことから",
+    "accept": [
+     {
+      "answer": "ので",
+      "note": "Neutral reason — correct."
+     },
+     {
+      "answer": "ため",
+      "note": "Written reason — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ものだから",
+      "why": "ものだから is a personal excuse in speech. It doesn't fit an analyst's formal judgment.",
+      "itemId": "g-monodakara"
+     },
+     {
+      "answer": "ばかりか",
+      "why": "ばかりか = 'not only… but also'. That's addition, not grounds.",
+      "itemId": "g-bakarika"
+     }
+    ],
+    "explanation": "A repeated fact is the basis for the inference that it wasn't chance → ことから. Source: adapted from an earlier question set (vetted).",
+    "translation": "Because the anomaly recurred during testing, the person in charge concluded it wasn't a coincidence.",
+    "distractors": [
+     "ものだから",
+     "ばかりか",
+     "ことなく"
+    ],
+    "difficulty": 2
+   }
+  ]
+ },
+ {
+  "id": "g-ijouha",
+  "category": "grammar",
+  "level": "N2",
+  "title": "以上（は）",
+  "meaning": "since; now that (→ must / should / will)",
+  "formation": "V/いA plain + 以上(は) ・ N / なA + である + 以上(は)",
+  "register": "Neutral-formal",
+  "nuance": "Since A is a fact, B (duty, resolve, natural conclusion) follows. B is often べきだ, なければならない, つもりだ, or a strong judgment.",
+  "compareWith": [
+   "g-karaniha",
+   "g-ueha",
+   "g-kagiri"
+  ],
+  "comparisonNotes": "以上は ≈ からには ≈ 上は. からには is the most common in speech. 上は is the most formal. 以上 also appears in contracts and rules: 契約した以上、従う義務がある.",
+  "examples": [
+   {
+    "ja": "約束した以上は、守らなければならない。",
+    "en": "Since you promised, you have to keep it."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-ijouha-1",
+    "sentence": "引き受けた（　　）、最後まで責任を持ってやり遂げるつもりだ。",
+    "hint": "now that / since I did A → resolve (formal-neutral)",
+    "answer": "以上は",
+    "accept": [
+     {
+      "answer": "以上",
+      "note": "Without は — correct."
+     },
+     {
+      "answer": "からには",
+      "note": "Equivalent — correct."
+     },
+     {
+      "answer": "上は",
+      "note": "More formal equivalent — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ものの",
+      "why": "ものの = 'although'. That's concession, and the opposite logic.",
+      "itemId": "g-monono"
+     },
+     {
+      "answer": "とたんに",
+      "why": "とたんに = 'the moment (something happened)'. That's an event, not resolve.",
+      "itemId": "g-totanni"
+     },
+     {
+      "answer": "にすぎず",
+      "why": "にすぎない = 'merely'. It doesn't fit.",
+      "itemId": "g-nisuginai"
+     }
+    ],
+    "explanation": "A fixed fact (I accepted) leads to resolve (I'll see it through) → 以上は / からには / 上は. Source: adapted from an earlier question set (vetted).",
+    "translation": "Now that I've taken it on, I intend to see it through to the end responsibly.",
+    "distractors": [
+     "ものの",
+     "とたんに",
+     "にすぎず"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-karaniha",
+  "category": "grammar",
+  "level": "N2",
+  "title": "からには",
+  "meaning": "since; now that (→ should / will)",
+  "formation": "V/いA plain + からには ・ N / なA + である + からには",
+  "register": "Neutral, common in speech",
+  "nuance": "Since A, it's natural or necessary that B: a duty, resolve, or strong recommendation.",
+  "compareWith": [
+   "g-ijouha",
+   "g-ueha"
+  ],
+  "comparisonNotes": "からには and 以上は are almost interchangeable. からには feels more personal and spoken.",
+  "examples": [
+   {
+    "ja": "日本に来たからには、日本語を話せるようになりたい。",
+    "en": "Since I've come to Japan, I want to become able to speak Japanese."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-karaniha-1",
+    "sentence": "試合に出る（　　）、絶対に勝ちたい。",
+    "hint": "since (I'm doing A) → strong will (spoken)",
+    "answer": "からには",
+    "accept": [
+     {
+      "answer": "以上は",
+      "note": "Equivalent — correct."
+     },
+     {
+      "answer": "以上",
+      "note": "Correct."
+     },
+     {
+      "answer": "上は",
+      "note": "Formal equivalent — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "うちに",
+      "why": "うちに = 'while (still) A'. 'While I'm in the match, I want to win' doesn't express 'since'.",
+      "itemId": "g-uchini"
+     },
+     {
+      "answer": "ばかりに",
+      "why": "ばかりに needs a bad result, but 'I want to win' isn't one.",
+      "itemId": "g-bakarini"
+     }
+    ],
+    "explanation": "Since I'm participating anyway, I'm resolved to win → からには.",
+    "translation": "Since I'm going to be in the match, I definitely want to win.",
+    "distractors": [
+     "うちに",
+     "ばかりに",
+     "ものの"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-kagiri",
+  "category": "grammar",
+  "level": "N2",
+  "title": "限り / 限りでは",
+  "meaning": "限り: as long as; unless (ない限り) ・ 限りでは: as far as (I know / saw)",
+  "formation": "Vる/Vている + 限り = as long as ・ Vない + 限り = unless ・ Vた/Vる + 限りでは = as far as… (knowledge scope)",
+  "register": "Neutral-formal",
+  "nuance": "限り sets a condition boundary: as long as A holds, B; unless A, not B. 限りでは limits a statement to the speaker's knowledge or evidence (知る限りでは, 調べた限りでは).",
+  "compareWith": [
+   "g-ijouha",
+   "g-nikagitte"
+  ],
+  "comparisonNotes": "Vない限り = 'unless' (strong condition). Vた限りでは = 'based on what I've (seen/checked)'. Don't confuse these with に限る / に限って (restriction).",
+  "examples": [
+   {
+    "ja": "本人が同意しない限り、情報は公開できない。",
+    "en": "Unless the person agrees, the information can't be made public."
+   },
+   {
+    "ja": "私が知っている限りでは、彼は誠実な人だ。",
+    "en": "As far as I know, he's an honest person."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-kagiri-1",
+    "sentence": "本人の同意がない（　　）、個人情報は公開しない。",
+    "hint": "unless (absolute condition)",
+    "answer": "限り",
+    "accept": [
+     {
+      "answer": "かぎり",
+      "note": "Kana — correct."
+     },
+     {
+      "answer": "限りは",
+      "note": "Correct."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "なら",
+      "note": "'If there's no consent' — grammatical but weaker. It doesn't express an absolute condition."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "のに",
+      "why": "のに = 'even though'. That's the opposite logic.",
+      "itemId": "g-noni"
+     },
+     {
+      "answer": "だけに",
+      "why": "だけに = 'all the more because'. It doesn't fit a condition.",
+      "itemId": "g-dakeni"
+     },
+     {
+      "answer": "とはいえ",
+      "why": "とはいえ = 'although'. That's concession.",
+      "itemId": "g-toiedomo"
+     }
+    ],
+    "explanation": "Vない + 限り = 'unless A, no B'. Source: adapted from an earlier question set (vetted).",
+    "translation": "Unless the person consents, we will not disclose personal information.",
+    "distractors": [
+     "のに",
+     "だけに",
+     "とはいえ"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "g-kagiri-2",
+    "sentence": "半日しか試せなかったが、私が確認した（　　）、不具合は見つかっていない。",
+    "hint": "as far as (I checked) — limiting to my evidence",
+    "answer": "限りでは",
+    "accept": [
+     {
+      "answer": "限り",
+      "note": "Correct, slightly less explicit."
+     },
+     {
+      "answer": "かぎりでは",
+      "note": "Kana — correct."
+     },
+     {
+      "answer": "範囲では",
+      "note": "'Within the range I checked' — correct paraphrase."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "とたん",
+      "why": "とたん = 'the instant'. It doesn't express scope.",
+      "itemId": "g-totanni"
+     },
+     {
+      "answer": "以上は",
+      "why": "以上は needs a duty or resolve in B, but B is a report.",
+      "itemId": "g-ijouha"
+     },
+     {
+      "answer": "次第",
+      "why": "Vた + 次第 isn't a pattern. 次第 takes the V-stem ('as soon as').",
+      "itemId": "g-shidai"
+     }
+    ],
+    "explanation": "Vた + 限りでは = 'as far as I (checked)'. It limits a claim to the speaker's evidence. Source: adapted from an earlier question set (vetted).",
+    "translation": "I could only test it for half a day, but as far as I've checked, no bugs have been found.",
+    "distractors": [
+     "とたん",
+     "以上は",
+     "次第"
+    ],
+    "difficulty": 2
+   }
+  ]
+ },
+ {
+  "id": "g-karatoitte",
+  "category": "grammar",
+  "level": "N2",
+  "title": "からといって",
+  "meaning": "just because… (doesn't mean)",
+  "formation": "Plain form + からといって + (negative / とは限らない / わけではない)",
+  "register": "Neutral",
+  "nuance": "Rejects a hasty conclusion drawn from A. B is almost always a negative or partial denial.",
+  "compareWith": [
+   "g-wakedehanai",
+   "g-tohakagiranai",
+   "g-toiedomo"
+  ],
+  "comparisonNotes": "からといって〜わけではない / とは限らない is the set combo. とはいえ simply concedes A, then adds a reservation.",
+  "examples": [
+   {
+    "ja": "高いからといって、品質がいいとは限らない。",
+    "en": "Just because it's expensive doesn't mean the quality is good."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-karatoitte-1",
+    "sentence": "日本人だ（　　）、敬語が完璧に使えるわけではない。",
+    "hint": "just because (doesn't mean)",
+    "answer": "からといって",
+    "accept": [
+     {
+      "answer": "からって",
+      "note": "Casual contraction — correct."
+     },
+     {
+      "answer": "といっても",
+      "note": "'Even though (I say) Japanese' — close enough and natural."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "からこそ",
+      "why": "からこそ asserts A as the true reason, which contradicts わけではない.",
+      "itemId": "g-karakoso"
+     },
+     {
+      "answer": "だけあって",
+      "why": "だけあって = 'as expected' (positive). It clashes with the negation.",
+      "itemId": "g-dakeatte"
+     }
+    ],
+    "explanation": "A → hasty conclusion B is rejected with わけではない. からといって is the set pairing.",
+    "translation": "Just because someone is Japanese doesn't mean they can use honorifics perfectly.",
+    "distractors": [
+     "からこそ",
+     "だけあって",
+     "ばかりに"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-nikagitte",
+  "category": "grammar",
+  "level": "N2",
+  "title": "に限って / に限る / に限り",
+  "meaning": "に限って: (of all times) precisely when…; (with negative) X of all people wouldn't ・ に限る: is best ・ に限り: only, limited to",
+  "formation": "N + に限って ・ N/Vる/Vない + に限る ・ N + に限り",
+  "register": "Neutral",
+  "nuance": "に限って: an annoying coincidence ('of all days, today the train was late'), or a trust statement (うちの子に限ってそんなことはしない). に限る: subjective 'nothing beats…' (夏はビールに限る). に限り/に限ります: restriction (先着100名に限り).",
+  "compareWith": [
+   "g-kagiri",
+   "g-wotowazu"
+  ],
+  "comparisonNotes": "Don't confuse these with 限り (as long as / unless) or を問わず (regardless of).",
+  "examples": [
+   {
+    "ja": "傘を持っていない日に限って、雨が降る。",
+    "en": "It always rains precisely on the days I don't have an umbrella."
+   },
+   {
+    "ja": "疲れたときは、温泉に限る。",
+    "en": "When you're tired, nothing beats a hot spring."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nikagitte-1",
+    "sentence": "大事な会議がある日（　　）、電車が遅れる。普段は時間どおりなのに。",
+    "hint": "of all days / precisely on (annoying coincidence)",
+    "answer": "に限って",
+    "accept": [
+     {
+      "answer": "にかぎって",
+      "note": "Kana — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "に際して",
+      "why": "に際して = 'on the occasion of' (formal). It has no 'annoying coincidence' nuance.",
+      "itemId": "g-nisaishite"
+     },
+     {
+      "answer": "にわたって",
+      "why": "にわたって = 'spanning/over (a period)'. It doesn't fit.",
+      "itemId": "g-niwatatte"
+     },
+     {
+      "answer": "に応じて",
+      "why": "に応じて = 'according to'. It doesn't fit.",
+      "itemId": "g-nioujite"
+     }
+    ],
+    "explanation": "Annoying coincidence: precisely on the important day → に限って. Source: adapted from an earlier question set (vetted).",
+    "translation": "Of all days, the train is late on the day of an important meeting — even though it's normally on time.",
+    "distractors": [
+     "に際して",
+     "にわたって",
+     "に応じて"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "g-nikagitte-2",
+    "sentence": "この割引は、学生証を持っている方（　　）適用されます。",
+    "hint": "limited to / only (official restriction)",
+    "answer": "に限り",
+    "accept": [
+     {
+      "answer": "のみ",
+      "note": "'Only' — correct."
+     },
+     {
+      "answer": "だけ",
+      "note": "'Only' — correct, plainer."
+     },
+     {
+      "answer": "に限って",
+      "note": "Also usable for restriction, though に限り is the standard notice style."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "を問わず",
+      "why": "を問わず = 'regardless of'. That's the opposite of a restriction.",
+      "itemId": "g-wotowazu"
+     },
+     {
+      "answer": "に限らず",
+      "why": "に限らず = 'not limited to'. That's the opposite meaning."
+     }
+    ],
+    "explanation": "An official notice restricting eligibility → Nに限り.",
+    "translation": "This discount applies only to customers who have a student ID.",
+    "distractors": [
+     "を問わず",
+     "に限らず",
+     "にとって"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-wotowazu",
+  "category": "grammar",
+  "level": "N2",
+  "title": "を問わず / に限らず / はもとより",
+  "meaning": "を問わず: regardless of ・ に限らず: not only (but also) ・ はもとより: not to mention",
+  "formation": "N + を問わず (often contrasts: 男女・昼夜・年齢・経験の有無) ・ N + に限らず ・ N + はもとより (〜も)",
+  "register": "Written / formal",
+  "nuance": "を問わず: the criterion doesn't matter. に限らず: the scope extends beyond N. はもとより: N is obviously included, and so is the next item.",
+  "compareWith": [
+   "g-nikagitte"
+  ],
+  "comparisonNotes": "経験の有無を問わず = experience isn't a criterion. 若者に限らず高齢者も = not just young people. 国内はもとより海外でも = at home, of course, and also abroad.",
+  "examples": [
+   {
+    "ja": "このイベントは年齢を問わず、誰でも参加できる。",
+    "en": "Anyone can join this event, regardless of age."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-wotowazu-1",
+    "sentence": "経験の有無（　　）、応募できます。",
+    "hint": "regardless of (criterion doesn't matter)",
+    "answer": "を問わず",
+    "accept": [
+     {
+      "answer": "をとわず",
+      "note": "Kana — correct."
+     },
+     {
+      "answer": "に関係なく",
+      "note": "'Irrespective of' — correct paraphrase."
+     },
+     {
+      "answer": "にかかわらず",
+      "note": "'Regardless of' — equally correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "に限り",
+      "why": "に限り = 'limited to'. That's the opposite.",
+      "itemId": "g-nikagitte"
+     },
+     {
+      "answer": "をめぐって",
+      "why": "をめぐって = 'concerning (an issue under dispute)'. It doesn't fit.",
+      "itemId": "g-womegutte"
+     },
+     {
+      "answer": "に基づいて",
+      "why": "に基づいて = 'based on'. It's the opposite of 'regardless'.",
+      "itemId": "g-nimotozuite"
+     }
+    ],
+    "explanation": "有無 (whether you have it or not) is a classic partner of を問わず / にかかわらず. Source: adapted from an earlier question set (vetted).",
+    "translation": "You can apply regardless of whether you have experience.",
+    "distractors": [
+     "に限り",
+     "をめぐって",
+     "に基づいて"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "g-wotowazu-2",
+    "sentence": "この歌は国内（　　）、海外でも人気がある。",
+    "hint": "not to mention; of course (and also) — pairs with でも/も",
+    "answer": "はもとより",
+    "accept": [
+     {
+      "answer": "はもちろん",
+      "note": "Conversational equivalent — correct."
+     },
+     {
+      "answer": "だけでなく",
+      "note": "'Not only' — correct."
+     },
+     {
+      "answer": "に限らず",
+      "note": "'Not limited to (home)' — natural."
+     },
+     {
+      "answer": "ばかりでなく",
+      "note": "Correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "はさておき",
+      "why": "はさておき = 'setting A aside'. It excludes A instead of including it.",
+      "itemId": "g-hasateoki"
+     },
+     {
+      "answer": "を問わず",
+      "why": "国内を問わず ✗. を問わず needs a criterion with variation (国内外を問わず would be fine).",
+      "itemId": "g-wotowazu"
+     }
+    ],
+    "explanation": "A is obvious, and B is added with でも → はもとより / はもちろん.",
+    "translation": "This song is popular abroad, not to mention at home.",
+    "distractors": [
+     "はさておき",
+     "を問わず",
+     "に反して"
+    ],
+    "difficulty": 2
+   }
+  ]
+ },
+ {
+  "id": "g-hasateoki",
+  "category": "grammar",
+  "level": "N2",
+  "title": "はさておき / はともかく",
+  "meaning": "setting A aside; A aside (let's talk about B)",
+  "formation": "N + はさておき / はともかく(として)",
+  "register": "Neutral",
+  "nuance": "Puts topic A aside, for now or because it's less important, to focus on B. はともかく can also mean 'A is one thing, but B…' (A is acceptable, B is the issue).",
+  "compareWith": [
+   "g-wotowazu"
+  ],
+  "comparisonNotes": "はもとより includes A. はさておき excludes A from the current discussion.",
+  "examples": [
+   {
+    "ja": "冗談はさておき、本題に入りましょう。",
+    "en": "Joking aside, let's get to the point."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-hasateoki-1",
+    "sentence": "価格の話は（　　）、まず納期だけ先に決めませんか。",
+    "hint": "setting that aside (for now)",
+    "answer": "さておき",
+    "accept": [
+     {
+      "answer": "ともかく",
+      "note": "はともかく — correct."
+     },
+     {
+      "answer": "後にして",
+      "note": "'Leave it for later' — natural paraphrase."
+     },
+     {
+      "answer": "ともかくとして",
+      "note": "Correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "もとより",
+      "why": "はもとより = 'not to mention / of course including'. That's the opposite.",
+      "itemId": "g-wotowazu"
+     },
+     {
+      "answer": "にわたって",
+      "why": "にわたって = 'spanning'. It doesn't fit.",
+      "itemId": "g-niwatatte"
+     }
+    ],
+    "explanation": "Postpone topic A to focus on B → はさておき / はともかく. Source: adapted from an earlier question set (vetted).",
+    "translation": "Setting price aside, shall we decide the delivery date first?",
+    "distractors": [
+     "もとより",
+     "にわたって",
+     "に限り"
+    ],
+    "difficulty": 1
+   }
+  ]
+ }
+]

@@ -1,0 +1,1612 @@
+[
+ {
+  "id": "g-kaneru",
+  "category": "grammar",
+  "level": "N2",
+  "title": "かねる",
+  "meaning": "cannot (politely refuse); find it difficult to",
+  "formation": "V-stem + かねる / かねます",
+  "register": "Polite / business",
+  "nuance": "A polite refusal: 'I'm unable to (for reasons of position or principle)'. Positive in form, negative in meaning. Fixed phrases: お答えしかねます, 賛成しかねる, 見るに見かねて.",
+  "compareWith": [
+   "g-kanenai",
+   "g-uru",
+   "g-gatai",
+   "g-youganai"
+  ],
+  "comparisonNotes": "かねる = can't (polite refusal). かねない = might (a bad outcome is possible). These are the most commonly confused pair on N2. 得る = can possibly happen. がたい = hard to (emotionally or psychologically). ようがない = no means or way to.",
+  "examples": [
+   {
+    "ja": "その件については、私からはお答えしかねます。",
+    "en": "I'm afraid I'm not in a position to answer about that matter."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-kaneru-1",
+    "sentence": "申し訳ありませんが、個別の理由についてはお答えし（　　）。",
+    "hint": "I'm unable to (polite refusal; attaches to the stem)",
+    "answer": "かねます",
+    "accept": [
+     {
+      "answer": "かねる",
+      "note": "Plain form — correct but less polite."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "かねません",
+      "why": "かねません = 'might (do something bad)'. 'I might answer' is the opposite of a refusal.",
+      "itemId": "g-kanenai"
+     },
+     {
+      "answer": "がちです",
+      "why": "がち = 'tend to'. It doesn't fit.",
+      "itemId": "f-gachi"
+     },
+     {
+      "answer": "ざるを得ません",
+      "why": "お答えしざるを得ない ✗ (the form is wrong), and 'must answer' is the opposite meaning.",
+      "itemId": "g-zaruwoenai"
+     }
+    ],
+    "explanation": "Customer-facing refusal → V-stem + かねます. Source: adapted from an earlier question set (vetted).",
+    "translation": "I'm sorry, but we're unable to answer regarding individual reasons.",
+    "distractors": [
+     "かねません",
+     "がちです",
+     "得ます"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-kanenai",
+  "category": "grammar",
+  "level": "N2",
+  "title": "かねない",
+  "meaning": "might (well) — a bad outcome is possible",
+  "formation": "V-stem + かねない",
+  "register": "Neutral-written",
+  "nuance": "Warns that an undesirable result could happen. Negative in form, positive (possibility) in meaning.",
+  "constraints": "Only for undesirable outcomes. ✗合格しかねない (use 合格するかもしれない).",
+  "compareWith": [
+   "g-kaneru",
+   "g-uru",
+   "g-osoregaaru"
+  ],
+  "examples": [
+   {
+    "ja": "このままでは大事故になりかねない。",
+    "en": "At this rate, it could turn into a serious accident."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-kanenai-1",
+    "sentence": "根拠を示さないままでは、相手に誤解され（　　）。",
+    "hint": "might (risk of a bad outcome) — stem + ___",
+    "answer": "かねない",
+    "accept": [
+     {
+      "answer": "かねません",
+      "note": "Polite — correct."
+     },
+     {
+      "answer": "る恐れがある",
+      "note": "誤解されるおそれがある — correct paraphrase (needs dictionary form)."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "かねる",
+      "why": "かねる = 'unable to (politely)'. 'I can't be misunderstood' is the opposite meaning.",
+      "itemId": "g-kaneru"
+     },
+     {
+      "answer": "ざるを得ない",
+      "why": "'Have no choice but to be misunderstood' doesn't express risk.",
+      "itemId": "g-zaruwoenai"
+     },
+     {
+      "answer": "得る",
+      "why": "誤解され得る is grammatical ('can be misunderstood'), but it's neutral possibility. かねない carries the warning tone. Accepting it would blur the contrast.",
+      "itemId": "g-uru"
+     }
+    ],
+    "explanation": "A risk of a bad result → V-stem + かねない. Source: adapted from an earlier question set (vetted).",
+    "translation": "If you don't show your evidence, you may well be misunderstood.",
+    "distractors": [
+     "かねる",
+     "ざるを得ない",
+     "ようがない"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "g-kanenai-2",
+    "sentence": "あの人は短気だから、こんなことを言ったら怒り出し（　　）。",
+    "hint": "might (well) — warning",
+    "answer": "かねない",
+    "accept": [
+     {
+      "answer": "かねません",
+      "note": "Polite — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "かねる",
+      "why": "怒り出しかねる = 'can't bring myself to get angry'. That's the opposite meaning.",
+      "itemId": "g-kaneru"
+     }
+    ],
+    "explanation": "Undesirable possibility (he might get angry) → かねない.",
+    "translation": "He's short-tempered, so if you say something like that he might well blow up.",
+    "distractors": [
+     "かねる",
+     "がたい",
+     "ようがない"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-uru",
+  "category": "grammar",
+  "level": "N2",
+  "title": "得る（うる・える）/ 得ない",
+  "meaning": "can (possibly); it is possible that ・ 得ない: impossible",
+  "formation": "V-stem + 得る (うる / える) ・ V-stem + 得ない (えない only) ・ 得た/得ます read える",
+  "register": "Written / formal",
+  "nuance": "Logical possibility, not personal ability. 起こり得る = it can happen. あり得ない = impossible. 考え得る = conceivable.",
+  "constraints": "Not for ability (✗日本語を話し得る → 話せる). The dictionary form is read うる or える, but the negative and past are only えない / えた.",
+  "compareWith": [
+   "g-kanenai",
+   "g-kaneru"
+  ],
+  "examples": [
+   {
+    "ja": "地震はいつでも起こり得る。",
+    "en": "Earthquakes can happen at any time."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-uru-1",
+    "sentence": "条件によっては、同じ障害が再発し（　　）。",
+    "hint": "can possibly happen (neutral possibility, written)",
+    "answer": "得る",
+    "accept": [
+     {
+      "answer": "うる",
+      "note": "Kana — correct."
+     },
+     {
+      "answer": "える",
+      "note": "Kana reading — correct."
+     },
+     {
+      "answer": "かねない",
+      "note": "Adds a warning tone ('might well') — also natural here, since a recurring fault is undesirable."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "かねる",
+      "why": "かねる = 'can't (politely)'. That's the opposite meaning.",
+      "itemId": "g-kaneru"
+     }
+    ],
+    "explanation": "Neutral possibility statement → V-stem + 得る. Source: adapted from an earlier question set (vetted, converted from a meta-question).",
+    "translation": "Depending on the conditions, the same fault could recur.",
+    "distractors": [
+     "かねる",
+     "がたい",
+     "ようがない"
+    ],
+    "difficulty": 2
+   }
+  ]
+ },
+ {
+  "id": "g-gatai",
+  "category": "grammar",
+  "level": "N2",
+  "title": "がたい",
+  "meaning": "hard to (psychologically / emotionally); can hardly",
+  "formation": "V-stem + がたい (い-adjective)",
+  "register": "Written / formal",
+  "nuance": "The speaker can hardly bring themselves to do it: 信じがたい, 許しがたい, 理解しがたい, 忘れがたい, 想像しがたい. Not for physical difficulty.",
+  "compareWith": [
+   "g-nikui",
+   "g-kaneru"
+  ],
+  "comparisonNotes": "がたい = emotional or psychological resistance (信じがたい). にくい = generally hard, including physical (読みにくい字). ✗この字は読みがたい is odd; this is the classic test trap.",
+  "examples": [
+   {
+    "ja": "彼があんなことをするとは信じがたい。",
+    "en": "It's hard to believe he'd do something like that."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-gatai-1",
+    "sentence": "長年信頼していた友人の裏切りは、どうしても許し（　　）。",
+    "hint": "can hardly bring myself to (emotional) — stem + ___",
+    "answer": "がたい",
+    "accept": [
+     {
+      "answer": "難い",
+      "note": "Kanji — correct."
+     },
+     {
+      "answer": "がたいです",
+      "note": "Polite — correct."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "にくい",
+      "note": "許しにくい — grammatical, but sounds like a practical difficulty. がたい conveys emotional refusal better."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "かねない",
+      "why": "許しかねない = 'might forgive (bad outcome)'. Meaningless here.",
+      "itemId": "g-kanenai"
+     },
+     {
+      "answer": "ようがない",
+      "why": "許しようがない = 'no way to forgive (no means)'. Grammatical, but it means there is literally no method. The point here is emotional resistance.",
+      "itemId": "g-youganai"
+     }
+    ],
+    "explanation": "Emotional resistance (betrayal by a friend) → V-stem + がたい.",
+    "translation": "Betrayal by a friend I'd trusted for years is something I just can't forgive.",
+    "distractors": [
+     "かねない",
+     "ようがない",
+     "得る"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "g-gatai-2",
+    "sentence": "その判断には、気持ちの上でどうしても納得し（　　）点がある。",
+    "hint": "hard to accept (emotionally) — modifies 点",
+    "answer": "がたい",
+    "accept": [
+     {
+      "answer": "難い",
+      "note": "Kanji — correct."
+     },
+     {
+      "answer": "かねる",
+      "note": "納得しかねる点 — also natural: 'points I cannot accept'."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "得る",
+      "why": "納得し得る = 'acceptable'. That's the opposite meaning.",
+      "itemId": "g-uru"
+     }
+    ],
+    "explanation": "がたい attaches to the stem (納得し). Source: adapted from an earlier question set (vetted).",
+    "translation": "There are points in that decision I find hard to accept, emotionally.",
+    "distractors": [
+     "得る",
+     "かねない",
+     "がちな"
+    ],
+    "difficulty": 2
+   }
+  ]
+ },
+ {
+  "id": "g-nikui",
+  "category": "grammar",
+  "level": "N3",
+  "title": "にくい / づらい",
+  "meaning": "hard to (generally / physically)",
+  "formation": "V-stem + にくい ・ V-stem + づらい (personal discomfort)",
+  "register": "Neutral",
+  "nuance": "にくい = objectively difficult. づらい = hard because of personal discomfort or pain (言いづらい, 歩きづらい).",
+  "compareWith": [
+   "g-gatai"
+  ],
+  "examples": [
+   {
+    "ja": "この字は小さくて読みにくい。",
+    "en": "This writing is small and hard to read."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nikui-1",
+    "sentence": "このペンは細すぎて、書き（　　）。",
+    "hint": "hard to (physically, generally)",
+    "answer": "にくい",
+    "accept": [
+     {
+      "answer": "づらい",
+      "note": "Also natural: personal discomfort."
+     },
+     {
+      "answer": "にくいです",
+      "note": "Polite — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "がたい",
+      "why": "書きがたい is odd. がたい is for emotional or psychological difficulty (信じがたい), not physical difficulty.",
+      "itemId": "g-gatai"
+     }
+    ],
+    "explanation": "Physical difficulty → にくい / づらい, not がたい.",
+    "translation": "This pen is too thin, so it's hard to write with.",
+    "distractors": [
+     "がたい",
+     "かねる",
+     "得る"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-youganai",
+  "category": "grammar",
+  "level": "N2",
+  "title": "ようがない",
+  "meaning": "there's no way to; impossible to (no means)",
+  "formation": "V-stem + ようがない / ようもない",
+  "register": "Neutral",
+  "nuance": "There is literally no means or method available: 連絡しようがない, 直しようがない. Also used as a set phrase: 言いようがない (indescribable).",
+  "compareWith": [
+   "g-kaneru",
+   "g-gatai",
+   "g-zaruwoenai"
+  ],
+  "examples": [
+   {
+    "ja": "住所が分からないので、手紙の送りようがない。",
+    "en": "I don't know the address, so there's no way to send the letter."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-youganai-1",
+    "sentence": "連絡先が一つも残っていないので、こちらから本人に知らせ（　　）。",
+    "hint": "no means to (stem + ___)",
+    "answer": "ようがない",
+    "accept": [
+     {
+      "answer": "ようもない",
+      "note": "Correct (slightly emphatic)."
+     },
+     {
+      "answer": "様がない",
+      "note": "Kanji — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "かねない",
+      "why": "'Might inform (bad outcome)' doesn't fit.",
+      "itemId": "g-kanenai"
+     },
+     {
+      "answer": "ざるを得ない",
+      "why": "知らせざるを得ない = 'must inform'. That's the opposite of 'can't'.",
+      "itemId": "g-zaruwoenai"
+     },
+     {
+      "answer": "かねる",
+      "why": "知らせかねる = 'I'm unwilling/unable (polite refusal)'. The issue is no MEANS, not a refusal.",
+      "itemId": "g-kaneru"
+     }
+    ],
+    "explanation": "No contact details → no method → ようがない. Source: adapted from an earlier question set (vetted).",
+    "translation": "There's no contact information left at all, so we have no way of letting the person know.",
+    "distractors": [
+     "かねない",
+     "ざるを得ない",
+     "かねる"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-zaruwoenai",
+  "category": "grammar",
+  "level": "N2",
+  "title": "ざるを得ない",
+  "meaning": "have no choice but to; cannot help (doing, reluctantly)",
+  "formation": "Vない-stem + ざるを得ない ・ する → せざるを得ない ・ 来る → 来(こ)ざるを得ない",
+  "register": "Written-neutral",
+  "nuance": "Circumstances (usually external) force the speaker to do something they'd rather not.",
+  "commonMistakes": "✗しざるを得ない / ✗するざるを得ない → せざるを得ない.",
+  "compareWith": [
+   "g-zuniha",
+   "g-wakeniha",
+   "g-youganai"
+  ],
+  "comparisonNotes": "ざるを得ない = forced by circumstances (reluctant). ないわけにはいかない = socially obliged (duty, face). ずにはいられない = an inner impulse you can't suppress (laugh, cry, worry).",
+  "examples": [
+   {
+    "ja": "台風が来ているので、旅行は中止せざるを得ない。",
+    "en": "There's a typhoon coming, so we have no choice but to cancel the trip."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-zaruwoenai-1",
+    "sentence": "会場が使えず、ほかの選択肢もないため、日程を変更（　　）。",
+    "hint": "have no choice but to (external constraint) — する verb!",
+    "answer": "せざるを得ない",
+    "accept": [
+     {
+      "answer": "せざるをえない",
+      "note": "Kana — correct."
+     },
+     {
+      "answer": "するしかない",
+      "note": "'There's nothing for it but to' — correct, conversational."
+     },
+     {
+      "answer": "せざるを得ません",
+      "note": "Polite — correct."
+     },
+     {
+      "answer": "しなければならない",
+      "note": "'Must' — correct, without the reluctance nuance."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "しざるを得ない",
+      "why": "Form error. する becomes せ + ざる.",
+      "itemId": "g-zaruwoenai"
+     },
+     {
+      "answer": "するざるを得ない",
+      "why": "Form error. ざる attaches to the ない-stem (せ).",
+      "itemId": "g-zaruwoenai"
+     },
+     {
+      "answer": "せずにはいられない",
+      "why": "ずにはいられない = an inner urge. A schedule change forced by circumstances isn't an emotional impulse.",
+      "itemId": "g-zuniha"
+     }
+    ],
+    "explanation": "External constraint → reluctant necessity. する → せざるを得ない. Source: adapted from an earlier question set (vetted).",
+    "translation": "The venue can't be used and there are no other options, so we have no choice but to change the date.",
+    "distractors": [
+     "しざるを得ない",
+     "せずにはいられない",
+     "するわけにはいかない"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "g-zaruwoenai-2",
+    "sentence": "上司の命令なので、納得できなくても従わ（　　）。",
+    "hint": "have no choice but to (reluctant)",
+    "answer": "ざるを得ない",
+    "accept": [
+     {
+      "answer": "ざるをえない",
+      "note": "Kana — correct."
+     },
+     {
+      "answer": "ざるを得ません",
+      "note": "Polite — correct."
+     },
+     {
+      "answer": "ないわけにはいかない",
+      "note": "Also natural: social obligation."
+     },
+     {
+      "answer": "なければならない",
+      "note": "'Must' — correct, plainer."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ずにはいられない",
+      "why": "'Can't help obeying (inner impulse)' contradicts 納得できなくても.",
+      "itemId": "g-zuniha"
+     }
+    ],
+    "explanation": "Reluctant compliance → ざるを得ない.",
+    "translation": "It's an order from my boss, so I have to follow it even if I'm not convinced.",
+    "distractors": [
+     "ずにはいられない",
+     "かねない",
+     "ようがない"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-zuniha",
+  "category": "grammar",
+  "level": "N2",
+  "title": "ずにはいられない",
+  "meaning": "can't help (doing); can't stop oneself from",
+  "formation": "Vない-stem + ずにはいられない ・ する → せずにはいられない",
+  "register": "Neutral",
+  "nuance": "An inner, emotional or physical urge: 笑わずにはいられない, 言わずにはいられない.",
+  "compareWith": [
+   "g-zaruwoenai",
+   "g-tenaranai"
+  ],
+  "examples": [
+   {
+    "ja": "あの映画を見たら、泣かずにはいられない。",
+    "en": "If you watch that film, you can't help crying."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-zuniha-1",
+    "sentence": "思い出すたびにおかしくて、つい笑わ（　　）。",
+    "hint": "can't help (inner impulse)",
+    "answer": "ずにはいられない",
+    "accept": [
+     {
+      "answer": "ずにはいられません",
+      "note": "Polite — correct."
+     },
+     {
+      "answer": "ないではいられない",
+      "note": "Equivalent — correct."
+     },
+     {
+      "answer": "ずにいられない",
+      "note": "Without は — also used."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ざるを得ない",
+      "why": "ざるを得ない = forced by circumstances. Laughter is an inner impulse.",
+      "itemId": "g-zaruwoenai"
+     },
+     {
+      "answer": "ないわけにはいかない",
+      "why": "That's social obligation, not an impulse.",
+      "itemId": "g-wakeniha"
+     }
+    ],
+    "explanation": "Irresistible inner impulse (laughing) → ずにはいられない. Source: adapted from an earlier question set (vetted).",
+    "translation": "Every time I remember it, it's so funny I can't help laughing.",
+    "distractors": [
+     "ざるを得ない",
+     "ないわけにはいかない",
+     "かねない"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-tenaranai",
+  "category": "grammar",
+  "level": "N2",
+  "title": "てならない / てたまらない / てしょうがない",
+  "meaning": "extremely; can't help feeling",
+  "formation": "Vて / いAくて / なAで + ならない・たまらない・しょうがない",
+  "register": "てならない: written; てたまらない: neutral; てしょうがない: casual",
+  "nuance": "A strong, spontaneous feeling the speaker can't control. てならない is used with feeling or perception verbs (気がする, 思われる, 心配で).",
+  "compareWith": [
+   "g-zuniha"
+  ],
+  "comparisonNotes": "てならない sounds more literary and is often used with 気がしてならない and 思えてならない. てたまらない is used with desire or physical sensations (暑くてたまらない).",
+  "examples": [
+   {
+    "ja": "試験の結果が気になってならない。",
+    "en": "I can't stop worrying about the exam results."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-tenaranai-1",
+    "sentence": "息子の帰りが遅く、親としては心配で（　　）。",
+    "hint": "extremely (uncontrollable feeling) — written-ish",
+    "answer": "ならない",
+    "accept": [
+     {
+      "answer": "たまらない",
+      "note": "心配でたまらない — correct."
+     },
+     {
+      "answer": "しょうがない",
+      "note": "Casual — correct."
+     },
+     {
+      "answer": "しかたがない",
+      "note": "Correct."
+     },
+     {
+      "answer": "なりません",
+      "note": "Polite — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ならでは",
+      "why": "ならでは = 'unique to'. It doesn't fit."
+     }
+    ],
+    "explanation": "Feeling + で + ならない = can't help feeling. Source: adapted from an earlier question set (vetted).",
+    "translation": "My son is late coming home, and as a parent I can't help being terribly worried.",
+    "distractors": [
+     "ならでは",
+     "ばかりか",
+     "どころか"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-tohakagiranai",
+  "category": "grammar",
+  "level": "N2",
+  "title": "とは限らない",
+  "meaning": "not necessarily; not always",
+  "formation": "Plain form + とは限らない ・ often with 必ずしも / いつも / 誰でも",
+  "register": "Neutral",
+  "nuance": "Denies that something is always or necessarily true. There are exceptions.",
+  "compareWith": [
+   "g-naitomokagiranai",
+   "g-wakedehanai",
+   "g-nichigainai"
+  ],
+  "examples": [
+   {
+    "ja": "値段が高いものが必ずしもいいとは限らない。",
+    "en": "Expensive things aren't necessarily good."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-tohakagiranai-1",
+    "sentence": "有名な大学を出たからといって、必ずしも仕事ができる（　　）。",
+    "hint": "not necessarily (with 必ずしも)",
+    "answer": "とは限らない",
+    "accept": [
+     {
+      "answer": "わけではない",
+      "note": "Equivalent — correct."
+     },
+     {
+      "answer": "とは言えない",
+      "note": "Correct."
+     },
+     {
+      "answer": "とはかぎらない",
+      "note": "Kana — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "に違いない",
+      "why": "'Must be good at work' contradicts 必ずしも and からといって.",
+      "itemId": "g-nichigainai"
+     },
+     {
+      "answer": "わけがない",
+      "why": "'There's no way they can work' is too strong and illogical.",
+      "itemId": "g-wakeganai"
+     }
+    ],
+    "explanation": "必ずしも + partial negation → とは限らない.",
+    "translation": "Just because someone graduated from a famous university doesn't necessarily mean they're good at their job.",
+    "distractors": [
+     "に違いない",
+     "わけがない",
+     "に決まっている"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-naitomokagiranai",
+  "category": "grammar",
+  "level": "N2",
+  "title": "ないとも限らない",
+  "meaning": "it's not impossible that…; (something) might happen",
+  "formation": "Vない + とも限らない",
+  "register": "Neutral",
+  "nuance": "A double negative: 'you can't say it won't happen', so take precautions. Usually followed by 念のため or 用心する.",
+  "compareWith": [
+   "g-tohakagiranai",
+   "g-kanenai"
+  ],
+  "examples": [
+   {
+    "ja": "事故が起きないとも限らないから、保険に入っておこう。",
+    "en": "An accident could happen, so let's get insurance."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-naitomokagiranai-1",
+    "sentence": "雨が降らない（　　）。念のため屋内の会場も押さえておこう。",
+    "hint": "can't rule out (the opposite) — precaution",
+    "answer": "とも限らない",
+    "accept": [
+     {
+      "answer": "ともかぎらない",
+      "note": "Kana — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "わけがない",
+      "why": "降らないわけがない = 'it will certainly rain'. That's too strong, and it doesn't fit 念のため.",
+      "itemId": "g-wakeganai"
+     },
+     {
+      "answer": "ことになっている",
+      "why": "'It's scheduled not to rain' is nonsense.",
+      "itemId": "g-kotoninaru"
+     }
+    ],
+    "explanation": "The opposite possibility can't be ruled out, so take precautions → Vないとも限らない. Source: adapted from an earlier question set (vetted).",
+    "translation": "We can't be sure it won't rain. Let's book an indoor venue too, just in case.",
+    "distractors": [
+     "わけがない",
+     "ことになっている",
+     "に違いない"
+    ],
+    "difficulty": 2
+   }
+  ]
+ },
+ {
+  "id": "g-nichigainai",
+  "category": "grammar",
+  "level": "N3",
+  "title": "に違いない / に決まっている",
+  "meaning": "must be; surely (strong conviction)",
+  "formation": "Plain form + に違いない ・ N / なA + に違いない (no だ) ・ に決まっている (more subjective, spoken)",
+  "register": "に違いない: written-neutral; に決まっている: spoken, assertive",
+  "nuance": "The speaker is convinced (often by intuition or evidence). に決まっている is even more assertive and subjective.",
+  "compareWith": [
+   "g-hazuda",
+   "g-tohakagiranai"
+  ],
+  "examples": [
+   {
+    "ja": "部屋の電気がついている。彼は家にいるに違いない。",
+    "en": "The light's on. He must be home."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nichigainai-1",
+    "sentence": "あんなに練習したのだから、彼女は合格する（　　）。",
+    "hint": "must surely (strong conviction)",
+    "answer": "に違いない",
+    "accept": [
+     {
+      "answer": "に決まっている",
+      "note": "More assertive, spoken — correct."
+     },
+     {
+      "answer": "はずだ",
+      "note": "Expectation from reasoning — correct."
+     },
+     {
+      "answer": "にちがいない",
+      "note": "Kana — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "とは限らない",
+      "why": "'Won't necessarily pass' contradicts あんなに練習したのだから.",
+      "itemId": "g-tohakagiranai"
+     },
+     {
+      "answer": "わけにはいかない",
+      "why": "'Can't (for social reasons) pass' doesn't fit.",
+      "itemId": "g-wakeniha"
+     }
+    ],
+    "explanation": "Evidence (so much practice) → conviction → に違いない.",
+    "translation": "She practised so hard — she's sure to pass.",
+    "distractors": [
+     "とは限らない",
+     "わけにはいかない",
+     "かねない"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-nisuginai",
+  "category": "grammar",
+  "level": "N2",
+  "title": "にすぎない",
+  "meaning": "merely; nothing more than; just",
+  "formation": "N / plain form + にすぎない",
+  "register": "Written-neutral",
+  "nuance": "Downplays: 'it's only X (not more important)'. Often with ただ or 単なる.",
+  "compareWith": [
+   "g-nihokanaranai",
+   "g-nikoshitakotohanai"
+  ],
+  "comparisonNotes": "にすぎない = only, merely (minimizes). にほかならない = is nothing other than, precisely (asserts strongly). Both are 'nothing but…' in English. Opposite directions!",
+  "examples": [
+   {
+    "ja": "それは単なるうわさにすぎない。",
+    "en": "That's nothing more than a rumour."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nisuginai-1",
+    "sentence": "これは試験用の数字（　　）。実際の売上を示すものではない。",
+    "hint": "merely; nothing more than (downplaying)",
+    "answer": "にすぎない",
+    "accept": [
+     {
+      "answer": "にすぎません",
+      "note": "Polite — correct."
+     },
+     {
+      "answer": "でしかない",
+      "note": "'Is nothing but' — correct."
+     },
+     {
+      "answer": "に過ぎない",
+      "note": "Kanji — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "にほかならない",
+      "why": "にほかならない = 'is precisely/nothing other than'. It asserts importance, which is the opposite direction.",
+      "itemId": "g-nihokanaranai"
+     },
+     {
+      "answer": "に違いない",
+      "why": "'Must be test numbers' is conviction, not downplaying.",
+      "itemId": "g-nichigainai"
+     },
+     {
+      "answer": "に越したことはない",
+      "why": "'It's best if…' doesn't fit.",
+      "itemId": "g-nikoshitakotohanai"
+     }
+    ],
+    "explanation": "The second sentence downplays the figures' significance → にすぎない. Source: adapted from an earlier question set (vetted).",
+    "translation": "These are merely test figures. They don't represent actual sales.",
+    "distractors": [
+     "にほかならない",
+     "に違いない",
+     "に越したことはない"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-nihokanaranai",
+  "category": "grammar",
+  "level": "N2",
+  "title": "にほかならない",
+  "meaning": "is nothing other than; is precisely",
+  "formation": "N / plain form (から / ため) + にほかならない",
+  "register": "Written, assertive",
+  "nuance": "Emphatically identifies the cause or essence: 成功は努力の結果にほかならない. Often in 〜のは〜からにほかならない.",
+  "compareWith": [
+   "g-nisuginai"
+  ],
+  "examples": [
+   {
+    "ja": "彼が成功したのは、努力を続けたからにほかならない。",
+    "en": "His success is due to nothing other than his continued effort."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nihokanaranai-1",
+    "sentence": "この町が復興できたのは、住民一人一人の努力の結果（　　）。",
+    "hint": "is precisely / nothing other than (emphatic identification)",
+    "answer": "にほかならない",
+    "accept": [
+     {
+      "answer": "に他ならない",
+      "note": "Kanji — correct."
+     },
+     {
+      "answer": "にほかなりません",
+      "note": "Polite — correct."
+     },
+     {
+      "answer": "だ",
+      "note": "Plain copula — grammatical, without emphasis."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "にすぎない",
+      "why": "にすぎない = 'merely'. That belittles the residents' effort, which is the opposite intent.",
+      "itemId": "g-nisuginai"
+     }
+    ],
+    "explanation": "Emphatic identification of the cause → にほかならない.",
+    "translation": "That this town was able to recover is nothing other than the result of each resident's efforts.",
+    "distractors": [
+     "にすぎない",
+     "に越したことはない",
+     "とは限らない"
+    ],
+    "difficulty": 2
+   }
+  ]
+ },
+ {
+  "id": "g-nikoshitakotohanai",
+  "category": "grammar",
+  "level": "N2",
+  "title": "に越したことはない",
+  "meaning": "it's best (if possible) to; nothing is better than",
+  "formation": "Vる / Vない / いA / なA / N + に越したことはない",
+  "register": "Neutral",
+  "nuance": "'All else being equal, X is preferable', but not essential. Often followed by が.",
+  "compareWith": [
+   "g-nisuginai"
+  ],
+  "examples": [
+   {
+    "ja": "用心するに越したことはない。",
+    "en": "It's always best to be careful."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nikoshitakotohanai-1",
+    "sentence": "長い移動に備えるなら、荷物は軽い（　　）。",
+    "hint": "it's best (all else being equal)",
+    "answer": "に越したことはない",
+    "accept": [
+     {
+      "answer": "にこしたことはない",
+      "note": "Kana — correct."
+     },
+     {
+      "answer": "ほうがいい",
+      "note": "'It's better' — correct."
+     },
+     {
+      "answer": "に越したことはありません",
+      "note": "Polite — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "わけにはいかない",
+      "why": "'Can't (be) light' doesn't fit.",
+      "itemId": "g-wakeniha"
+     },
+     {
+      "answer": "にほかならない",
+      "why": "'Is precisely light' doesn't fit.",
+      "itemId": "g-nihokanaranai"
+     }
+    ],
+    "explanation": "A preference, not a requirement → に越したことはない. Source: adapted from an earlier question set (vetted).",
+    "translation": "If you're preparing for a long journey, the lighter your luggage the better.",
+    "distractors": [
+     "わけにはいかない",
+     "にほかならない",
+     "どころではない"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-dokoroka",
+  "category": "grammar",
+  "level": "N2",
+  "title": "どころか",
+  "meaning": "far from (A), (actually the opposite / even more)",
+  "formation": "Plain form / N / なA + どころか",
+  "register": "Neutral",
+  "nuance": "Rejects A strongly and states B, which is the opposite or a more extreme case: 休むどころか、仕事が増えた.",
+  "compareWith": [
+   "g-dokorodehanai",
+   "g-bakarika"
+  ],
+  "comparisonNotes": "どころか = reverses or escalates expectation. どころではない = no room or situation for doing A at all. ばかりか = not only A but also B (same direction, addition).",
+  "examples": [
+   {
+    "ja": "雨はやむどころか、ますます激しくなってきた。",
+    "en": "Far from stopping, the rain got even heavier."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-dokoroka-1",
+    "sentence": "休める（　　）、仕事が増えて昼食も取れなかった。",
+    "hint": "far from (A) — the opposite happened",
+    "answer": "どころか",
+    "wrong": [
+     {
+      "answer": "どころではない",
+      "why": "どころではない ends a sentence or clause ('no time for A'). It can't connect to a following clause like this.",
+      "itemId": "g-dokorodehanai"
+     },
+     {
+      "answer": "ばかりか",
+      "why": "ばかりか = 'not only A but also B' (both true). But here the speaker couldn't rest at all.",
+      "itemId": "g-bakarika"
+     },
+     {
+      "answer": "上で",
+      "why": "Not a sequence.",
+      "itemId": "g-uede"
+     }
+    ],
+    "explanation": "Expectation (rest) is reversed (more work, no lunch) → どころか. Source: adapted from an earlier question set (vetted).",
+    "translation": "Far from getting a break, I got more work and couldn't even have lunch.",
+    "distractors": [
+     "ばかりか",
+     "上で",
+     "次第で"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-dokorodehanai",
+  "category": "grammar",
+  "level": "N2",
+  "title": "どころではない",
+  "meaning": "it's no time for; not in a position to (do A)",
+  "formation": "Vる / N + どころではない / どころじゃない",
+  "register": "Neutral",
+  "nuance": "The situation makes doing A impossible or unthinkable: 忙しくて旅行どころではない.",
+  "compareWith": [
+   "g-dokoroka"
+  ],
+  "examples": [
+   {
+    "ja": "明日試験なので、遊ぶどころではない。",
+    "en": "I have an exam tomorrow, so this is no time for fun."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-dokorodehanai-1",
+    "sentence": "締切が一時間後だ。映画を見る（　　）。まず報告書を出そう。",
+    "hint": "it's no time for (A) — sentence-final",
+    "answer": "どころではない",
+    "accept": [
+     {
+      "answer": "どころじゃない",
+      "note": "Casual — correct."
+     },
+     {
+      "answer": "場合ではない",
+      "note": "見ている場合ではない is more usual, but 見る場合ではない is understandable."
+     },
+     {
+      "answer": "どころではありません",
+      "note": "Polite — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "どころか",
+      "why": "どころか needs a following clause. It can't end the sentence.",
+      "itemId": "g-dokoroka"
+     },
+     {
+      "answer": "わけではない",
+      "why": "'It's not that I'll watch a movie' corrects an assumption. It doesn't express 'no room for it'.",
+      "itemId": "g-wakedehanai"
+     },
+     {
+      "answer": "にすぎない",
+      "why": "'Is merely watching a film' doesn't fit.",
+      "itemId": "g-nisuginai"
+     }
+    ],
+    "explanation": "The circumstances (a deadline) leave no room for A → どころではない. Source: adapted from an earlier question set (vetted).",
+    "translation": "The deadline's in an hour. This is no time for watching a film. Let's submit the report first.",
+    "distractors": [
+     "どころか",
+     "わけではない",
+     "にすぎない"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-bakarika",
+  "category": "grammar",
+  "level": "N2",
+  "title": "ばかりか / ばかりでなく",
+  "meaning": "not only (A) but also (B, even more)",
+  "formation": "Plain form / N + ばかりか(〜も/まで/さえ)",
+  "register": "Written-neutral",
+  "nuance": "Adds B to A in the same direction, often escalating to something surprising.",
+  "constraints": "B is not a command, request or intention (use だけでなく for those).",
+  "compareWith": [
+   "g-ueni",
+   "g-dokoroka"
+  ],
+  "examples": [
+   {
+    "ja": "彼は英語ばかりか、フランス語まで話せる。",
+    "en": "He speaks not only English but even French."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-bakarika-1",
+    "sentence": "地元の人にとって、この橋は移動手段である（　　）、町の歴史を伝える象徴でもある。",
+    "hint": "not only (A) but also (B) — pairs with でもある",
+    "answer": "ばかりか",
+    "accept": [
+     {
+      "answer": "ばかりでなく",
+      "note": "Correct."
+     },
+     {
+      "answer": "だけでなく",
+      "note": "Correct."
+     },
+     {
+      "answer": "上に",
+      "note": "Correct (addition)."
+     },
+     {
+      "answer": "のみならず",
+      "note": "Formal 'not only' — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "限り",
+      "why": "'As long as it's a means of transport' doesn't fit.",
+      "itemId": "g-kagiri"
+     },
+     {
+      "answer": "ものの",
+      "why": "'Although it's a means of transport' gives concession, not addition. It contradicts でもある.",
+      "itemId": "g-monono"
+     }
+    ],
+    "explanation": "A + (also) B with でもある → addition. Source: adapted from an earlier question set (vetted).",
+    "translation": "For locals, this bridge is not only a way to get around but also a symbol of the town's history.",
+    "distractors": [
+     "限り",
+     "ものの",
+     "どころではなく"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-nishiteha",
+  "category": "grammar",
+  "level": "N2",
+  "title": "にしては",
+  "meaning": "for (a N / given that); considering",
+  "formation": "N / plain form + にしては",
+  "register": "Neutral",
+  "nuance": "The result deviates from what's normal for the category or standard A: 初心者にしては上手だ. The speaker often evaluates, positively or negatively.",
+  "compareWith": [
+   "g-warini",
+   "g-dakeatte"
+  ],
+  "comparisonNotes": "にしては: A is a specific fact or category ('for a beginner'). わりに: A is a degree on a scale ('for the price, considering its age'). Often interchangeable. Rule of thumb: Nにしては for identities, Nのわりに for degree nouns (年齢・値段).",
+  "examples": [
+   {
+    "ja": "初めて作ったにしては、よくできている。",
+    "en": "For a first attempt, it's well made."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nishiteha-1",
+    "sentence": "日本に来て三か月（　　）、彼の日本語はとても自然だ。",
+    "hint": "for (someone who's only…) — surprising vs. the standard",
+    "answer": "にしては",
+    "accept": [
+     {
+      "answer": "のわりには",
+      "note": "Correct."
+     },
+     {
+      "answer": "のわりに",
+      "note": "Correct."
+     },
+     {
+      "answer": "なのに",
+      "note": "Grammatical: 'even though it's only 3 months' — close enough."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "だけあって",
+      "why": "だけあって = 'as expected'. Three months doesn't lead you to expect natural Japanese.",
+      "itemId": "g-dakeatte"
+     },
+     {
+      "answer": "からには",
+      "why": "'Since it's three months, …' needs resolve. It doesn't fit.",
+      "itemId": "g-karaniha"
+     }
+    ],
+    "explanation": "The result exceeds the standard for 'three months in Japan' → にしては.",
+    "translation": "For someone who's only been in Japan three months, his Japanese is very natural.",
+    "distractors": [
+     "だけあって",
+     "からには",
+     "ばかりに"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-warini",
+  "category": "grammar",
+  "level": "N2",
+  "title": "わりに（は）",
+  "meaning": "considering; for (relative to a degree)",
+  "formation": "Plain form / なA な / N の + わりに(は)",
+  "register": "Neutral, conversational",
+  "nuance": "B isn't in line with the degree of A: 値段のわりに量が多い. Also used as an adverb: わりに簡単だった = relatively easy.",
+  "compareWith": [
+   "g-nishiteha"
+  ],
+  "examples": [
+   {
+    "ja": "この店は値段のわりにおいしい。",
+    "en": "This restaurant is tasty considering the price."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-warini-1",
+    "sentence": "この機種は値段が高い（　　）、前の機種より性能が低い。",
+    "hint": "considering (the degree of A) — mismatch",
+    "answer": "わりに",
+    "accept": [
+     {
+      "answer": "わりには",
+      "note": "Correct."
+     },
+     {
+      "answer": "割に",
+      "note": "Kanji — correct."
+     },
+     {
+      "answer": "のに",
+      "note": "'Even though it's expensive' — natural."
+     },
+     {
+      "answer": "にもかかわらず",
+      "note": "Correct, formal."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "にしては",
+      "note": "高いにしては is possible, but にしては prefers category nouns (子どもにしては). わりに suits a degree (高い)."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "だけあって",
+      "why": "'As expected from expensive, low performance' is contradictory.",
+      "itemId": "g-dakeatte"
+     },
+     {
+      "answer": "次第で",
+      "why": "'Depending on…' doesn't fit.",
+      "itemId": "g-shidai"
+     }
+    ],
+    "explanation": "A degree (高い) is mismatched with the result (low performance) → わりに. Source: adapted from an earlier question set (vetted).",
+    "translation": "Considering how expensive this model is, its performance is lower than the previous one.",
+    "distractors": [
+     "だけあって",
+     "次第で",
+     "に沿って"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-tatokorode",
+  "category": "grammar",
+  "level": "N2",
+  "title": "たところで",
+  "meaning": "even if (you do A), (it's useless / B won't happen)",
+  "formation": "Vた + ところで + (negative / pointless result)",
+  "register": "Neutral",
+  "nuance": "A hypothetical: doing A won't help. Often with いくら / どんなに.",
+  "compareWith": [
+   "g-monaraba",
+   "g-totanni"
+  ],
+  "comparisonNotes": "Vたところで = 'even if' (futile). Vたところ = 'when I did A, (I found)'. Vたとたん = 'the moment I did A'.",
+  "examples": [
+   {
+    "ja": "今から急いだところで、間に合わないだろう。",
+    "en": "Even if we hurry now, we probably won't make it."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-tatokorode-1",
+    "sentence": "今から急いだ（　　）、最終便には間に合わない。駅まで一時間かかる。",
+    "hint": "even if (it's no use)",
+    "answer": "ところで",
+    "accept": [
+     {
+      "answer": "としても",
+      "note": "急いだとしても — correct."
+     },
+     {
+      "answer": "って",
+      "note": "Casual 急いだって — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "とたんに",
+      "why": "'The moment I hurried' describes an actual event, not a futile hypothesis.",
+      "itemId": "g-totanni"
+     },
+     {
+      "answer": "上で",
+      "why": "'After hurrying (as a step)' doesn't fit.",
+      "itemId": "g-uede"
+     },
+     {
+      "answer": "ところを",
+      "why": "ところを is used in formulae (お忙しいところを) or for being caught in the act. It doesn't fit.",
+      "itemId": "g-tokorowo"
+     }
+    ],
+    "explanation": "A futile hypothetical → Vたところで. Source: adapted from an earlier question set (vetted).",
+    "translation": "Even if we hurry now, we won't make the last flight. It's an hour to the station.",
+    "distractors": [
+     "とたんに",
+     "上で",
+     "ところを"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-monaraba",
+  "category": "grammar",
+  "level": "N2",
+  "title": "ものなら",
+  "meaning": "potential + ものなら: if (only) it were possible ・ volitional + ものなら: if you dare to (bad result follows)",
+  "formation": "V potential + ものなら ・ V volitional (〜よう) + ものなら",
+  "register": "Neutral",
+  "nuance": "1) A wish that is hard to realise: できるものならやり直したい. 2) A warning: 'if you dare do A, B (bad) will happen': 遅刻しようものなら、先生に怒られる.",
+  "compareWith": [
+   "g-tatokorode"
+  ],
+  "examples": [
+   {
+    "ja": "戻れるものなら、学生時代に戻りたい。",
+    "en": "If only I could, I'd go back to my student days."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-monaraba-1",
+    "sentence": "やり直せる（　　）、最初からやり直したい。",
+    "hint": "if only it were possible (wish) — after a potential verb",
+    "answer": "ものなら",
+    "accept": [
+     {
+      "answer": "もんなら",
+      "note": "Casual — correct."
+     },
+     {
+      "answer": "なら",
+      "note": "Plain 'if' — correct, without the 'unlikely' nuance."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "どころか",
+      "why": "'Far from being able to redo' doesn't fit.",
+      "itemId": "g-dokoroka"
+     },
+     {
+      "answer": "ばかりに",
+      "why": "This isn't about a cause.",
+      "itemId": "g-bakarini"
+     }
+    ],
+    "explanation": "Potential form + ものなら + wish (〜たい). Source: adapted from an earlier question set (vetted).",
+    "translation": "If only I could start over, I'd do it all again from the beginning.",
+    "distractors": [
+     "どころか",
+     "ばかりに",
+     "あげく"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "g-monaraba-2",
+    "sentence": "あの先生の授業で居眠りでもしよう（　　）、すぐに廊下に立たされる。",
+    "hint": "if you dare (volitional + ___) → bad result",
+    "answer": "ものなら",
+    "accept": [
+     {
+      "answer": "もんなら",
+      "note": "Casual — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "としても",
+      "why": "しようとしても = 'even if I try to'. That changes the meaning.",
+      "itemId": "g-tatokorode"
+     }
+    ],
+    "explanation": "Volitional + ものなら = 'if you were to dare…' → a bad consequence follows.",
+    "translation": "If you so much as doze off in that teacher's class, you'll be sent to stand in the hallway right away.",
+    "distractors": [
+     "ところで",
+     "からには",
+     "ばかりか"
+    ],
+    "difficulty": 2
+   }
+  ]
+ },
+ {
+  "id": "g-tokorowo",
+  "category": "grammar",
+  "level": "N2",
+  "title": "ところを",
+  "meaning": "at a time when (you are…) — polite formula; caught in the act",
+  "formation": "V / いA / Nの + ところを",
+  "register": "Polite formulae; narrative",
+  "nuance": "1) Polite acknowledgment of the listener's situation: お忙しいところを, お休みのところを (申し訳ありません/ありがとうございます). 2) Caught or interrupted while doing: 寝ているところを起こされた.",
+  "compareWith": [
+   "g-tatokorode"
+  ],
+  "examples": [
+   {
+    "ja": "お休みのところを、お邪魔してすみません。",
+    "en": "Sorry to disturb you while you're resting."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-tokorowo-1",
+    "sentence": "本日はお忙しい（　　）、お越しいただきありがとうございます。",
+    "hint": "polite formula: (even though you are) busy…",
+    "answer": "ところを",
+    "accept": [
+     {
+      "answer": "中",
+      "note": "お忙しい中 — very common, correct."
+     },
+     {
+      "answer": "ところ",
+      "note": "Without を — also used."
+     },
+     {
+      "answer": "なか",
+      "note": "お忙しいなか — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ところで",
+      "why": "ところで = 'by the way', or 'even if' after Vた. It doesn't fit.",
+      "itemId": "g-tatokorode"
+     },
+     {
+      "answer": "どころか",
+      "why": "'Far from busy' doesn't fit.",
+      "itemId": "g-dokoroka"
+     }
+    ],
+    "explanation": "Fixed polite phrase: お忙しいところ(を)ありがとうございます. Source: adapted from an earlier question set (vetted).",
+    "translation": "Thank you for coming today despite your busy schedule.",
+    "distractors": [
+     "ところで",
+     "どころか",
+     "ところだったが"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-osoregaaru",
+  "category": "grammar",
+  "level": "N2",
+  "title": "おそれがある",
+  "meaning": "there is a risk/fear that",
+  "formation": "Vる / Nの + おそれがある",
+  "register": "Formal; news, warnings",
+  "nuance": "An objective warning about a possible bad outcome. Typical in weather and news: 津波のおそれがある.",
+  "compareWith": [
+   "g-kanenai"
+  ],
+  "comparisonNotes": "おそれがある = official, objective. かねない = speaker's judgment of risk.",
+  "examples": [
+   {
+    "ja": "明日は大雨になるおそれがあります。",
+    "en": "There's a risk of heavy rain tomorrow."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-osoregaaru-1",
+    "sentence": "この地域では、今夜から土砂災害が発生する（　　）があります。",
+    "hint": "there is a risk (news/weather warning)",
+    "answer": "おそれ",
+    "accept": [
+     {
+      "answer": "恐れ",
+      "note": "Kanji — correct."
+     },
+     {
+      "answer": "可能性",
+      "note": "'Possibility' — correct, neutral."
+     },
+     {
+      "answer": "危険性",
+      "note": "'Danger' — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "かねない",
+      "why": "かねない attaches to the V-stem and isn't followed by があります.",
+      "itemId": "g-kanenai"
+     }
+    ],
+    "explanation": "Formal warning: Vる + おそれがある.",
+    "translation": "In this area there is a risk of landslides from tonight.",
+    "distractors": [
+     "わけ",
+     "はず",
+     "もの"
+    ],
+    "difficulty": 1
+   }
+  ]
+ }
+]

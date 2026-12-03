@@ -1,0 +1,1350 @@
+[
+ {
+  "id": "g-nimokakawarazu",
+  "category": "grammar",
+  "level": "N2",
+  "title": "にもかかわらず",
+  "meaning": "despite; even though",
+  "formation": "V/いA plain + にもかかわらず ・ N / なA (である) + にもかかわらず ・ sentence-initial: それにもかかわらず",
+  "register": "Formal; news, reports, writing, formal speech",
+  "nuance": "States objectively that B happened even though A would lead you to expect otherwise. Little personal emotion.",
+  "constraints": "B is a fact, not a command, request or intention.",
+  "commonMistakes": "Using it in casual complaints, where のに is the natural choice. Also using it with a command in B.",
+  "compareWith": [
+   "g-noni",
+   "g-monono",
+   "g-kuseni",
+   "g-tsutsumo"
+  ],
+  "comparisonNotes": "にもかかわらず = neutral, formal 'despite'. のに = the same logic in conversation, but it carries the speaker's surprise, regret or dissatisfaction. ものの = 'A is true, but…': B falls short of what A suggests. くせに = criticism of a person (spoken, contemptuous). つつも = V-stem, same subject, 'while knowing/feeling A, still B'.",
+  "examples": [
+   {
+    "ja": "悪天候にもかかわらず、多くの観客が集まった。",
+    "en": "Despite the bad weather, many spectators gathered."
+   },
+   {
+    "ja": "注意したにもかかわらず、同じミスが繰り返された。",
+    "en": "Despite the warning, the same mistake was repeated."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nimokakawarazu-1",
+    "sentence": "大雨警報が出ていた（　　）、試合は予定どおり行われた。",
+    "hint": "despite — neutral news-report style",
+    "answer": "にもかかわらず",
+    "accept": [
+     {
+      "answer": "ものの",
+      "note": "Grammatical and also written style: 'although a warning had been issued…'. にもかかわらず is the most typical choice for a neutral report."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "のに",
+      "note": "Grammatical, but conversational, and it adds the speaker's surprise or dissatisfaction ('even though there was a warning!'). That doesn't fit a neutral report."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "くせに",
+      "why": "くせに criticizes a person's behavior. A match being held is not a person you can blame.",
+      "itemId": "g-kuseni"
+     },
+     {
+      "answer": "つつも",
+      "why": "つつも attaches to a V-stem (出つつも) and needs one subject acting knowingly. That is not the case here.",
+      "itemId": "g-tsutsumo"
+     }
+    ],
+    "explanation": "Objective report: A (warning issued) would lead you to expect cancellation, but B (it was held) happened. Formal, emotionally neutral 'despite' → にもかかわらず.",
+    "translation": "Despite the heavy-rain warning, the match was held as scheduled.",
+    "distractors": [
+     "くせに",
+     "どころか",
+     "ばかりに"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "g-nimokakawarazu-2",
+    "sentence": "彼は日本に10年間住んでいる（　　）、漢字をほとんど読めない。",
+    "hint": "even though — a neutral statement of fact",
+    "answer": "にもかかわらず",
+    "accept": [
+     {
+      "answer": "のに",
+      "note": "Natural in conversation. It adds a touch of the speaker's surprise ('even though he's lived here 10 years!')."
+     },
+     {
+      "answer": "ものの",
+      "note": "Natural, slightly written: 'he has lived here 10 years, but (that hasn't led to) reading kanji'."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "くせに",
+      "note": "Grammatical, but it turns the sentence into criticism or contempt of him ('and he still can't read kanji!'). It's no longer a neutral statement."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "からこそ",
+      "why": "からこそ gives the reason for B. Living here 10 years isn't why he can't read kanji.",
+      "itemId": "g-karakoso"
+     },
+     {
+      "answer": "だけあって",
+      "why": "だけあって says B is what you'd expect from A. Here B is the opposite of what you'd expect.",
+      "itemId": "g-dakeatte"
+     }
+    ],
+    "explanation": "A (10 years in Japan) leads you to expect B (can read kanji), but the reverse is true. All of にもかかわらず, のに and ものの express this. The hint asks for neutral, which rules out くせに's criticism.",
+    "translation": "Even though he has lived in Japan for 10 years, he can hardly read kanji.",
+    "distractors": [
+     "からこそ",
+     "だけあって",
+     "ばかりに"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-noni",
+  "category": "grammar",
+  "level": "N3",
+  "title": "のに",
+  "meaning": "even though; although (with surprise, regret or dissatisfaction)",
+  "formation": "V/いA plain + のに ・ N / なA + なのに",
+  "register": "Conversational, but usable in most styles",
+  "nuance": "The speaker feels B is unexpected or regrettable given A. Often used as a sentence-final complaint: 「せっかく作ったのに。」",
+  "constraints": "B cannot be a command, request, invitation or the speaker's intention. ✗「雨なのに、行きなさい」 → use けれど/が.",
+  "commonMistakes": "Using のに for a simple contrast with no 'unexpected' feeling. In that case use が or けど.",
+  "compareWith": [
+   "g-nimokakawarazu",
+   "g-kuseni",
+   "g-monono"
+  ],
+  "comparisonNotes": "のに vs にもかかわらず: same logic, but のに is subjective and conversational. のに vs くせに: くせに adds contempt toward the person who is the subject, and that subject must be the same in both clauses.",
+  "examples": [
+   {
+    "ja": "約束したのに、彼は来なかった。",
+    "en": "Even though he promised, he didn't come."
+   },
+   {
+    "ja": "日曜日なのに、会社に行かなければならない。",
+    "en": "Even though it's Sunday, I have to go to work."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-noni-1",
+    "sentence": "せっかく早起きして弁当を作った（　　）、今日は昼休みがなかった。",
+    "hint": "even though (casual, with regret)",
+    "answer": "のに",
+    "nuance": [
+     {
+      "answer": "にもかかわらず",
+      "note": "Grammatical, but too formal and objective for a personal lament with せっかく."
+     },
+     {
+      "answer": "ものの",
+      "note": "Grammatical, but more written. It loses the feeling of personal disappointment that せっかく〜のに conveys."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "くせに",
+      "why": "くせに criticizes someone. You don't use it about your own efforts.",
+      "itemId": "g-kuseni"
+     },
+     {
+      "answer": "ばかりに",
+      "why": "ばかりに = 'just because A, something bad happened'. Making a bento didn't cause the lunch break to disappear.",
+      "itemId": "g-bakarini"
+     }
+    ],
+    "explanation": "せっかく〜のに is the set pattern for 'I went to the trouble of A, and it was wasted'. It conveys personal disappointment.",
+    "translation": "Even though I got up early and made a bento, there was no lunch break today.",
+    "distractors": [
+     "くせに",
+     "ばかりに",
+     "からには"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "g-noni-2",
+    "sentence": "雨が降っている（　　）、傘を持たずに出かけてしまった。",
+    "hint": "even though (everyday speech, regretful)",
+    "answer": "のに",
+    "accept": [
+     {
+      "answer": "にもかかわらず",
+      "note": "Grammatically fine, a bit formal for everyday talk."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "くせに",
+      "note": "Only if you are criticizing the person who went out. It's odd if 'I' am the subject."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ので",
+      "why": "ので gives a reason. Rain isn't a reason to leave your umbrella behind."
+     },
+     {
+      "answer": "うちに",
+      "why": "うちに = 'while it is still A'. 'While it's raining, I went out without an umbrella' doesn't express the contradiction.",
+      "itemId": "g-uchini"
+     }
+    ],
+    "explanation": "A (it's raining) leads you to expect B (take an umbrella), but the opposite happened. てしまった adds regret, which pairs naturally with のに.",
+    "translation": "Even though it was raining, I went out without an umbrella.",
+    "distractors": [
+     "ので",
+     "うちに",
+     "からこそ"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-monono",
+  "category": "grammar",
+  "level": "N2",
+  "title": "ものの",
+  "meaning": "although A (is true), B (falls short of what A suggests)",
+  "formation": "V/いA plain + ものの ・ なA + な/である + ものの ・ N + である + ものの",
+  "register": "Written, formal speech",
+  "nuance": "Admits A, then says the result or development that A suggests hasn't followed. B is often negative or incomplete: 「買ったものの、まだ使っていない」.",
+  "constraints": "B is a statement of fact, not a command or intention. N attaches via である: 学生であるものの.",
+  "commonMistakes": "Writing Nものの directly (✗学生ものの). Another mistake is using it when B is simply the opposite fact; にもかかわらず often fits that better.",
+  "compareWith": [
+   "g-nimokakawarazu",
+   "g-noni",
+   "g-toiedomo"
+  ],
+  "comparisonNotes": "ものの often appears in 'did A, but haven't followed through' contexts: 買ったものの使っていない / 合格したものの不安だ. にもかかわらず stresses that the outcome contradicts expectation. ものの is a softer concession. とはいえ (sentence-initial or after a clause) is similar but more conversational.",
+  "examples": [
+   {
+    "ja": "ギターを買ったものの、忙しくてほとんど弾いていない。",
+    "en": "I bought a guitar, but I've been too busy to play it much."
+   },
+   {
+    "ja": "頭では分かっているものの、なかなか実行できない。",
+    "en": "I understand it in my head, but I can't actually do it."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-monono-1",
+    "sentence": "契約は結んだ（　　）、具体的な開始日はまだ決まっていない。",
+    "hint": "although A is done, B hasn't followed (written)",
+    "answer": "ものの",
+    "accept": [
+     {
+      "answer": "が",
+      "note": "Plain 'but'. Correct, just less specific."
+     },
+     {
+      "answer": "けれども",
+      "note": "Plain 'but/although'. Correct."
+     },
+     {
+      "answer": "にもかかわらず",
+      "note": "Possible, but it implies the start date SHOULD already be fixed. ものの is the more natural 'A, but not yet B'."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "のに",
+      "note": "Adds complaint or surprise ('we signed, and still no date!'). That's a different tone from a neutral status update."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "以上は",
+      "why": "以上は = 'since A, (we must) B'. It needs a duty or resolution in B.",
+      "itemId": "g-ijouha"
+     },
+     {
+      "answer": "あげく",
+      "why": "あげく = 'after a long struggle, (bad) result'. It doesn't fit a status statement.",
+      "itemId": "g-ageku"
+     }
+    ],
+    "explanation": "Concede A (the contract was signed) and state that the expected follow-up (fixing a start date) hasn't happened. This is ものの's core use. Source: adapted from an earlier question set (vetted).",
+    "translation": "Although the contract has been signed, the actual start date hasn't been decided yet.",
+    "distractors": [
+     "以上は",
+     "あげく",
+     "だけあって"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "g-monono-2",
+    "sentence": "新しい資格を取った（　　）、それを生かせる仕事はまだ見つかっていない。",
+    "hint": "although (written) — got A, but no payoff yet",
+    "answer": "ものの",
+    "accept": [
+     {
+      "answer": "が",
+      "note": "Neutral 'but' — correct."
+     },
+     {
+      "answer": "けれど",
+      "note": "Neutral 'but' — correct."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "のに",
+      "note": "Adds frustration or surprise. Grammatical, but it changes the tone."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "からこそ",
+      "why": "からこそ marks A as THE reason for B. Getting a qualification isn't why no job has been found.",
+      "itemId": "g-karakoso"
+     },
+     {
+      "answer": "上で",
+      "why": "Vた上で = 'after doing A (as a step), then B'. B must be an action built on A.",
+      "itemId": "g-uede"
+     }
+    ],
+    "explanation": "A is achieved, but what you'd expect from it (a job that uses it) hasn't followed: textbook ものの.",
+    "translation": "Although I got the new qualification, I still haven't found a job where I can use it.",
+    "distractors": [
+     "からこそ",
+     "上で",
+     "とたんに"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-kuseni",
+  "category": "grammar",
+  "level": "N2",
+  "title": "くせに",
+  "meaning": "even though (critical / contemptuous of someone)",
+  "formation": "V/いA plain + くせに ・ なA + な + くせに ・ N + の + くせに",
+  "register": "Spoken, emotional, can be rude",
+  "nuance": "The speaker blames or looks down on a person for doing B despite A. Often used in arguments, or affectionately between close people.",
+  "constraints": "The subject of A and B must be the same person, and normally someone other than the speaker.",
+  "commonMistakes": "Using it for things, weather or yourself. Using it in polite or formal contexts.",
+  "compareWith": [
+   "g-noni",
+   "g-nimokakawarazu"
+  ],
+  "comparisonNotes": "くせに = のに + blame aimed at a person. 知っているくせに教えてくれない ('he knows but won't tell me, the jerk'). Swap in のに and you get mild disappointment rather than accusation.",
+  "examples": [
+   {
+    "ja": "自分では何もしないくせに、文句ばかり言う。",
+    "en": "He does nothing himself, yet all he does is complain."
+   },
+   {
+    "ja": "子どものくせに、生意気なことを言うな。",
+    "en": "You're just a kid — don't be cheeky."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-kuseni-1",
+    "sentence": "自分だって遅刻した（　　）、よく人の遅刻を責められるね。",
+    "hint": "even though — said with blame/reproach",
+    "answer": "くせに",
+    "accept": [
+     {
+      "answer": "のに",
+      "note": "Grammatical. The reproach comes from よく〜られるね, but くせに makes the contempt explicit."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "にもかかわらず",
+      "why": "Formal and objective. That clashes with a sarcastic spoken reproach.",
+      "itemId": "g-nimokakawarazu"
+     },
+     {
+      "answer": "ものの",
+      "why": "Written, neutral concession. It can't carry a personal reproach.",
+      "itemId": "g-monono"
+     },
+     {
+      "answer": "ばかりに",
+      "why": "ばかりに gives the cause of an unwanted result. It doesn't express contradiction.",
+      "itemId": "g-bakarini"
+     }
+    ],
+    "explanation": "The speaker attacks the listener: 'You were late yourself, yet you criticize others?' Blame aimed at a person in casual speech → くせに. Source: adapted from an earlier question set (vetted).",
+    "translation": "You were late yourself, and yet you have the nerve to criticize other people for it?",
+    "distractors": [
+     "にもかかわらず",
+     "ものの",
+     "ばかりに"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "g-kuseni-2",
+    "sentence": "兄は答えを知っている（　　）、わざと教えてくれない。",
+    "hint": "even though (annoyed at a person)",
+    "answer": "くせに",
+    "nuance": [
+     {
+      "answer": "のに",
+      "note": "Grammatical: disappointment rather than accusation."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "からには",
+      "why": "からには = 'since A, (should/will) B'. It needs an obligation or resolve.",
+      "itemId": "g-karaniha"
+     },
+     {
+      "answer": "つつも",
+      "why": "つつも would be 知りつつも (V-stem), and it's written style. 知っているつつも is ungrammatical.",
+      "itemId": "g-tsutsumo"
+     }
+    ],
+    "explanation": "Same subject (兄) in both clauses, and the speaker is annoyed with him → くせに.",
+    "translation": "My brother knows the answer, but he deliberately won't tell me (the jerk).",
+    "distractors": [
+     "からには",
+     "ものの",
+     "どころか"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-tsutsumo",
+  "category": "grammar",
+  "level": "N2",
+  "title": "つつも",
+  "meaning": "while (knowing/feeling) A, still B; although",
+  "formation": "V-stem (ます-stem) + つつ(も)",
+  "register": "Written / formal",
+  "nuance": "One subject is aware of or feels A, yet does B, which contradicts it. Typical verbs: 知る, 思う, 分かる, 言う. Common phrases: 悪いと知りつつも, いけないと思いつつも.",
+  "constraints": "The same subject in both clauses. Only verbs (stem) attach. Plain つつ without も can also mean 'while doing' (simultaneous), as in 景色を楽しみつつ歩く.",
+  "commonMistakes": "Attaching to the plain form (✗知っているつつも), or using it with a different subject in B.",
+  "compareWith": [
+   "g-nimokakawarazu",
+   "g-noni",
+   "g-tsutsuaru"
+  ],
+  "comparisonNotes": "つつも ≈ ながらも: concessive. つつある = 'is in the process of changing'. That's a totally different meaning, so don't mix them up.",
+  "examples": [
+   {
+    "ja": "体に悪いと知りつつも、夜中にラーメンを食べてしまう。",
+    "en": "Even though I know it's bad for me, I end up eating ramen at midnight."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-tsutsumo-1",
+    "sentence": "危険だと知り（　　）、彼は何も対策を取らなかった。",
+    "hint": "while knowing (written concession; attaches to the stem)",
+    "answer": "つつも",
+    "accept": [
+     {
+      "answer": "ながらも",
+      "note": "知りながらも is an equally correct concessive form."
+     },
+     {
+      "answer": "ながら",
+      "note": "知りながら also works as a concession here."
+     },
+     {
+      "answer": "つつ",
+      "note": "知りつつ alone is also used concessively, especially in fixed phrases."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "つつある",
+      "why": "つつある = 'is in the process of (changing)'. 知りつつある would mean 'is gradually coming to know'.",
+      "itemId": "g-tsutsuaru"
+     },
+     {
+      "answer": "次第",
+      "why": "Stem + 次第 = 'as soon as'. That doesn't fit the concession.",
+      "itemId": "g-shidai"
+     }
+    ],
+    "explanation": "The gap follows the V-stem 知り, which narrows the choice to つつ(も) or ながら(も). Same subject: he knew, yet took no measures. Source: adapted from an earlier question set (vetted).",
+    "translation": "Although he knew it was dangerous, he took no precautions.",
+    "distractors": [
+     "つつある",
+     "次第",
+     "がたい"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-toiedomo",
+  "category": "grammar",
+  "level": "N2",
+  "title": "とはいえ",
+  "meaning": "even so; although it is true that…",
+  "formation": "Plain form / N + とはいえ ・ sentence-initial: とはいえ、…",
+  "register": "Neutral-written",
+  "nuance": "Admits A, then states a correction or reservation: 'A is true, but (don't conclude too much from it)'.",
+  "compareWith": [
+   "g-monono",
+   "g-nimokakawarazu",
+   "g-karatoitte"
+  ],
+  "comparisonNotes": "とはいえ restricts a conclusion you might draw from A. ものの concedes A and states the incomplete follow-up. からといって + negative = 'just because A doesn't mean B'.",
+  "examples": [
+   {
+    "ja": "春とはいえ、朝晩はまだ寒い。",
+    "en": "It may be spring, but mornings and evenings are still cold."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-toiedomo-1",
+    "sentence": "四月（　　）、朝晩はまだコートが必要なほど寒い。",
+    "hint": "it may be A, but… (N attaches directly)",
+    "answer": "とはいえ",
+    "accept": [
+     {
+      "answer": "といっても",
+      "note": "Conversational equivalent: 'though it's April…'."
+     },
+     {
+      "answer": "なのに",
+      "note": "Natural: 'even though it's April'. It adds a slight feeling of surprise or complaint."
+     },
+     {
+      "answer": "にもかかわらず",
+      "note": "Grammatical with a noun: 四月にもかかわらず. A bit heavy for weather talk."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ものの",
+      "why": "With a noun, ものの needs である (四月であるものの). It sounds stiff, and 四月ものの is ungrammatical.",
+      "itemId": "g-monono"
+     },
+     {
+      "answer": "からには",
+      "why": "からには = 'since A, (should) B'. There's no duty or resolve here.",
+      "itemId": "g-karaniha"
+     }
+    ],
+    "explanation": "'It's already April, so you'd expect warmth, but…' とはいえ attaches directly to the noun 四月.",
+    "translation": "It may be April, but mornings and evenings are still cold enough to need a coat.",
+    "distractors": [
+     "ものの",
+     "からには",
+     "にとって"
+    ],
+    "difficulty": 2
+   }
+  ]
+ },
+ {
+  "id": "g-wakeganai",
+  "category": "grammar",
+  "level": "N2",
+  "title": "わけがない",
+  "meaning": "there's no way that…; it's impossible that…",
+  "formation": "V/いA plain + わけがない ・ なA + な + わけがない ・ N + の/である + わけがない",
+  "register": "Spoken/neutral; はずがない is close",
+  "nuance": "Strong denial of possibility, based on the speaker's reasoning or conviction.",
+  "compareWith": [
+   "g-wakedehanai",
+   "g-wakeniha",
+   "g-wakeda",
+   "g-tohakagiranai"
+  ],
+  "comparisonNotes": "わけがない = impossible. わけではない = 'it's not (necessarily) the case that…' (partial denial). わけにはいかない = 'can't (because of social or moral reasons)'. わけだ = 'so that's why / no wonder'.",
+  "examples": [
+   {
+    "ja": "こんな難しい問題、子どもに解けるわけがない。",
+    "en": "There's no way a child could solve such a difficult problem."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-wakeganai-1",
+    "sentence": "あんなに練習していなかったんだから、優勝できる（　　）。",
+    "hint": "there's no way (strong denial of possibility)",
+    "answer": "わけがない",
+    "accept": [
+     {
+      "answer": "はずがない",
+      "note": "Equivalent: 'it can't be that…'."
+     },
+     {
+      "answer": "わけない",
+      "note": "Casual form without が. Correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "わけではない",
+      "why": "わけではない = 'it's not that they can win'. That's a partial denial, much weaker than 'no way'.",
+      "itemId": "g-wakedehanai"
+     },
+     {
+      "answer": "わけにはいかない",
+      "why": "'Cannot (for social reasons) win.' Nothing social is stopping them.",
+      "itemId": "g-wakeniha"
+     },
+     {
+      "answer": "とは限らない",
+      "why": "'Won't necessarily win.' That's too weak given the speaker's certainty.",
+      "itemId": "g-tohakagiranai"
+     }
+    ],
+    "explanation": "The reasoning (no practice) leads to a confident judgment that it's impossible → わけがない / はずがない.",
+    "translation": "They hardly practised, so there's no way they could win.",
+    "distractors": [
+     "わけではない",
+     "わけにはいかない",
+     "わけだ"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-wakedehanai",
+  "category": "grammar",
+  "level": "N2",
+  "title": "わけではない",
+  "meaning": "it's not that…; it doesn't (necessarily) mean that…",
+  "formation": "Plain form + わけではない ・ なA な / N の(な) + わけではない ・ often with 全部・いつも・必ずしも",
+  "register": "Neutral",
+  "nuance": "Denies a conclusion the listener might draw. It's a partial or soft denial. Often 〜わけではないが…, as a hedge before an explanation.",
+  "compareWith": [
+   "g-wakeganai",
+   "g-wakeniha",
+   "g-tohakagiranai"
+  ],
+  "comparisonNotes": "わけではない corrects an assumption ('I don't hate it, it's just…'). わけがない rejects a possibility outright. とは限らない = 'not always / not necessarily' (statistical exception).",
+  "examples": [
+   {
+    "ja": "肉が嫌いなわけではないが、最近はあまり食べない。",
+    "en": "It's not that I dislike meat, but I don't eat much lately."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-wakedehanai-1",
+    "sentence": "「参加したくないんですか」「参加したくない（　　）。仕事と重なっただけです。」",
+    "hint": "it's not that… (correcting a wrong assumption)",
+    "answer": "わけではない",
+    "accept": [
+     {
+      "answer": "わけではありません",
+      "note": "Polite form — correct."
+     },
+     {
+      "answer": "わけじゃない",
+      "note": "Casual form — correct."
+     },
+     {
+      "answer": "わけじゃありません",
+      "note": "Polite-casual — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "わけがない",
+      "why": "'There's no way I don't want to join.' That's an odd, overly strong denial and not what's meant.",
+      "itemId": "g-wakeganai"
+     },
+     {
+      "answer": "わけにはいかない",
+      "why": "'I can't not-want to join (for social reasons).' That doesn't make sense here.",
+      "itemId": "g-wakeniha"
+     }
+    ],
+    "explanation": "The speaker rejects the listener's inference (that they don't want to come) and gives the real reason → わけではない. Source: adapted from an earlier question set (vetted).",
+    "translation": "'Don't you want to take part?' 'It's not that I don't want to. It just clashed with work.'",
+    "distractors": [
+     "わけがない",
+     "わけにはいかない",
+     "わけだ"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "g-wakedehanai-2",
+    "sentence": "高い店の料理がいつもおいしい（　　）。",
+    "hint": "it's not (always) the case that… — a soft generalization denial",
+    "answer": "わけではない",
+    "accept": [
+     {
+      "answer": "とは限らない",
+      "note": "'Not necessarily' — equally natural here."
+     },
+     {
+      "answer": "わけじゃない",
+      "note": "Casual — correct."
+     },
+     {
+      "answer": "とは言えない",
+      "note": "'You can't say that…' — natural."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "わけがない",
+      "why": "'There's no way expensive food is always tasty' is far too strong and changes the claim.",
+      "itemId": "g-wakeganai"
+     }
+    ],
+    "explanation": "いつも + partial denial: 'Expensive restaurants aren't always good.' Both わけではない and とは限らない express this.",
+    "translation": "It's not the case that food at expensive restaurants is always good.",
+    "distractors": [
+     "わけがない",
+     "わけにはいかない",
+     "にすぎない"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-wakeniha",
+  "category": "grammar",
+  "level": "N2",
+  "title": "わけにはいかない",
+  "meaning": "can't (because of social/moral reasons); (with ない) must",
+  "formation": "Vる + わけにはいかない = can't do ・ Vない + わけにはいかない = can't not do → must",
+  "register": "Neutral",
+  "nuance": "The action is physically possible, but circumstances, duty or common sense prevent it. Vないわけにはいかない = 'I have no choice but to (socially)'.",
+  "compareWith": [
+   "g-wakeganai",
+   "g-zaruwoenai",
+   "g-zuniha"
+  ],
+  "comparisonNotes": "行くわけにはいかない = 'I can't go (it wouldn't be right)'. 行かないわけにはいかない = 'I can't not go → I must go'. ざるを得ない = must, reluctantly, due to circumstances (often external). ずにはいられない = can't help doing (inner impulse).",
+  "examples": [
+   {
+    "ja": "明日試験があるから、今夜は遊びに行くわけにはいかない。",
+    "en": "I have an exam tomorrow, so I can't go out tonight."
+   },
+   {
+    "ja": "上司に誘われたら、行かないわけにはいかない。",
+    "en": "If your boss invites you, you can't really refuse."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-wakeniha-1",
+    "sentence": "事前に約束したので、少し気が進まなくても行かない（　　）。",
+    "hint": "can't not (social obligation) → must",
+    "answer": "わけにはいかない",
+    "accept": [
+     {
+      "answer": "わけにはいきません",
+      "note": "Polite form — correct."
+     },
+     {
+      "answer": "わけにいかない",
+      "note": "Without は — also used."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "わけではない",
+      "why": "'It's not that I won't go.' That's a correction of an assumption, not an obligation.",
+      "itemId": "g-wakedehanai"
+     },
+     {
+      "answer": "わけがない",
+      "why": "'There's no way I won't go.' That's a prediction, not an obligation.",
+      "itemId": "g-wakeganai"
+     },
+     {
+      "answer": "とも限らない",
+      "why": "行かないとも限らない = 'it's not impossible that I won't go'. That's the wrong meaning.",
+      "itemId": "g-naitomokagiranai"
+     }
+    ],
+    "explanation": "A promise creates a social duty, so: 'I can't not go.' Vない + わけにはいかない = must. Source: adapted from an earlier question set (vetted).",
+    "translation": "I promised in advance, so even if I don't really feel like it, I have to go.",
+    "distractors": [
+     "わけではない",
+     "わけがない",
+     "わけだ"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "g-wakeniha-2",
+    "sentence": "これは会社の機密資料だから、たとえ家族でも見せる（　　）。",
+    "hint": "can't (it wouldn't be right / not allowed)",
+    "answer": "わけにはいかない",
+    "accept": [
+     {
+      "answer": "わけにはいきません",
+      "note": "Polite — correct."
+     },
+     {
+      "answer": "ことはできない",
+      "note": "'Cannot' — correct, but neutral. It lacks the 'for social reasons' nuance."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "わけがない",
+      "why": "'There's no way I'd show it' expresses certainty, not the restriction itself. That's weaker logic here.",
+      "itemId": "g-wakeganai"
+     },
+     {
+      "answer": "ざるを得ない",
+      "why": "見せざるを得ない = 'have no choice but to show'. That's the opposite meaning.",
+      "itemId": "g-zaruwoenai"
+     }
+    ],
+    "explanation": "Physically possible, but not permitted by duty or rules: Vる + わけにはいかない.",
+    "translation": "These are confidential company documents, so I can't show them to anyone — not even family.",
+    "distractors": [
+     "わけがない",
+     "わけではない",
+     "ざるを得ない"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-wakeda",
+  "category": "grammar",
+  "level": "N2",
+  "title": "わけだ",
+  "meaning": "so that's why; no wonder; that means…",
+  "formation": "Plain form + わけだ ・ なA な / N の(である) + わけだ ・ often with どうりで / なるほど",
+  "register": "Neutral",
+  "nuance": "A logical conclusion or realization drawn from known facts: 'It follows that…' / 'No wonder…'.",
+  "compareWith": [
+   "g-wakeganai",
+   "g-wakedehanai",
+   "g-hazuda"
+  ],
+  "comparisonNotes": "わけだ = conclusion from facts or a realization. はずだ = expectation, based on reasoning, of what should be true. どうりで〜わけだ = 'no wonder'.",
+  "examples": [
+   {
+    "ja": "彼は10年アメリカにいた。どうりで英語が上手なわけだ。",
+    "en": "He was in America for 10 years. No wonder his English is good."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-wakeda-1",
+    "sentence": "道が工事中だったのか。どうりでバスが遅れた（　　）。",
+    "hint": "no wonder; that explains it",
+    "answer": "わけだ",
+    "accept": [
+     {
+      "answer": "はずだ",
+      "note": "どうりで〜はずだ is also used for 'no wonder'. Correct."
+     },
+     {
+      "answer": "わけです",
+      "note": "Polite — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "わけがない",
+      "why": "'No way the bus was late.' That contradicts the fact.",
+      "itemId": "g-wakeganai"
+     },
+     {
+      "answer": "わけではない",
+      "why": "'It's not that the bus was late.' That contradicts the realization.",
+      "itemId": "g-wakedehanai"
+     }
+    ],
+    "explanation": "どうりで signals realization: 'The road was under construction → so that's why the bus was late.'",
+    "translation": "Oh, the road was under construction? No wonder the bus was late.",
+    "distractors": [
+     "わけがない",
+     "わけではない",
+     "わけにはいかない"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-hazuda",
+  "category": "grammar",
+  "level": "N3",
+  "title": "はずだ / はずがない",
+  "meaning": "should be (expected); can't be",
+  "formation": "Plain form / なA な / N の + はずだ",
+  "register": "Neutral",
+  "nuance": "Speaker's expectation based on reasoning or knowledge. はずだった = 'was supposed to (but didn't)'.",
+  "compareWith": [
+   "g-wakeda",
+   "g-wakeganai",
+   "g-nichigainai"
+  ],
+  "comparisonNotes": "はずだ = expectation from evidence. に違いない = strong conviction (often intuition). わけだ = conclusion or realization.",
+  "examples": [
+   {
+    "ja": "荷物は昨日送ったので、今日届くはずだ。",
+    "en": "I sent the package yesterday, so it should arrive today."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-hazuda-1",
+    "sentence": "鍵はかばんに入れた（　　）なのに、どこにもない。",
+    "hint": "I was sure / supposed to have (N-like before なのに)",
+    "answer": "はず",
+    "wrong": [
+     {
+      "answer": "わけ",
+      "why": "入れたわけなのに isn't natural. わけ draws a conclusion; it doesn't state an expectation.",
+      "itemId": "g-wakeda"
+     },
+     {
+      "answer": "もの",
+      "why": "入れたものなのに doesn't express 'I'm sure I did'."
+     }
+    ],
+    "explanation": "はず = what the speaker is confident should be true. Here it's contradicted by reality (なのに).",
+    "translation": "I'm sure I put the key in my bag, but it's nowhere to be found.",
+    "distractors": [
+     "わけ",
+     "もの",
+     "こと"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-kotonisuru",
+  "category": "grammar",
+  "level": "N3",
+  "title": "ことにする / ことにしている",
+  "meaning": "decide to (by oneself); make it a rule to",
+  "formation": "Vる / Vない + ことにする ・ ことにしている = personal habit/rule",
+  "register": "Neutral",
+  "nuance": "The speaker's own decision. ことにしている = a rule you set for yourself and keep.",
+  "compareWith": [
+   "g-kotoninaru"
+  ],
+  "comparisonNotes": "ことにする = I decide. ことになる = it's decided (by others / circumstances), or things turn out that way. ことになっている = an established rule or schedule decided by others. ことにしている = my own habit.",
+  "examples": [
+   {
+    "ja": "健康のため、毎朝30分歩くことにしている。",
+    "en": "For my health, I make a point of walking 30 minutes every morning."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-kotonisuru-1",
+    "sentence": "健康のために、夜9時以降は何も食べない（　　）。",
+    "hint": "my own personal rule (habit I set for myself)",
+    "answer": "ことにしている",
+    "accept": [
+     {
+      "answer": "ことにしています",
+      "note": "Polite — correct."
+     },
+     {
+      "answer": "ようにしている",
+      "note": "'I try to (make an effort to)…' — natural, with a softer, effort-based nuance."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "ことにした",
+      "note": "'I decided (just now / once) not to eat.' That's a single decision rather than an ongoing rule."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ことになっている",
+      "why": "ことになっている = a rule decided by others (a school or company rule). This is a personal health choice.",
+      "itemId": "g-kotoninaru"
+     },
+     {
+      "answer": "ことになる",
+      "why": "'It will turn out that I don't eat.' It's not a decision.",
+      "itemId": "g-kotoninaru"
+     }
+    ],
+    "explanation": "'For my health' signals a self-imposed habit → ことにしている.",
+    "translation": "For my health, I make it a rule not to eat anything after 9 p.m.",
+    "distractors": [
+     "ことになっている",
+     "ことになる",
+     "わけにはいかない"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-kotoninaru",
+  "category": "grammar",
+  "level": "N3",
+  "title": "ことになる / ことになっている",
+  "meaning": "it has been decided (not by me); it turns out that; it's the rule that",
+  "formation": "Vる / Vない + ことになる ・ ことになった ・ ことになっている",
+  "register": "Neutral; often used humbly to present your own decision as arranged",
+  "nuance": "A decision made by an organization or by circumstances, or a logical consequence ('that means…'). ことになっている = an established rule or plan.",
+  "compareWith": [
+   "g-kotonisuru"
+  ],
+  "comparisonNotes": "来月から大阪に転勤することになりました is how you'd announce a company transfer (not your decision). It's also used modestly for your own decisions, such as weddings, to avoid sounding self-assertive.",
+  "examples": [
+   {
+    "ja": "来月から大阪支社で働くことになりました。",
+    "en": "It's been decided that I'll work at the Osaka branch from next month."
+   },
+   {
+    "ja": "この寮では、夜11時までに戻ることになっている。",
+    "en": "In this dorm, you're supposed to be back by 11 p.m."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-kotoninaru-1",
+    "sentence": "会社の決定で、来月から大阪支社に転勤する（　　）。",
+    "hint": "it has been decided (by the company, not me) — past",
+    "answer": "ことになった",
+    "accept": [
+     {
+      "answer": "ことになりました",
+      "note": "Polite — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ことにした",
+      "why": "ことにした = I decided. But 会社の決定で says the company decided.",
+      "itemId": "g-kotonisuru"
+     },
+     {
+      "answer": "ことにしている",
+      "why": "'I make it a habit to transfer' makes no sense.",
+      "itemId": "g-kotonisuru"
+     }
+    ],
+    "explanation": "会社の決定で → someone else decided → ことになった.",
+    "translation": "By company decision, I'm being transferred to the Osaka branch next month.",
+    "distractors": [
+     "ことにした",
+     "ことにしている",
+     "わけにはいかない"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "g-kotoninaru-2",
+    "sentence": "この寮では、夜11時までに帰る（　　）。破ると罰金だ。",
+    "hint": "it's the (established) rule here",
+    "answer": "ことになっている",
+    "accept": [
+     {
+      "answer": "ことになっています",
+      "note": "Polite — correct."
+     },
+     {
+      "answer": "決まりだ",
+      "note": "'That's the rule' — correct paraphrase."
+     },
+     {
+      "answer": "決まりになっている",
+      "note": "Correct paraphrase."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ことにしている",
+      "why": "ことにしている = my personal habit. A dorm rule with fines is set by others.",
+      "itemId": "g-kotonisuru"
+     }
+    ],
+    "explanation": "An externally set rule that is still in force → ことになっている.",
+    "translation": "In this dorm you're supposed to be back by 11 p.m. Break it and you get fined.",
+    "distractors": [
+     "ことにしている",
+     "ことにした",
+     "ものだ"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-uede",
+  "category": "grammar",
+  "level": "N2",
+  "title": "上で（Vた上で / Vる上で）",
+  "meaning": "Vた上で: after doing A (and on that basis), B ・ Vる上で / Nの上で: in doing A; for the purpose of A; in terms of",
+  "formation": "Vた / Nの + 上で ・ Vる + 上で(は/の)",
+  "register": "Formal / business",
+  "nuance": "Vた上で: A is a necessary step done carefully BEFORE B. Typical phrases: 検討した上で, 相談の上で. Vる上で: 'in (the course of) doing A' or 'for A': 日本で生活する上で大切なこと.",
+  "compareWith": [
+   "g-ueni",
+   "g-ueha"
+  ],
+  "comparisonNotes": "上で = sequence/basis (after/in doing). 上に = 'on top of that' (addition). 上は = 'now that / since' (resolve, ≈ 以上は・からには). てから = simple 'after', with no 'on that basis' nuance.",
+  "examples": [
+   {
+    "ja": "家族と相談した上で、お返事します。",
+    "en": "I'll reply after discussing it with my family."
+   },
+   {
+    "ja": "外国語を学ぶ上で、一番大切なのは継続だ。",
+    "en": "In learning a foreign language, the most important thing is persistence."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-uede-1",
+    "sentence": "契約書をよく読んだ（　　）、署名してください。",
+    "hint": "after (and on the basis of) doing A — formal",
+    "answer": "上で",
+    "accept": [
+     {
+      "answer": "うえで",
+      "note": "Kana — correct."
+     },
+     {
+      "answer": "あとで",
+      "note": "'After' — correct but plain. It loses the 'as a prerequisite' nuance."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "てから",
+      "note": "Doesn't attach to 読んだ (it would be 読んでから). As 読んでから it's fine, but plainer."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "上に",
+      "why": "上に = 'in addition to'. 'Read it, and on top of that, sign' isn't the logic here.",
+      "itemId": "g-ueni"
+     },
+     {
+      "answer": "上は",
+      "why": "上は = 'now that (we've committed)'. It needs a resolution, not an instruction sequence.",
+      "itemId": "g-ueha"
+     },
+     {
+      "answer": "末に",
+      "why": "末に = 'after a long struggle'. Reading a contract isn't a long struggle.",
+      "itemId": "g-sueni"
+     }
+    ],
+    "explanation": "Reading is a prerequisite step before signing. Vた + 上で.",
+    "translation": "Please sign after reading the contract carefully.",
+    "distractors": [
+     "上に",
+     "上は",
+     "末に"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "g-uede-2",
+    "sentence": "日本で生活する（　　）、ゴミの分別のルールは知っておくべきだ。",
+    "hint": "in (the course of) doing; for the purpose of",
+    "answer": "上で",
+    "accept": [
+     {
+      "answer": "うえで",
+      "note": "Kana — correct."
+     },
+     {
+      "answer": "には",
+      "note": "'For (doing)' — natural."
+     },
+     {
+      "answer": "上では",
+      "note": "With contrastive は — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "上に",
+      "why": "'On top of living in Japan' doesn't fit.",
+      "itemId": "g-ueni"
+     },
+     {
+      "answer": "以上は",
+      "why": "'Since you live in Japan, you should…' Actually 生活する以上は is grammatical, but it means 'since you are going to live here, you're obliged to…'. That's a stronger duty frame than the hint's 'in doing'.",
+      "itemId": "g-ijouha"
+     }
+    ],
+    "explanation": "Vる + 上で = 'in doing / for doing'. It marks the area in which something matters.",
+    "translation": "When living in Japan, you should know the rules for sorting rubbish.",
+    "distractors": [
+     "上に",
+     "末に",
+     "とたんに"
+    ],
+    "difficulty": 2
+   }
+  ]
+ },
+ {
+  "id": "g-ueni",
+  "category": "grammar",
+  "level": "N2",
+  "title": "上に",
+  "meaning": "in addition to; not only… but also",
+  "formation": "V/いA plain + 上に ・ なA な/である + 上に ・ N の/である + 上に",
+  "register": "Neutral-written",
+  "nuance": "Adds a second point in the SAME direction: both good or both bad. 「この店は安い上においしい」.",
+  "constraints": "B cannot be a command, request or invitation.",
+  "commonMistakes": "Mixing positive and negative points (✗安い上にまずい). Use けど/が instead.",
+  "compareWith": [
+   "g-uede",
+   "g-ueha",
+   "g-bakarika"
+  ],
+  "comparisonNotes": "上に ≈ ばかりか ≈ だけでなく. ばかりか often escalates to something surprising.",
+  "examples": [
+   {
+    "ja": "道に迷った上に、雨まで降ってきた。",
+    "en": "Not only did we get lost, it started raining too."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-ueni-1",
+    "sentence": "この部屋は駅から近い（　　）、家賃も安い。",
+    "hint": "on top of that; in addition (same direction)",
+    "answer": "上に",
+    "accept": [
+     {
+      "answer": "うえに",
+      "note": "Kana — correct."
+     },
+     {
+      "answer": "だけでなく",
+      "note": "'Not only… but also' — correct."
+     },
+     {
+      "answer": "ばかりでなく",
+      "note": "Correct."
+     },
+     {
+      "answer": "ばかりか",
+      "note": "Grammatical. It slightly emphasizes surprise at the second point."
+     },
+     {
+      "answer": "し",
+      "note": "Casual listing — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "上で",
+      "why": "上で = 'after/in doing'. It's about sequence, not addition.",
+      "itemId": "g-uede"
+     },
+     {
+      "answer": "上は",
+      "why": "上は = 'now that…, must'. It's about resolve, not addition.",
+      "itemId": "g-ueha"
+     }
+    ],
+    "explanation": "Two positive features stacked: 'close to the station AND cheap' → 上に.",
+    "translation": "This apartment is close to the station, and the rent is cheap too.",
+    "distractors": [
+     "上で",
+     "上は",
+     "ものの"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-ueha",
+  "category": "grammar",
+  "level": "N1",
+  "title": "上は",
+  "meaning": "now that; since (→ must/will)",
+  "formation": "V plain + 上は",
+  "register": "Formal / written, stiff",
+  "nuance": "Same as 以上は・からには, but more formal. B is a resolution, duty or strong judgement.",
+  "compareWith": [
+   "g-ijouha",
+   "g-karaniha",
+   "g-uede"
+  ],
+  "comparisonNotes": "からには (most common, spoken OK) ≈ 以上は (neutral-formal) ≈ 上は (most formal, written).",
+  "examples": [
+   {
+    "ja": "引き受けた上は、最後まで責任を持ってやり遂げる。",
+    "en": "Now that I've accepted it, I'll see it through to the end."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-ueha-1",
+    "sentence": "こうなった（　　）、全員で最後まで戦うしかない。",
+    "hint": "now that it has come to this → must (formal, resolve)",
+    "answer": "上は",
+    "accept": [
+     {
+      "answer": "以上は",
+      "note": "Equivalent — correct."
+     },
+     {
+      "answer": "以上",
+      "note": "Correct."
+     },
+     {
+      "answer": "からには",
+      "note": "Equivalent, more conversational — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "上で",
+      "why": "上で = after/in doing, as a step. It doesn't express resolve.",
+      "itemId": "g-uede"
+     },
+     {
+      "answer": "上に",
+      "why": "上に adds information. It can't be followed by 'there's no choice but to…'.",
+      "itemId": "g-ueni"
+     }
+    ],
+    "explanation": "Situation A is fixed, so resolution B follows: 'Now that it's come to this, we have no choice but to fight to the end.'",
+    "translation": "Now that it has come to this, all we can do is fight to the end together.",
+    "distractors": [
+     "上で",
+     "上に",
+     "ものの"
+    ],
+    "difficulty": 2
+   }
+  ]
+ }
+]

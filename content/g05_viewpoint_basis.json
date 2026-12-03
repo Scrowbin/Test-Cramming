@@ -1,0 +1,1051 @@
+[
+ {
+  "id": "g-nitotte",
+  "category": "grammar",
+  "level": "N3",
+  "title": "にとって",
+  "meaning": "for (someone); from the standpoint of",
+  "formation": "N (person/group) + にとって(は/も/の)",
+  "register": "Neutral",
+  "nuance": "Whose evaluation or interests are at stake. B is a judgment: 大切だ, 難しい, 問題だ.",
+  "constraints": "B is an evaluation, not an action or attitude toward someone. ✗私にとって彼に親切にする.",
+  "compareWith": [
+   "g-nitaishite",
+   "g-toshite",
+   "g-nitsuite"
+  ],
+  "comparisonNotes": "にとって = evaluation from X's viewpoint (X is affected). に対して = an action or attitude directed AT X. として = in the role/capacity of X. について = about (topic).",
+  "examples": [
+   {
+    "ja": "私にとって、家族が一番大切だ。",
+    "en": "For me, family is the most important thing."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nitotte-1",
+    "sentence": "利用者（　　）、料金よりも予約の取りやすさのほうが重要だ。",
+    "hint": "for (from X's standpoint — evaluation)",
+    "answer": "にとって",
+    "accept": [
+     {
+      "answer": "にとっては",
+      "note": "Correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "に対して",
+      "why": "に対して = toward or against (an action or attitude aimed at someone). It's not 'from their standpoint'.",
+      "itemId": "g-nitaishite"
+     },
+     {
+      "answer": "として",
+      "why": "として = in the role of. 'As users, … is important' is borderline, and it isn't the 'standpoint' meaning.",
+      "itemId": "g-toshite"
+     },
+     {
+      "answer": "において",
+      "why": "において = in (a place or field). A person isn't a setting.",
+      "itemId": "g-nioite"
+     }
+    ],
+    "explanation": "An evaluation (重要だ) from the users' standpoint → にとって. Source: adapted from an earlier question set (vetted).",
+    "translation": "For users, ease of booking matters more than price.",
+    "distractors": [
+     "に対して",
+     "として",
+     "において"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-toshite",
+  "category": "grammar",
+  "level": "N3",
+  "title": "として",
+  "meaning": "as (in the role/capacity/status of)",
+  "formation": "N + として(は/も/の)",
+  "register": "Neutral",
+  "nuance": "Marks a role, position or category: 留学生として, 記念として.",
+  "compareWith": [
+   "g-nitotte"
+  ],
+  "examples": [
+   {
+    "ja": "彼は通訳として会議に参加した。",
+    "en": "He attended the meeting as an interpreter."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-toshite-1",
+    "sentence": "彼は会社の代表（　　）ではなく、一市民として意見を述べた。",
+    "hint": "as (in the capacity of)",
+    "answer": "として",
+    "wrong": [
+     {
+      "answer": "にとって",
+      "why": "にとって = evaluation from someone's viewpoint. Here it's about the role he spoke in.",
+      "itemId": "g-nitotte"
+     },
+     {
+      "answer": "において",
+      "why": "において = in (a setting). A person isn't a setting.",
+      "itemId": "g-nioite"
+     }
+    ],
+    "explanation": "The role he spoke in: company representative vs. private citizen → として. Source: adapted from an earlier question set (vetted).",
+    "translation": "He gave his opinion not as the company's representative but as a private citizen.",
+    "distractors": [
+     "にとって",
+     "において",
+     "のもとで"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-nioite",
+  "category": "grammar",
+  "level": "N2",
+  "title": "において / における",
+  "meaning": "in; at (a place, time, field) — formal で",
+  "formation": "N + において(は/も) ・ N + における + N",
+  "register": "Formal / written",
+  "nuance": "A formal version of で for settings (meetings, eras, fields): 会議において, 現代社会における問題.",
+  "compareWith": [
+   "g-nitotte",
+   "g-nikanshite"
+  ],
+  "examples": [
+   {
+    "ja": "卒業式は大講堂において行われる。",
+    "en": "The graduation ceremony will be held in the main hall."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nioite-1",
+    "sentence": "研究会（　　）議論された内容を、議事録にまとめた。",
+    "hint": "in / at (formal setting)",
+    "answer": "において",
+    "accept": [
+     {
+      "answer": "で",
+      "note": "Plain equivalent — correct."
+     },
+     {
+      "answer": "にて",
+      "note": "Formal 'at' — correct."
+     },
+     {
+      "answer": "の場で",
+      "note": "Correct paraphrase."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "にとって",
+      "why": "にとって = from someone's standpoint. A meeting is a setting, not a viewpoint.",
+      "itemId": "g-nitotte"
+     },
+     {
+      "answer": "をめぐって",
+      "why": "をめぐって = surrounding (a disputed issue). The meeting is where things were discussed, not the topic.",
+      "itemId": "g-womegutte"
+     }
+    ],
+    "explanation": "A formal setting → において. Source: adapted from an earlier question set (vetted).",
+    "translation": "We summarized in the minutes what was discussed at the study meeting.",
+    "distractors": [
+     "にとって",
+     "をめぐって",
+     "に反して"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "g-nioite-2",
+    "sentence": "現代社会（　　）最大の課題は、少子高齢化だと言われている。",
+    "hint": "in (formal) — modifying a noun (課題)",
+    "answer": "における",
+    "accept": [
+     {
+      "answer": "での",
+      "note": "Plain equivalent — correct."
+     },
+     {
+      "answer": "の",
+      "note": "Plain — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "において",
+      "why": "において links to a verb. Before a noun you need における.",
+      "itemId": "g-nioite"
+     }
+    ],
+    "explanation": "Before a noun → における (attributive form).",
+    "translation": "The biggest challenge in modern society is said to be the declining birthrate and ageing population.",
+    "distractors": [
+     "において",
+     "にとって",
+     "に対する"
+    ],
+    "difficulty": 2
+   }
+  ]
+ },
+ {
+  "id": "g-nitaishite",
+  "category": "grammar",
+  "level": "N3",
+  "title": "に対して / に対する",
+  "meaning": "toward; against; in contrast to; per",
+  "formation": "N + に対して(は/も) ・ N + に対する + N ・ plain form + の + に対して (contrast)",
+  "register": "Neutral",
+  "nuance": "1) Direction of an action or attitude: 客に対して丁寧だ. 2) Contrast: 兄が静かなのに対して、弟はにぎやかだ. 3) Ratio: 学生10人に対して先生1人.",
+  "compareWith": [
+   "g-nitotte",
+   "g-nitsuite"
+  ],
+  "comparisonNotes": "に対して = directed AT someone. にとって = from someone's standpoint. について = about a topic.",
+  "examples": [
+   {
+    "ja": "先生に対して失礼なことを言ってはいけない。",
+    "en": "You mustn't say rude things to teachers."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nitaishite-1",
+    "sentence": "彼はお客様（　　）いつも丁寧な言葉遣いをする。",
+    "hint": "toward (attitude directed at someone)",
+    "answer": "に対して",
+    "accept": [
+     {
+      "answer": "に対しては",
+      "note": "Correct."
+     },
+     {
+      "answer": "には",
+      "note": "Plain — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "にとって",
+      "why": "にとって introduces an evaluation from their standpoint. It doesn't describe how he treats them.",
+      "itemId": "g-nitotte"
+     },
+     {
+      "answer": "について",
+      "why": "について = about (topic). 'He speaks politely about customers' changes the meaning.",
+      "itemId": "g-nitsuite"
+     }
+    ],
+    "explanation": "An attitude aimed at a person → に対して.",
+    "translation": "He always speaks politely to customers.",
+    "distractors": [
+     "にとって",
+     "について",
+     "として"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "g-nitaishite-2",
+    "sentence": "兄が外で遊ぶのが好きなの（　　）、弟は家で本を読むのが好きだ。",
+    "hint": "whereas; in contrast to",
+    "answer": "に対して",
+    "accept": [
+     {
+      "answer": "に対し",
+      "note": "Correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "にとって",
+      "why": "にとって isn't a contrast marker.",
+      "itemId": "g-nitotte"
+     }
+    ],
+    "explanation": "Contrast between two subjects → のに対して.",
+    "translation": "Whereas my older brother likes playing outside, my younger brother likes reading at home.",
+    "distractors": [
+     "にとって",
+     "として",
+     "において"
+    ],
+    "difficulty": 2
+   }
+  ]
+ },
+ {
+  "id": "g-nitsuite",
+  "category": "grammar",
+  "level": "N3",
+  "title": "について / に関して",
+  "meaning": "about; concerning; regarding",
+  "formation": "N + について / に関して(は) ・ N + についての / に関する + N",
+  "register": "について neutral; に関して more formal",
+  "nuance": "Marks a topic of speech, thought or research.",
+  "compareWith": [
+   "g-nitaishite",
+   "g-womegutte",
+   "g-nikanshite"
+  ],
+  "examples": [
+   {
+    "ja": "日本の歴史について調べている。",
+    "en": "I'm researching Japanese history."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nitsuite-1",
+    "sentence": "この件（　　）ご質問がある方は、担当者までご連絡ください。",
+    "hint": "regarding (topic, formal-neutral)",
+    "answer": "について",
+    "accept": [
+     {
+      "answer": "に関して",
+      "note": "More formal — correct."
+     },
+     {
+      "answer": "に関する",
+      "note": "Before ご質問 — correct."
+     },
+     {
+      "answer": "についての",
+      "note": "Correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "に対して",
+      "why": "に対して aims at a target. 'Questions toward this matter' is unnatural.",
+      "itemId": "g-nitaishite"
+     },
+     {
+      "answer": "をめぐって",
+      "why": "をめぐって = over (a disputed issue, with conflict). It's too heavy for an inquiry.",
+      "itemId": "g-womegutte"
+     }
+    ],
+    "explanation": "A topic of inquiry → について / に関して.",
+    "translation": "Anyone with questions about this matter, please contact the person in charge.",
+    "distractors": [
+     "に対して",
+     "をめぐって",
+     "にとって"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-nikanshite",
+  "category": "grammar",
+  "level": "N2",
+  "title": "に関して / に関する",
+  "meaning": "regarding; related to",
+  "formation": "N + に関して(は) ・ N + に関する + N",
+  "register": "Formal",
+  "nuance": "A formal topic marker, broader than について.",
+  "compareWith": [
+   "g-nitsuite",
+   "g-womegutte"
+  ],
+  "examples": [
+   {
+    "ja": "環境問題に関する本を読んだ。",
+    "en": "I read a book on environmental issues."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nikanshite-1",
+    "sentence": "個人情報の取り扱い（　　）規則が、来月から変わる。",
+    "hint": "regarding — modifying a noun (規則), formal",
+    "answer": "に関する",
+    "accept": [
+     {
+      "answer": "についての",
+      "note": "Correct."
+     },
+     {
+      "answer": "の",
+      "note": "Plain — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "に関して",
+      "why": "に関して links to a verb. Before the noun 規則 you need に関する / についての.",
+      "itemId": "g-nikanshite"
+     }
+    ],
+    "explanation": "Attributive form before a noun → に関する.",
+    "translation": "The rules on handling personal information will change from next month.",
+    "distractors": [
+     "に関して",
+     "にとって",
+     "に反する"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-womegutte",
+  "category": "grammar",
+  "level": "N2",
+  "title": "をめぐって / をめぐる",
+  "meaning": "over; surrounding (a contested issue)",
+  "formation": "N + をめぐって / をめぐり ・ N + をめぐる + N",
+  "register": "Written; news",
+  "nuance": "An issue around which people argue, compete or debate. B is typically 議論, 対立, 争い, 意見が分かれる.",
+  "constraints": "B involves multiple parties or controversy. It's not used for simple topics (✗日本の歴史をめぐって調べる).",
+  "compareWith": [
+   "g-nitsuite",
+   "g-nikanshite"
+  ],
+  "examples": [
+   {
+    "ja": "遺産をめぐって、兄弟が争っている。",
+    "en": "The siblings are fighting over the inheritance."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-womegutte-1",
+    "sentence": "駅前の再開発（　　）、賛成派と反対派の議論が続いている。",
+    "hint": "over (a contested issue)",
+    "answer": "をめぐって",
+    "accept": [
+     {
+      "answer": "をめぐり",
+      "note": "Correct."
+     },
+     {
+      "answer": "を巡って",
+      "note": "Kanji — correct."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "について",
+      "note": "Grammatical, but neutral. It loses the 'contested issue' nuance."
+     },
+     {
+      "answer": "に関して",
+      "note": "Grammatical, but neutral."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "に応じて",
+      "why": "'According to the redevelopment' doesn't fit.",
+      "itemId": "g-nioujite"
+     },
+     {
+      "answer": "を問わず",
+      "why": "'Regardless of the redevelopment' doesn't fit.",
+      "itemId": "g-wotowazu"
+     }
+    ],
+    "explanation": "A controversy with two sides (賛成派・反対派) → をめぐって. Source: adapted from an earlier question set (vetted).",
+    "translation": "The debate between supporters and opponents of the station-area redevelopment is continuing.",
+    "distractors": [
+     "に応じて",
+     "を問わず",
+     "にわたって"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-nimotozuite",
+  "category": "grammar",
+  "level": "N2",
+  "title": "に基づいて / をもとに / に沿って",
+  "meaning": "based on (authority/data) / using as material / in line with (a plan/policy)",
+  "formation": "N + に基づいて・に基づく + N ・ N + をもとに(して) ・ N + に沿って・に沿った + N",
+  "register": "Formal",
+  "nuance": "に基づいて: a firm basis (laws, data, facts) that strictly governs the action. をもとに: material used as a source to create something new (a novel based on a true story). に沿って: following along a plan, line or wishes.",
+  "compareWith": [
+   "g-nioujite"
+  ],
+  "comparisonNotes": "Judging by rules → に基づいて. Making a film from a novel → をもとに. Proceeding along the agenda → に沿って.",
+  "examples": [
+   {
+    "ja": "この映画は実話をもとに作られた。",
+    "en": "This film was based on a true story."
+   },
+   {
+    "ja": "調査結果に基づいて、計画を修正した。",
+    "en": "We revised the plan based on the survey results."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nimotozuite-1",
+    "sentence": "原則どおりに審査するため、書類の内容を規定（　　）判断した。",
+    "hint": "based on (authoritative rules)",
+    "answer": "に基づいて",
+    "accept": [
+     {
+      "answer": "に基づき",
+      "note": "Correct."
+     },
+     {
+      "answer": "に従って",
+      "note": "'In accordance with' — correct."
+     },
+     {
+      "answer": "に照らして",
+      "note": "'In light of' — correct."
+     },
+     {
+      "answer": "に沿って",
+      "note": "Also natural with rules or guidelines."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "をもとに",
+      "note": "Grammatical, but をもとに suggests using material to create something. For judging by rules, に基づいて is best."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "に反して",
+      "why": "'Contrary to the rules' contradicts 原則どおり.",
+      "itemId": "g-nihanshite"
+     },
+     {
+      "answer": "にかけて",
+      "why": "Not a range or skill.",
+      "itemId": "g-nikakete"
+     }
+    ],
+    "explanation": "Judgment grounded in authoritative rules → に基づいて. Source: adapted from an earlier question set (vetted).",
+    "translation": "To review it by the book, we judged the documents on the basis of the regulations.",
+    "distractors": [
+     "に反して",
+     "にかけて",
+     "に応えて"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "g-nimotozuite-2",
+    "sentence": "この小説は、作者自身の体験（　　）書かれたものだ。",
+    "hint": "based on (as source material for a creation)",
+    "answer": "をもとに",
+    "accept": [
+     {
+      "answer": "をもとにして",
+      "note": "Correct."
+     },
+     {
+      "answer": "を元に",
+      "note": "Kanji — correct."
+     },
+     {
+      "answer": "に基づいて",
+      "note": "Also acceptable here."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "に沿って",
+      "why": "に沿って = along (a plan or line). Experience isn't a plan you follow.",
+      "itemId": "g-nimotozuite"
+     }
+    ],
+    "explanation": "Source material for a creative work → をもとに.",
+    "translation": "This novel was written based on the author's own experiences.",
+    "distractors": [
+     "に沿って",
+     "に応じて",
+     "に反して"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-nioujite",
+  "category": "grammar",
+  "level": "N2",
+  "title": "に応じて / に応えて",
+  "meaning": "に応じて: according to; in response to (varying) ・ に応えて: in response to (meeting expectations/requests)",
+  "formation": "N + に応じて・に応じた + N ・ N + に応えて・に応える",
+  "register": "Formal",
+  "nuance": "に応じて: B varies with A (人数に応じて料金が変わる), or responds to a request. に応えて: meets someone's expectations, wishes or cheers (期待に応える, 声援に応えて).",
+  "compareWith": [
+   "g-nimotozuite",
+   "g-nihanshite"
+  ],
+  "examples": [
+   {
+    "ja": "収入に応じて税金が変わる。",
+    "en": "Tax varies according to income."
+   },
+   {
+    "ja": "ファンの声援に応えて、選手が手を振った。",
+    "en": "Responding to the fans' cheers, the player waved."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nioujite-1",
+    "sentence": "参加人数（　　）、会場の大きさを決める。",
+    "hint": "according to (B varies with A)",
+    "answer": "に応じて",
+    "accept": [
+     {
+      "answer": "に合わせて",
+      "note": "Correct."
+     },
+     {
+      "answer": "によって",
+      "note": "Correct."
+     },
+     {
+      "answer": "に応じ",
+      "note": "Correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "に応えて",
+      "why": "に応えて = live up to (expectations or requests). A number of people isn't an expectation.",
+      "itemId": "g-nioujite"
+     },
+     {
+      "answer": "に反して",
+      "why": "'Contrary to the number' doesn't fit.",
+      "itemId": "g-nihanshite"
+     }
+    ],
+    "explanation": "B adjusts to A → に応じて.",
+    "translation": "We'll decide the size of the venue according to the number of participants.",
+    "distractors": [
+     "に応えて",
+     "に反して",
+     "をめぐって"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "g-nioujite-2",
+    "sentence": "住民の要望（　　）、相談窓口を夜にも開くことにした。",
+    "hint": "in response to (meeting their wishes)",
+    "answer": "に応えて",
+    "accept": [
+     {
+      "answer": "に応じて",
+      "note": "に応じて can also mean 'in response to a request'. Correct here."
+     },
+     {
+      "answer": "を受けて",
+      "note": "'In response to' — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "に際して",
+      "why": "'On the occasion of the request' doesn't fit.",
+      "itemId": "g-nisaishite"
+     },
+     {
+      "answer": "に反して",
+      "why": "'Contrary to the requests' is the opposite meaning.",
+      "itemId": "g-nihanshite"
+     }
+    ],
+    "explanation": "Meeting residents' wishes → に応えて (に応じて is also possible). Source: adapted from an earlier question set (vetted).",
+    "translation": "In response to residents' requests, they decided to open the advice desk in the evenings too.",
+    "distractors": [
+     "に際して",
+     "に反して",
+     "に先立って"
+    ],
+    "difficulty": 2
+   }
+  ]
+ },
+ {
+  "id": "g-nihanshite",
+  "category": "grammar",
+  "level": "N2",
+  "title": "に反して / に反する",
+  "meaning": "contrary to; against",
+  "formation": "N (予想・期待・意志・規則) + に反して / に反し / に反する + N",
+  "register": "Formal",
+  "nuance": "The result goes against a forecast, expectation, wish or rule.",
+  "compareWith": [
+   "g-nioujite"
+  ],
+  "examples": [
+   {
+    "ja": "予想に反して、試験は簡単だった。",
+    "en": "Contrary to expectations, the exam was easy."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-nihanshite-1",
+    "sentence": "専門家の予想（　　）、円は大きく値上がりした。",
+    "hint": "contrary to (a forecast/expectation)",
+    "answer": "に反して",
+    "accept": [
+     {
+      "answer": "に反し",
+      "note": "Correct."
+     },
+     {
+      "answer": "とは逆に",
+      "note": "'Opposite to' — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "に応じて",
+      "why": "'According to the forecast' would mean it went as predicted, the opposite meaning.",
+      "itemId": "g-nioujite"
+     },
+     {
+      "answer": "どおり",
+      "why": "予想どおり = as predicted. That's the opposite meaning."
+     },
+     {
+      "answer": "に基づいて",
+      "why": "'Based on the forecast' doesn't fit.",
+      "itemId": "g-nimotozuite"
+     }
+    ],
+    "explanation": "The outcome contradicts expert expectations → に反して.",
+    "translation": "Contrary to experts' forecasts, the yen rose sharply.",
+    "distractors": [
+     "に応じて",
+     "どおり",
+     "に基づいて"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-sae-ba",
+  "category": "grammar",
+  "level": "N2",
+  "title": "さえ〜ば",
+  "meaning": "if only; as long as (just this one condition)",
+  "formation": "N + さえ + Vば / Aければ ・ V-stem + さえすれば ・ Vて + さえいれば",
+  "register": "Neutral",
+  "nuance": "The single sufficient condition: if just A is met, B follows.",
+  "compareWith": [
+   "g-naikotoniha"
+  ],
+  "examples": [
+   {
+    "ja": "時間さえあれば、もっと旅行したい。",
+    "en": "If only I had the time, I'd travel more."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-sae-ba-1",
+    "sentence": "必要な書類（　　）そろえば、すぐに申請できます。",
+    "hint": "if only (this one thing) — the sole condition",
+    "answer": "さえ",
+    "accept": [
+     {
+      "answer": "が",
+      "note": "Plain — correct, without the emphasis."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "しか",
+      "why": "しか needs a negative predicate. そろえば isn't negative."
+     },
+     {
+      "answer": "こそ",
+      "why": "こそ emphasizes, but it isn't a conditional 'just' with ば."
+     }
+    ],
+    "explanation": "Nさえ〜ば = just this condition is enough. Source: adapted from an earlier question set (vetted).",
+    "translation": "As long as you have all the required documents, you can apply right away.",
+    "distractors": [
+     "しか",
+     "こそ",
+     "まで"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-naikotoniha",
+  "category": "grammar",
+  "level": "N2",
+  "title": "ないことには",
+  "meaning": "unless (you do A), (B can't happen)",
+  "formation": "Vない / いAくない / なA・N でない + ことには + (negative)",
+  "register": "Neutral",
+  "nuance": "A is a prerequisite. Without it, B is impossible. B is always negative.",
+  "compareWith": [
+   "g-sae-ba",
+   "g-kagiri"
+  ],
+  "examples": [
+   {
+    "ja": "実際に使ってみないことには、良さは分からない。",
+    "en": "You can't tell how good it is unless you actually try it."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-naikotoniha-1",
+    "sentence": "実物を見ない（　　）、買うかどうか決められない。",
+    "hint": "unless (prerequisite) → negative result",
+    "answer": "ことには",
+    "accept": [
+     {
+      "answer": "限り",
+      "note": "見ない限り — correct."
+     },
+     {
+      "answer": "と",
+      "note": "見ないと — natural, conversational."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "うちに",
+      "why": "見ないうちに = 'before seeing'. That's the wrong logic here.",
+      "itemId": "g-uchini"
+     },
+     {
+      "answer": "ものの",
+      "why": "'Although I haven't seen it' gives concession, not a condition.",
+      "itemId": "g-monono"
+     }
+    ],
+    "explanation": "A prerequisite plus a negative outcome → Vないことには〜ない.",
+    "translation": "I can't decide whether to buy it unless I see the real thing.",
+    "distractors": [
+     "うちに",
+     "ものの",
+     "ばかりに"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-monoda",
+  "category": "grammar",
+  "level": "N2",
+  "title": "ものだ / ことだ",
+  "meaning": "ものだ: general truth / nostalgia (Vたものだ) / should (social norm) ・ ことだ: (advice) you should",
+  "formation": "Vる + ものだ (norm) ・ Vた + ものだ (used to) ・ Vる / Vない + ことだ (advice)",
+  "register": "Neutral",
+  "nuance": "ものだ: what people generally do or what's naturally true (人は変わるものだ), the social norm (目上の人には敬語を使うものだ), or nostalgia (よく遊んだものだ). ことだ: direct personal advice from the speaker ('the best thing is to…').",
+  "compareWith": [],
+  "comparisonNotes": "ものだ = general and social, not addressed to a specific person. ことだ = specific advice to the listener. 合格したければ、毎日勉強することだ is advice. 学生は勉強するものだ is a general norm.",
+  "examples": [
+   {
+    "ja": "子どものころは、よくこの川で泳いだものだ。",
+    "en": "As a child, I often used to swim in this river."
+   },
+   {
+    "ja": "風邪を早く治したいなら、よく寝ることだ。",
+    "en": "If you want to get over your cold fast, the best thing is to sleep well."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-monoda-1",
+    "sentence": "日本語が上手になりたければ、毎日少しでも日本語を使う（　　）。",
+    "hint": "(advice to the listener) the best thing to do is…",
+    "answer": "ことだ",
+    "accept": [
+     {
+      "answer": "ことです",
+      "note": "Polite — correct."
+     },
+     {
+      "answer": "べきだ",
+      "note": "'Should' — correct, stronger."
+     },
+     {
+      "answer": "といい",
+      "note": "'It's good to' — correct."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "ものだ",
+      "note": "Grammatical but generalizes ('one naturally uses Japanese daily'). It isn't direct advice to you."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "わけだ",
+      "why": "わけだ = 'that's why'. It's a conclusion, not advice.",
+      "itemId": "g-wakeda"
+     }
+    ],
+    "explanation": "Conditional (〜たければ) + direct advice → ことだ.",
+    "translation": "If you want to get good at Japanese, the thing to do is use it every day, even just a little.",
+    "distractors": [
+     "ものだ",
+     "わけだ",
+     "はずだ"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "g-monoda-2",
+    "sentence": "子どものころは、暗くなるまで外で遊んだ（　　）。",
+    "hint": "used to (nostalgic recollection)",
+    "answer": "ものだ",
+    "accept": [
+     {
+      "answer": "ものです",
+      "note": "Polite — correct."
+     },
+     {
+      "answer": "もんだ",
+      "note": "Casual — correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ことだ",
+      "why": "Vたことだ isn't the nostalgia pattern. ことだ gives advice.",
+      "itemId": "g-monoda"
+     }
+    ],
+    "explanation": "Vた + ものだ = nostalgic habitual past.",
+    "translation": "When I was a kid, I used to play outside until it got dark.",
+    "distractors": [
+     "ことだ",
+     "わけだ",
+     "はずだ"
+    ],
+    "difficulty": 1
+   }
+  ]
+ },
+ {
+  "id": "g-tsuideni",
+  "category": "grammar",
+  "level": "N2",
+  "title": "ついでに / がてら / かたがた",
+  "meaning": "while (doing A), also (do B)",
+  "formation": "Vる/Vた / Nの + ついでに ・ V-stem / N + がてら ・ N + かたがた",
+  "register": "ついでに: neutral; がてら: neutral-written; かたがた: very formal (letters, business)",
+  "nuance": "ついでに: B is done taking advantage of A (A is the main purpose). がてら: doing A also serves as B (often walking or going out: 散歩がてら). かたがた: formal, used with visiting or greeting nouns (お礼かたがた, ご挨拶かたがた).",
+  "compareWith": [],
+  "examples": [
+   {
+    "ja": "郵便局へ行ったついでに、銀行にも寄った。",
+    "en": "While I was at the post office, I also dropped by the bank."
+   },
+   {
+    "ja": "散歩がてら、パンを買いに行った。",
+    "en": "I went to buy bread as part of a walk."
+   },
+   {
+    "ja": "先日のお礼かたがた、ご挨拶に伺いました。",
+    "en": "I've come to greet you, and also to thank you for the other day."
+   }
+  ],
+  "questions": [
+   {
+    "id": "g-tsuideni-1",
+    "sentence": "先日のお礼（　　）、ご挨拶に伺いました。",
+    "hint": "(very formal) combining purposes — thanks + visit",
+    "answer": "かたがた",
+    "accept": [
+     {
+      "answer": "を兼ねて",
+      "note": "'Combining with' — correct."
+     },
+     {
+      "answer": "も兼ねて",
+      "note": "Correct."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "がてら",
+      "note": "Grammatical with nouns, but too casual for お礼/ご挨拶. かたがた is the formal letter style."
+     },
+     {
+      "answer": "のついでに",
+      "note": "Implies the thanks is just a side-effect, which is rude in this context."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ながら",
+      "why": "ながら needs a V-stem (simultaneous actions). お礼ながら ✗."
+     }
+    ],
+    "explanation": "Formal visit or greeting nouns → かたがた.",
+    "translation": "I've come to pay my respects, and also to thank you for the other day.",
+    "distractors": [
+     "ながら",
+     "ついでに",
+     "あげく"
+    ],
+    "difficulty": 3
+   },
+   {
+    "id": "g-tsuideni-2",
+    "sentence": "駅まで散歩（　　）、パン屋に寄ってきた。",
+    "hint": "while (going for a walk), also (did B) — attaches to N directly",
+    "answer": "がてら",
+    "accept": [
+     {
+      "answer": "のついでに",
+      "note": "Correct."
+     },
+     {
+      "answer": "を兼ねて",
+      "note": "Correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "かたがた",
+      "why": "かたがた is formal and used with greeting or visit nouns. It's odd with a casual walk."
+     }
+    ],
+    "explanation": "Casual 'combining activities' with a movement noun (散歩) → がてら.",
+    "translation": "I went for a walk to the station and dropped into the bakery on the way.",
+    "distractors": [
+     "かたがた",
+     "ながら",
+     "あげく"
+    ],
+    "difficulty": 2
+   }
+  ]
+ }
+]

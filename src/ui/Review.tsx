@@ -34,10 +34,11 @@ export function Review() {
   const lastId = useRef<string | null>(null)
   const inputRef = useRef<HTMLInputElement>(null)
 
+  // `tick` bumps after each rating so the queue is rebuilt from fresh card states
+  const [tick, setTick] = useState(0)
   const queue = useMemo(
     () => buildQueue(catalog, db.cards, db.logs, db.settings, filter),
-    // recompute whenever the current card changes (after each rating) or the filter changes
-    [current?.q.id, filter, db.logs.length, catalog],
+    [tick, filter, catalog],
   )
 
   function pickNext() {
@@ -54,14 +55,7 @@ export function Review() {
     setTimeout(() => inputRef.current?.focus(), 0)
   }
 
-  useEffect(() => {
-    if (!current) pickNext()
-  }, [queue])
-
-  useEffect(() => {
-    localStorage.setItem('reviewFilter', JSON.stringify(filter))
-    setCurrent(null)
-  }, [filter])
+  useEffect(pickNext, [queue])
 
   function reveal(given = input) {
     if (!current || g) return
@@ -77,7 +71,7 @@ export function Review() {
     lastId.current = current.q.id
     await recordReview(current.q, current.item, input, g, correct, r)
     setBusy(false)
-    setCurrent(null)
+    setTick((t) => t + 1)
   }
 
   // desktop shortcuts: 1-4 to rate after reveal
@@ -92,7 +86,11 @@ export function Review() {
     return () => window.removeEventListener('keydown', h)
   })
 
-  const toggle = (c: Category) => setFilter((f) => (f.includes(c) ? f.filter((x) => x !== c) : [...f, c]))
+  const toggle = (c: Category) => {
+    const next = filter.includes(c) ? filter.filter((x) => x !== c) : [...filter, c]
+    localStorage.setItem('reviewFilter', JSON.stringify(next))
+    setFilter(next)
+  }
   const dueNowCount = queue.due.filter((e) => new Date(db.cards[e.q.id].dueAt).getTime() <= Date.now()).length
   const suggested = g ? (g.kind === 'unknown' ? (self ? 3 : 1) : suggestRating(g.kind)) : 0
   const needsSelf = g?.kind === 'unknown' && self === null

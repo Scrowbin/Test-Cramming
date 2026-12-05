@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'preact/hooks'
+import { useMemo, useState } from 'preact/hooks'
 import {
   abandonExam,
   catalog,
@@ -13,11 +13,11 @@ import {
   startExam,
   useApp,
 } from '../state'
-import { grade, isCorrect } from '../grading/grade'
+import { isCorrect } from '../grading/grade'
 import type { GradeResult } from '../types'
 import { CATEGORIES, CATEGORY_LABEL } from '../types'
-import { CatTag, Explanation, Sentence, onEnter } from './common'
-import { gradeMc, mcOptions } from './mc'
+import { CatTag, Explanation, Sentence } from './common'
+import { examOptions, gradeMc } from './mc'
 
 const WAVES = [20, 30, 50]
 
@@ -152,11 +152,10 @@ function ExamRunView() {
   const [input, setInput] = useState('')
   const [g, setG] = useState<GradeResult | null>(null)
   const [waveBreak, setWaveBreak] = useState(false)
-  const inputRef = useRef<HTMLInputElement>(null)
 
   const entry = currentId ? catalog.qById.get(currentId) : undefined
-  // mock-JLPT style: every question is multiple choice (free input only if no options can be built)
-  const options = useMemo(() => (entry ? mcOptions(entry.q, entry.item) : null), [currentId])
+  // mock-JLPT style: every question is multiple choice
+  const options = useMemo(() => (entry ? examOptions(entry.q, entry.item) : []), [currentId])
   const idx = currentId ? order.indexOf(currentId) : total
   const waveNo = Math.floor(idx / run.waveSize) + 1
   const waves = Math.max(1, Math.ceil(total / run.waveSize))
@@ -164,13 +163,9 @@ function ExamRunView() {
   const waveLen = Math.min(run.waveSize, total - (waveNo - 1) * run.waveSize)
   const done = currentId !== null && currentId in run.results
 
-  useEffect(() => {
-    if (!g && !waveBreak) setTimeout(() => inputRef.current?.focus(), 0)
-  }, [currentId, waveBreak])
-
   function submit(given: string) {
     if (!entry || g) return
-    const res = options ? gradeMc(entry.q, given) : grade(entry.q, given)
+    const res = gradeMc(entry.q, given)
     setInput(given)
     setG(res)
     const ok = isCorrect(res.kind)
@@ -286,7 +281,7 @@ function ExamRunView() {
         </div>
         {!g && <Sentence text={entry.q.sentence} />}
 
-        {!g && options && (
+        {!g && (
           <>
             <div class="options">
               {options.map((o, k) => (
@@ -303,37 +298,6 @@ function ExamRunView() {
             </div>
           </>
         )}
-        {!g && !options && (
-          <>
-            <input
-              ref={inputRef}
-              class="answer"
-              lang="ja"
-              value={input}
-              placeholder={
-                entry.q.strict
-                  ? 'Type the reading in kana'
-                  : entry.q.hint?.includes('in kanji')
-                    ? 'Type it in kanji'
-                    : 'Type your answer'
-              }
-              autocomplete="off"
-              autocapitalize="off"
-              spellcheck={false}
-              onInput={(e) => setInput((e.target as HTMLInputElement).value)}
-              onKeyDown={onEnter(() => submit(input))}
-            />
-            <div class="row">
-              <button class="secondary" onClick={() => submit('')}>
-                Don't know
-              </button>
-              <button class="primary" onClick={() => submit(input)}>
-                Check
-              </button>
-            </div>
-          </>
-        )}
-
         {g && (
           <>
             <Explanation q={entry.q} item={entry.item} g={g} given={input.trim()} />

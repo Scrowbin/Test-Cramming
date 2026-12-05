@@ -100,3 +100,26 @@ export function gradeMc(q: Question, given: string): GradeResult {
 
 /** Similar-word items are always multiple choice outside free-recall tests. */
 export const alwaysMc = (q: Question, item: Item) => item.category === 'confusable' && !q.strict
+
+/**
+ * Exam options: always 4 choices when the bank allows it. Falls back to answers from other
+ * questions (same category first) when an item, e.g. a personal one, has too few wrong answers.
+ */
+export function examOptions(q: Question, item: Item): string[] {
+  const base = mcOptions(q, item)
+  if (base && base.length >= 4) return base
+  const target = q.strict ? (q.reading ?? q.answer) : q.answer
+  const taken = new Set((base ?? [target]).map(key))
+  for (const a of [...(q.accept ?? []), ...(q.nuance ?? [])]) taken.add(key(q.strict ? (a.reading ?? a.answer) : a.answer))
+  const opts = [...(base ?? [target])]
+  const others = shuffle(catalog.questions.filter((x) => x.q.id !== q.id && !!x.q.strict === !!q.strict))
+  others.sort((a, b) => Number(b.item.category === item.category) - Number(a.item.category === item.category))
+  for (const o of others) {
+    if (opts.length >= 4) break
+    const cand = q.strict ? (o.q.reading ?? o.q.answer) : o.q.answer
+    if (taken.has(key(cand))) continue
+    taken.add(key(cand))
+    opts.push(cand)
+  }
+  return shuffle(opts)
+}

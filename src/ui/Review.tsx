@@ -6,6 +6,7 @@ import { fmtInterval, previewIntervals } from '../srs/scheduler'
 import type { Category, GradeResult } from '../types'
 import { CATEGORIES, CATEGORY_LABEL } from '../types'
 import { CatTag, Explanation, KnownToggle, Sentence, onEnter } from './common'
+import { alwaysMc, gradeMc, mcOptions } from './mc'
 
 const RATINGS = [
   { r: 1, label: 'Again' },
@@ -57,9 +58,15 @@ export function Review() {
 
   useEffect(pickNext, [queue])
 
+  // similar-word items are always multiple choice
+  const options = useMemo(
+    () => (current && alwaysMc(current.q, current.item) ? mcOptions(current.q, current.item) : null),
+    [current],
+  )
+
   function reveal(given = input) {
     if (!current || g) return
-    const res = grade(current.q, given)
+    const res = options ? gradeMc(current.q, given) : grade(current.q, given)
     setG(res)
     previewIntervals(db.settings, db.cards[current.q.id]).then(setPreview)
   }
@@ -143,7 +150,24 @@ export function Review() {
           {!g && <Sentence text={current.q.sentence} />}
           {current.q.hint && !g && <p class="hint">{current.q.hint}</p>}
 
-          {!g && (
+          {!g && options && (
+            <>
+              <div class="options">
+                {options.map((o) => (
+                  <button class="option" lang="ja" onClick={() => { setInput(o); reveal(o) }}>
+                    {o}
+                  </button>
+                ))}
+              </div>
+              <div class="row">
+                <button class="secondary" onClick={() => { setInput(''); reveal('') }}>
+                  Don't know
+                </button>
+              </div>
+            </>
+          )}
+
+          {!g && !options && (
             <>
               <input
                 ref={inputRef}

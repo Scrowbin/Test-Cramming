@@ -91,7 +91,7 @@ export interface LogEntry {
   itemId: string
   category: Category
   ts: number
-  source: 'review' | 'test'
+  source: 'review' | 'test' | 'exam'
   given: string
   kind: GradeKind
   correct: boolean
@@ -133,3 +133,34 @@ export const DEFAULT_SETTINGS: Settings = {
   desiredRetention: 0.9,
   known: [],
 }
+
+/** Full-bank exam: every question once, in waves. Weights only change when a whole run is finished. */
+export interface ExamRun {
+  id: string
+  startedAt: number
+  waveSize: number
+  /** question ids in the order they are asked */
+  order: string[]
+  /** qid → answered correctly */
+  results: Record<string, boolean>
+}
+
+export interface ExamSummary {
+  id: string
+  startedAt: number
+  finishedAt: number
+  total: number
+  correct: number
+  removed: number
+}
+
+export interface ExamData {
+  /** qid → chance (0–1) of being included in the next exam. Missing = 1. */
+  weights: Record<string, number>
+  /** qids taken out of the exam bank */
+  removed: string[]
+  run: ExamRun | null
+  history: ExamSummary[]
+}
+
+export const EMPTY_EXAM: ExamData = { weights: {}, removed: [], run: null, history: [] }

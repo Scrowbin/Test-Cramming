@@ -4,10 +4,10 @@ import { buildCatalog } from './data/content'
 import type { CardState, DB } from './data/store'
 import { clearDB, loadDB, save } from './data/store'
 import { rate } from './srs/scheduler'
-import type { GradeResult, Item, LogEntry, Question, Settings, TestRecord } from './types'
-import { DEFAULT_SETTINGS } from './types'
+import type { ExamRun, GradeResult, Item, LogEntry, Question, Settings, TestRecord } from './types'
+import { DEFAULT_SETTINGS, EMPTY_EXAM } from './types'
 
-export let db: DB = { cards: {}, logs: [], tests: [], personal: [], settings: DEFAULT_SETTINGS }
+export let db: DB = { cards: {}, logs: [], tests: [], personal: [], settings: DEFAULT_SETTINGS, exam: EMPTY_EXAM }
 export let catalog: Catalog = buildCatalog([])
 
 const listeners = new Set<() => void>()
@@ -139,5 +139,98 @@ export function isKnown(itemId: string) {
 export async function saveSettings(s: Settings) {
   db.settings = s
   await save(db, 'settings')
+  emit()
+}
+
+// ---------------------------------------------------------------- full-bank exam
+
+/** Weight changes applied when a whole exam run is completed. */
+export const EXAM_RIGHT_FACTOR = 0.5
+export const EXAM_MIN_WEIGHT = 0.1
+
+/** Questions eligible for the exam: not removed, not in a "known" item. */
+export function examPool() {
+  const removed = new Set(db.exam.removed)
+  const known = new Set(db.settings.known ?? [])
+  return catalog.questions.filter(({ q, item }) => !removed.has(q.id) && !known.has(item.id))
+}
+
+export const examWeight = (qid: string) => db.exam.weights[qid] ?? 1
+
+export async function startExam(waveSize: number, weighted: boolean): Promise<ExamRun | null> {
+  const pool = examPool()
+  let picked = weighted ? pool.filter(({ q }) => Math.random() < examWeight(q.id)) : pool
+  if (!picked.length) picked = pool
+  if (!picked.length) return null
+  const order = picked.map(({ q }) => q.id)
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1))
+    ;[order[i], order[j]] = [order[j], order[i]]
+  }
+  const run: ExamRun = { id: String(Date.now()), startedAt: Date.now(), waveSize, order, results: {} }
+  db.exam = { ...db.exam, run }
+  await save(db, 'exam')
+  emit()
+  return run
+}
+
+/** Logs the answer for stats; a wrong answer also goes back into review as Again (like Test). */
+export async function recordExamAnswer(q: Question, item: Item, given: string, g: GradeResult, correct: boolean) {
+  const run = db.exam.run
+  if (!run) return
+  run.results[q.id] = correct
+  db.logs.push(logEntry(q, item, given, g, correct, 'exam'))
+  if (!correct) db.cards[q.id] = await rate(db.settings, db.cards[q.id], 1)
+  await save(db, 'exam', 'logs', 'cards')
+  emit()
+}
+
+export async function setExamRemoved(qid: string, removed: boolean) {
+  const s = new Set(db.exam.removed)
+  if (removed) s.add(qid)
+  else s.delete(qid)
+  db.exam = { ...db.exam, removed: [...s] }
+  await save(db, 'exam')
+  emit()
+}
+
+export async function restoreAllExam() {
+  db.exam = { ...db.exam, removed: [] }
+  await save(db, 'exam')
+  emit()
+}
+
+/** Only a completed run changes weights: right → less likely next time, wrong → back to always included. */
+export async function finishExam() {
+  const run = db.exam.run
+  if (!run) return
+  const weights = { ...db.exam.weights }
+  for (const [qid, ok] of Object.entries(run.results)) {
+    weights[qid] = ok ? Math.max(EXAM_MIN_WEIGHT, (weights[qid] ?? 1) * EXAM_RIGHT_FACTOR) : 1
+  }
+  const removedSet = new Set(db.exam.removed)
+  const summary = {
+    id: run.id,
+    startedAt: run.startedAt,
+    finishedAt: Date.now(),
+    total: run.order.length,
+    correct: Object.values(run.results).filter(Boolean).length,
+    removed: run.order.filter((id) => removedSet.has(id)).length,
+  }
+  db.exam = { ...db.exam, weights, run: null, history: [...db.exam.history, summary] }
+  await save(db, 'exam')
+  emit()
+}
+
+/** Stop without finishing: answers stay in your stats, but exam weights are untouched. */
+export async function abandonExam() {
+  db.exam = { ...db.exam, run: null }
+  await save(db, 'exam')
+  emit()
+}
+
+export async function resetExamWeights() {
+  db.exam = { ...db.exam, weights: {} }
+  await save(db, 'exam')
   emit()
 }

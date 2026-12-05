@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'preact/hooks'
 import { Review } from './ui/Review'
 import { Test } from './ui/Test'
+import { Exam } from './ui/Exam'
 import { Stats } from './ui/Stats'
 import { Browse, ItemDetail } from './ui/Browse'
 import { Add } from './ui/Add'
@@ -35,6 +36,9 @@ export function App() {
     case 'test':
       page = <Test key={route} />
       break
+    case 'exam':
+      page = <Exam />
+      break
     case 'stats':
       page = <Stats />
       break
@@ -64,7 +68,7 @@ export function App() {
       <main>{page}</main>
       <nav class="tabs">
         {TABS.map((t) => (
-          <a href={`#/${t.path}`} class={head === t.path || (t.path === 'review' && !head) ? 'on' : ''}>
+          <a href={`#/${t.path}`} class={head === t.path || (t.path === 'review' && !head) || (t.path === 'test' && head === 'exam') ? 'on' : ''}>
             <span class="icon">{t.icon}</span>
             <span>{t.label}</span>
           </a>

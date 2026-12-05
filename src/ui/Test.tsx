@@ -2,11 +2,11 @@ import { useEffect, useRef, useState } from 'preact/hooks'
 import { catalog, db, markTestAnswerCorrect, recordTest, useApp, type TestAnswer } from '../state'
 import type { CardState } from '../data/store'
 import { grade, isCorrect } from '../grading/grade'
-import { key } from '../grading/normalize'
 import { categoryStats, weaknessScores } from '../stats/weakness'
 import type { Category, Item, Level, Question, TestConfig } from '../types'
 import { CATEGORIES, CATEGORY_LABEL } from '../types'
 import { CatTag, Explanation, Ja, Sentence, onEnter, shuffle } from './common'
+import { gradeMc, mcOptions } from './mc'
 
 type Entry = { q: Question; item: Item; options: string[] | null }
 
@@ -18,33 +18,6 @@ const DEFAULT_CFG: TestConfig = {
   format: 'mixed',
   source: 'random',
   minutes: 0,
-}
-
-/** Multiple-choice options: answer + explicit distractors, else known wrong answers, else sibling answers. */
-function mcOptions(q: Question, item: Item): string[] | null {
-  const seen = new Set([key(q.answer)])
-  const opts: string[] = []
-  const push = (s: string) => {
-    const k = key(s)
-    if (!k || seen.has(k)) return
-    seen.add(k)
-    opts.push(s)
-  }
-  for (const d of q.distractors ?? []) push(d)
-  for (const w of q.wrong ?? []) push(w.answer)
-  if (opts.length < 3) {
-    // valid alternatives must never be distractors
-    for (const a of [...(q.accept ?? []), ...(q.nuance ?? [])]) seen.add(key(a.answer))
-    const siblings = shuffle(
-      catalog.questions.filter((x) => x.item.category === item.category && x.item.id !== item.id && !x.q.strict),
-    )
-    for (const s of siblings) {
-      if (opts.length >= 3) break
-      push(s.q.answer)
-    }
-  }
-  if (opts.length < 2) return null
-  return shuffle([q.answer, ...opts.slice(0, 3)])
 }
 
 function buildTest(cfg: TestConfig): Entry[] {
@@ -121,15 +94,7 @@ export function Test() {
     const now = Date.now()
     const res = entries.map((e, k) => {
       const given = answers[k] ?? ''
-      let g
-      if (e.options) {
-        const w = e.q.wrong?.find((x) => key(x.answer) === key(given))
-        g = !given
-          ? { kind: 'empty' as const }
-          : key(given) === key(e.q.answer)
-            ? { kind: 'correct' as const, matched: e.q.answer }
-            : { kind: 'wrong' as const, matched: given, note: w?.why, confusedItemId: w?.itemId }
-      } else g = grade(e.q, given)
+      const g = e.options ? gradeMc(e.q, given) : grade(e.q, given)
       return { q: e.q, item: e.item, given, grade: g, correct: isCorrect(g.kind) ?? false, mc: !!e.options, ts: now }
     })
     const correct = res.filter((r) => r.correct).length
@@ -163,6 +128,14 @@ export function Test() {
     return (
       <div class="page">
         <h2>Test</h2>
+        <a class="card exam-link" href="#/exam">
+          <b>Exam: the whole bank in waves →</b>
+          <span class="muted">
+            {db.exam.run
+              ? `In progress: ${Object.keys(db.exam.run.results).length}/${db.exam.run.order.length} answered. Tap to continue.`
+              : 'Every question once, with feedback after each one and the option to remove it from the bank.'}
+          </span>
+        </a>
         <p class="muted">
           Exam-style: no feedback until the end. Wrong answers are sent back into your review queue.
         </p>

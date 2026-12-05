@@ -1,6 +1,6 @@
 import { get, set, del } from 'idb-keyval'
-import type { Item, LogEntry, Settings, TestRecord } from '../types'
-import { DEFAULT_SETTINGS } from '../types'
+import type { ExamData, Item, LogEntry, Settings, TestRecord } from '../types'
+import { DEFAULT_SETTINGS, EMPTY_EXAM } from '../types'
 
 /** Opaque ts-fsrs card object (structured-cloneable). */
 export type CardState = Record<string, any> & { dueAt: Date; lapses: number; reps: number; state: number }
@@ -11,9 +11,10 @@ export interface DB {
   tests: TestRecord[]
   personal: Item[]
   settings: Settings
+  exam: ExamData
 }
 
-const KEYS = ['cards', 'logs', 'tests', 'personal', 'settings'] as const
+const KEYS = ['cards', 'logs', 'tests', 'personal', 'settings', 'exam'] as const
 
 /** Fill defaults; the short-lived ☆ "starred" list meant "I know this", so fold it into `known`. */
 function migrateSettings(raw: (Partial<Settings> & { starred?: string[] }) | undefined): Settings {
@@ -24,13 +25,14 @@ function migrateSettings(raw: (Partial<Settings> & { starred?: string[] }) | und
 }
 
 export async function loadDB(): Promise<DB> {
-  const [cards, logs, tests, personal, settings] = await Promise.all(KEYS.map((k) => get(k)))
+  const [cards, logs, tests, personal, settings, exam] = await Promise.all(KEYS.map((k) => get(k)))
   return {
     cards: cards ?? {},
     logs: logs ?? [],
     tests: tests ?? [],
     personal: personal ?? [],
     settings: migrateSettings(settings),
+    exam: { ...EMPTY_EXAM, ...(exam ?? {}) },
   }
 }
 
@@ -63,6 +65,7 @@ export function parseImport(text: string): DB {
     tests: raw.tests ?? [],
     personal: raw.personal ?? [],
     settings: migrateSettings(raw.settings),
+    exam: { ...EMPTY_EXAM, ...(raw.exam ?? {}) },
   }
 }
 

@@ -200,3 +200,12 @@ details.result[open] summary { margin-bottom: 8px; }
 }
 .known-btn.on { color: #15803d; border-color: #15803d; font-weight: 600; }
 .tag.known { background: #dcfce7; color: #15803d; }
+
+/* exam */
+.exam-link { display: flex; flex-direction: column; gap: 4px; text-decoration: none; color: inherit; border: 2px solid var(--accent); }
+.exam-actions { display: flex; gap: 8px; margin-top: 12px; }
+.exam-actions button { flex: 1; }
+.exam-actions .secondary.on { border-color: #b91c1c; color: #b91c1c; font-weight: 600; }
+.removed-row { display: flex; gap: 8px; align-items: center; justify-content: space-between; border-top: 1px solid color-mix(in srgb, var(--muted) 30%, transparent); padding: 8px 0; }
+.removed-row .sentence { font-size: 1rem; margin: 0; }
+.center { text-align: center; }

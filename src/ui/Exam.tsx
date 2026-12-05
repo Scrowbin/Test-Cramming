@@ -284,7 +284,6 @@ function ExamRunView() {
           <CatTag item={entry.item} />
         </div>
         {!g && <Sentence text={entry.q.sentence} />}
-        {!g && entry.q.hint && <p class="hint">{entry.q.hint}</p>}
 
         {!g && options && (
           <>
@@ -309,7 +308,13 @@ function ExamRunView() {
               class="answer"
               lang="ja"
               value={input}
-              placeholder={entry.q.strict ? 'Type the reading in kana' : 'Type your answer'}
+              placeholder={
+                entry.q.strict
+                  ? 'Type the reading in kana'
+                  : entry.q.hint?.includes('in kanji')
+                    ? 'Type it in kanji'
+                    : 'Type your answer'
+              }
               autocomplete="off"
               autocapitalize="off"
               spellcheck={false}

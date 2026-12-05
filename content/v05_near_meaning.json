@@ -1,0 +1,434 @@
+[
+ {
+  "id": "v-near-cause",
+  "category": "confusable",
+  "level": "N2",
+  "title": "原因 / 理由 / 動機 / 根拠",
+  "meaning": "cause / reason / motive / grounds",
+  "nuance": "原因 = the cause of an event (事故の原因). 理由 = the reason someone gives (遅刻の理由). 動機 = the motive behind an action. 根拠 = grounds or evidence for a claim.",
+  "compareWith": [],
+  "comparisonNotes": "Events have a 原因, people give a 理由, actions have a 動機, claims need a 根拠.",
+  "questions": [
+   {
+    "id": "v-near-cause-1",
+    "sentence": "警察は事故の（　　）を調べている。",
+    "hint": "cause (of an event)",
+    "answer": "原因",
+    "reading": "げんいん",
+    "explanation": "An event's cause → 原因.",
+    "translation": "Police are investigating the cause of the accident.",
+    "distractors": [
+     "動機",
+     "根拠",
+     "理由"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "動機",
+      "why": "動機 = a person's motive, not an accident's cause."
+     }
+    ]
+   },
+   {
+    "id": "v-near-cause-2",
+    "sentence": "遅刻した（　　）を説明しなさい。",
+    "hint": "reason (someone gives)",
+    "answer": "理由",
+    "reading": "りゆう",
+    "explanation": "Reason given → 理由.",
+    "translation": "Explain why you were late.",
+    "distractors": [
+     "動機",
+     "根拠",
+     "目的"
+    ],
+    "difficulty": 2,
+    "nuance": [
+     {
+      "answer": "原因",
+      "note": "Possible, but sounds like analysing an event rather than asking for an excuse."
+     }
+    ]
+   },
+   {
+    "id": "v-near-cause-3",
+    "sentence": "犯人が事件を起こした（　　）は、まだ分かっていない。",
+    "hint": "motive",
+    "answer": "動機",
+    "reading": "どうき",
+    "explanation": "Motive behind an action → 動機.",
+    "translation": "The culprit's motive is still unknown.",
+    "distractors": [
+     "根拠",
+     "原因",
+     "目標"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "理由",
+      "note": "Also natural."
+     }
+    ]
+   },
+   {
+    "id": "v-near-cause-4",
+    "sentence": "その主張には科学的な（　　）がない。",
+    "hint": "grounds, evidence",
+    "answer": "根拠",
+    "reading": "こんきょ",
+    "explanation": "Grounds for a claim → 根拠.",
+    "translation": "That claim has no scientific basis.",
+    "distractors": [
+     "動機",
+     "原因",
+     "目的"
+    ],
+    "difficulty": 2
+   }
+  ],
+  "tags": [
+   "near-meaning"
+  ]
+ },
+ {
+  "id": "v-near-aim",
+  "category": "confusable",
+  "level": "N2",
+  "title": "目的 / 目標 / 手段 / 手順 / 方法",
+  "meaning": "purpose / target / means / procedure / method",
+  "nuance": "目的 = purpose (why). 目標 = a concrete target to reach. 手段 = a means to an end (目的のためには手段を選ばない). 手順 = the order of steps. 方法 = a method or way.",
+  "compareWith": [],
+  "comparisonNotes": "目的 = why; 目標 = how far; 手段 = with what; 手順 = in what order.",
+  "questions": [
+   {
+    "id": "v-near-aim-1",
+    "sentence": "毎日三キロ走ることを（　　）にしている。",
+    "hint": "target (concrete)",
+    "answer": "目標",
+    "reading": "もくひょう",
+    "explanation": "A concrete goal → 目標.",
+    "translation": "My goal is to run three kilometres every day.",
+    "distractors": [
+     "手段",
+     "手順",
+     "根拠"
+    ],
+    "difficulty": 2,
+    "nuance": [
+     {
+      "answer": "目的",
+      "note": "目的 is the purpose (why). A daily 3 km is a target."
+     }
+    ]
+   },
+   {
+    "id": "v-near-aim-2",
+    "sentence": "今回の旅行の（　　）は観光ではなく仕事だ。",
+    "hint": "purpose",
+    "answer": "目的",
+    "reading": "もくてき",
+    "explanation": "Purpose → 目的.",
+    "translation": "The purpose of this trip is work, not sightseeing.",
+    "distractors": [
+     "目標",
+     "手段",
+     "手順"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "v-near-aim-3",
+    "sentence": "彼は勝つためなら（　　）を選ばない。",
+    "hint": "means",
+    "answer": "手段",
+    "reading": "しゅだん",
+    "explanation": "手段を選ばない = by any means.",
+    "translation": "He'll do anything to win.",
+    "distractors": [
+     "手順",
+     "目標",
+     "根拠"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "方法",
+      "note": "Possible."
+     }
+    ]
+   },
+   {
+    "id": "v-near-aim-4",
+    "sentence": "マニュアルの（　　）に従って機械を操作してください。",
+    "hint": "procedure (order of steps)",
+    "answer": "手順",
+    "reading": "てじゅん",
+    "explanation": "Order of steps → 手順.",
+    "translation": "Operate the machine following the steps in the manual.",
+    "distractors": [
+     "手段",
+     "目標",
+     "目的"
+    ],
+    "difficulty": 2
+   }
+  ],
+  "tags": [
+   "near-meaning"
+  ]
+ },
+ {
+  "id": "v-near-exp",
+  "category": "confusable",
+  "level": "N2",
+  "title": "経験 / 体験 / 経歴",
+  "meaning": "experience / hands-on experience / career history",
+  "nuance": "経験 = experience accumulated (実務経験). 体験 = experiencing something first-hand, often once (体験学習). 経歴 = a person's career record.",
+  "compareWith": [],
+  "comparisonNotes": "体験 is a single hands-on event; 経験 builds up over time.",
+  "questions": [
+   {
+    "id": "v-near-exp-1",
+    "sentence": "夏休みに、農業を（　　）できるツアーに参加した。",
+    "hint": "hands-on experience",
+    "answer": "体験",
+    "reading": "たいけん",
+    "explanation": "First-hand, one-off → 体験.",
+    "translation": "In the summer holidays I joined a tour where you can try farming.",
+    "distractors": [
+     "経歴",
+     "経過",
+     "実験"
+    ],
+    "difficulty": 2,
+    "nuance": [
+     {
+      "answer": "経験",
+      "note": "Grammatical, but 体験 fits a one-time hands-on activity."
+     }
+    ]
+   },
+   {
+    "id": "v-near-exp-2",
+    "sentence": "この仕事には五年以上の実務（　　）が必要だ。",
+    "hint": "(work) experience",
+    "answer": "経験",
+    "reading": "けいけん",
+    "explanation": "Accumulated experience → 経験.",
+    "translation": "This job requires at least five years of practical experience.",
+    "distractors": [
+     "体験",
+     "経歴",
+     "経過"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "体験",
+      "why": "実務体験 isn't the term."
+     }
+    ]
+   },
+   {
+    "id": "v-near-exp-3",
+    "sentence": "新しい社長は、海外での華やかな（　　）を持つ人だ。",
+    "hint": "career record",
+    "answer": "経歴",
+    "reading": "けいれき",
+    "explanation": "Career history → 経歴.",
+    "translation": "The new president has an impressive career record abroad.",
+    "distractors": [
+     "体験",
+     "経過",
+     "実績"
+    ],
+    "difficulty": 2
+   }
+  ],
+  "tags": [
+   "near-meaning"
+  ]
+ },
+ {
+  "id": "v-near-change",
+  "category": "confusable",
+  "level": "N2",
+  "title": "増加 / 上昇 / 拡大 / 減少 / 低下",
+  "meaning": "increase / rise / expansion / decrease / decline",
+  "nuance": "増加 = increase in number or amount (人口が増加). 上昇 = rise in level (気温・物価・順位). 拡大 = expand in size or scope (事業・被害). 減少 ↔ 増加. 低下 ↔ 上昇 (能力・質・気温).",
+  "compareWith": [],
+  "comparisonNotes": "Numbers → 増加 / 減少. Levels → 上昇 / 低下. Scope → 拡大 / 縮小.",
+  "questions": [
+   {
+    "id": "v-near-change-1",
+    "sentence": "この町の人口は年々（　　）している。",
+    "hint": "increase (numbers)",
+    "answer": "増加",
+    "reading": "ぞうか",
+    "explanation": "Numbers → 増加.",
+    "translation": "This town's population is increasing year by year.",
+    "distractors": [
+     "上昇",
+     "拡大",
+     "低下"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "増えて",
+      "note": "Plain verb."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "上昇",
+      "why": "上昇 is for levels (temperature, prices), not head counts."
+     }
+    ]
+   },
+   {
+    "id": "v-near-change-2",
+    "sentence": "昼過ぎから気温が急に（　　）した。",
+    "hint": "rise (level)",
+    "answer": "上昇",
+    "reading": "じょうしょう",
+    "explanation": "Levels → 上昇.",
+    "translation": "The temperature shot up after noon.",
+    "distractors": [
+     "増加",
+     "拡大",
+     "減少"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "増加",
+      "why": "Temperatures rise (上昇). They don't 'increase in number'."
+     }
+    ]
+   },
+   {
+    "id": "v-near-change-3",
+    "sentence": "会社は事業を海外へ（　　）する計画だ。",
+    "hint": "expand (scope)",
+    "answer": "拡大",
+    "reading": "かくだい",
+    "explanation": "Scope → 拡大.",
+    "translation": "The company plans to expand its business overseas.",
+    "distractors": [
+     "増加",
+     "上昇",
+     "低下"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "v-near-change-4",
+    "sentence": "睡眠不足が続くと、集中力が（　　）する。",
+    "hint": "decline (level/ability)",
+    "answer": "低下",
+    "reading": "ていか",
+    "explanation": "Ability or level → 低下.",
+    "translation": "Ongoing lack of sleep lowers your concentration.",
+    "distractors": [
+     "減少",
+     "上昇",
+     "縮小"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "減少",
+      "why": "減少 is for numbers and amounts, not abilities."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "near-meaning"
+  ]
+ },
+ {
+  "id": "v-near-kaku",
+  "category": "confusable",
+  "level": "N2",
+  "title": "確認 / 確保 / 確定 / 確信",
+  "meaning": "check / secure / finalize / be convinced",
+  "nuance": "確認 = check, confirm. 確保 = secure (a seat, safety, staff). 確定 = become final or fixed. 確信 = firm belief.",
+  "compareWith": [],
+  "comparisonNotes": "確保 is about getting hold of something; 確認 is about checking.",
+  "questions": [
+   {
+    "id": "v-near-kaku-1",
+    "sentence": "出かける前に、ガスの元栓が閉まっているか（　　）した。",
+    "hint": "check",
+    "answer": "確認",
+    "reading": "かくにん",
+    "explanation": "Checking → 確認.",
+    "translation": "Before going out, I checked the gas valve was off.",
+    "distractors": [
+     "確保",
+     "確定",
+     "確信"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "v-near-kaku-2",
+    "sentence": "地震に備えて、避難場所と水を（　　）しておこう。",
+    "hint": "secure",
+    "answer": "確保",
+    "reading": "かくほ",
+    "explanation": "Securing → 確保.",
+    "translation": "Let's secure an evacuation spot and water in case of an earthquake.",
+    "distractors": [
+     "確認",
+     "確定",
+     "確信"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "確認",
+      "why": "確認 only checks. 確保 means actually getting them."
+     }
+    ]
+   },
+   {
+    "id": "v-near-kaku-3",
+    "sentence": "開票の結果、彼の当選が（　　）した。",
+    "hint": "became final",
+    "answer": "確定",
+    "reading": "かくてい",
+    "explanation": "Result fixed → 確定.",
+    "translation": "Once the votes were counted, his win was confirmed.",
+    "distractors": [
+     "確認",
+     "確保",
+     "確信"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "v-near-kaku-4",
+    "sentence": "彼女は自分の作品が賞を取ると（　　）していた。",
+    "hint": "was convinced",
+    "answer": "確信",
+    "reading": "かくしん",
+    "explanation": "Firm belief → 確信.",
+    "translation": "She was convinced her work would win a prize.",
+    "distractors": [
+     "確認",
+     "確定",
+     "確保"
+    ],
+    "difficulty": 2
+   }
+  ],
+  "tags": [
+   "near-meaning"
+  ]
+ }
+]

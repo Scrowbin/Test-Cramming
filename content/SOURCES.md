@@ -48,6 +48,12 @@ The user supplied scanned PDFs in `mats/` (git-ignored, never published):
 Questions whose answers differ only in kanji with the same reading (士/師, 署/所, 機/器, 早める/速める,
 温める/暖める) have no `reading`, so they have to be typed in kanji. The hint says so.
 
+## Money words and near-meaning groups
+
+`f03_money_suffix`, `v04_money_words` and `v05_near_meaning` are original items written for this app:
+料・費・代・賃・金・税, plus price, income, spending, saving and profit words, and near-meaning groups
+(原因/理由/動機/根拠, 目的/目標/手段/手順, 経験/体験/経歴, 増加/上昇/拡大/低下, 確認/確保/確定/確信).
+
 ## Reference checks
 
 Grammar meanings, formation and register were checked against general knowledge of standard

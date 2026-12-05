@@ -17,9 +17,9 @@ A mobile-first study app (it can also be installed as an offline web app):
 |---|---|---|
 | Grammar (contrast sets) | 142 | 212 |
 | Collocations and idioms | 51 | 97 |
-| Similar words, homophones, paraphrase pairs | 33 | 119 |
+| Similar words, homophones, paraphrase pairs, money words | 43 | 159 |
 | Long/short vowels, っ, spelling | 48 | 48 |
-| Word formation | 17 | 136 |
+| Word formation | 20 | 158 |
 
 Each `content/*.json` file is an array of items. **New files are picked up automatically.**
 `npm run validate-content` checks ids, gap markers and cross-references, and runs on every build.

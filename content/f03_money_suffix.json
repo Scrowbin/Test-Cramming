@@ -1,0 +1,497 @@
+[
+ {
+  "id": "f-money-1",
+  "category": "formation",
+  "level": "N2",
+  "title": "お金の接尾語①：〜料・〜費",
+  "meaning": "fee vs expense",
+  "nuance": "料 = a fee you pay to use something or for a service. 費 = a category of expenses.",
+  "compareWith": [
+   "f-suffix-cost"
+  ],
+  "comparisonNotes": "料 = a fee for a service or for using something (手数料, 入場料, 授業料, 送料, 保険料). 費 = expenses of a kind (交通費, 食費, 医療費, 光熱費, 学費, 会費). 代 = the price paid for a specific thing or utility (電気代, 電話代, 食事代, バス代, タクシー代). 賃 = payment for transport or labour, or rent (運賃, 家賃, 電車賃, 賃金). 金 = a sum of money itself (罰金, 敷金, 賞金, 入学金, 保険金). 税 = tax (消費税, 所得税).",
+  "questions": [
+   {
+    "id": "f-money-1-1",
+    "sentence": "美術館の入場（　　）は大人千円です。",
+    "hint": "money suffix (入場料)",
+    "answer": "料",
+    "reading": "りょう",
+    "explanation": "入場料.",
+    "translation": "Museum admission is 1,000 yen for adults.",
+    "distractors": [
+     "費",
+     "代",
+     "賃"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "費",
+      "why": "入場費 isn't a word."
+     }
+    ]
+   },
+   {
+    "id": "f-money-1-2",
+    "sentence": "大学の授業（　　）を払うために、アルバイトをしている。",
+    "hint": "money suffix (授業料)",
+    "answer": "料",
+    "reading": "りょう",
+    "explanation": "授業料.",
+    "translation": "I work part-time to pay my university tuition.",
+    "distractors": [
+     "費",
+     "代",
+     "賃"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "費",
+      "why": "授業費 isn't used. The standard word is 授業料."
+     }
+    ]
+   },
+   {
+    "id": "f-money-1-3",
+    "sentence": "三千円以上買うと、送（　　）が無料になる。",
+    "hint": "money suffix (送料)",
+    "answer": "料",
+    "reading": "りょう",
+    "explanation": "送料.",
+    "translation": "Shipping is free on orders over 3,000 yen.",
+    "distractors": [
+     "代",
+     "費",
+     "賃"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "代",
+      "why": "送代 isn't a word."
+     }
+    ]
+   },
+   {
+    "id": "f-money-1-4",
+    "sentence": "毎月の保険（　　）が引き落とされる。",
+    "hint": "money suffix (保険料 = premium)",
+    "answer": "料",
+    "reading": "りょう",
+    "explanation": "保険料 = premium.",
+    "translation": "The monthly insurance premium is debited.",
+    "distractors": [
+     "金",
+     "費",
+     "代"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "金",
+      "why": "保険金 = the payout you receive, not what you pay each month."
+     }
+    ]
+   },
+   {
+    "id": "f-money-1-5",
+    "sentence": "会社から通勤の交通（　　）が支給される。",
+    "hint": "money suffix (交通費)",
+    "answer": "費",
+    "reading": "ひ",
+    "explanation": "交通費.",
+    "translation": "The company pays my commuting costs.",
+    "distractors": [
+     "代",
+     "料",
+     "賃"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "代",
+      "why": "交通代 isn't a word."
+     }
+    ]
+   },
+   {
+    "id": "f-money-1-6",
+    "sentence": "入院が長引き、医療（　　）がかさんだ。",
+    "hint": "money suffix (医療費)",
+    "answer": "費",
+    "reading": "ひ",
+    "explanation": "医療費.",
+    "translation": "The hospital stay dragged on and medical bills piled up.",
+    "distractors": [
+     "料",
+     "代",
+     "賃"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "料",
+      "why": "医療料 isn't a word."
+     }
+    ]
+   },
+   {
+    "id": "f-money-1-7",
+    "sentence": "冬は暖房を使うので、光熱（　　）が高くなる。",
+    "hint": "money suffix (光熱費 = utility bills)",
+    "answer": "費",
+    "reading": "ひ",
+    "explanation": "光熱費 = utility bills.",
+    "translation": "Utility bills go up in winter with the heating on.",
+    "distractors": [
+     "代",
+     "料",
+     "賃"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "代",
+      "why": "光熱代 isn't standard. Use 光熱費, or 電気代 / ガス代 separately."
+     }
+    ]
+   },
+   {
+    "id": "f-money-1-8",
+    "sentence": "サークルの会（　　）は年間五千円だ。",
+    "hint": "money suffix (会費 = membership fee)",
+    "answer": "費",
+    "reading": "ひ",
+    "explanation": "会費 = membership fee.",
+    "translation": "The club's membership fee is 5,000 yen a year.",
+    "distractors": [
+     "料",
+     "代",
+     "賃"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "料",
+      "why": "会料 isn't a word."
+     }
+    ]
+   },
+   {
+    "id": "f-money-1-9",
+    "sentence": "外食をやめて、食（　　）を節約している。",
+    "hint": "money suffix (食費)",
+    "answer": "費",
+    "reading": "ひ",
+    "explanation": "食費.",
+    "translation": "I've stopped eating out to save on food.",
+    "distractors": [
+     "代",
+     "料",
+     "賃"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "代",
+      "why": "食代 isn't a word. 食事代 is the cost of one meal."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "money"
+  ]
+ },
+ {
+  "id": "f-money-2",
+  "category": "formation",
+  "level": "N2",
+  "title": "お金の接尾語②：〜代・〜賃",
+  "meaning": "price of a thing vs fare / rent",
+  "nuance": "代 = what you pay for a particular thing or service (often everyday). 賃 = fares, rent, wages.",
+  "compareWith": [
+   "f-suffix-cost"
+  ],
+  "comparisonNotes": "料 = a fee for a service or for using something (手数料, 入場料, 授業料, 送料, 保険料). 費 = expenses of a kind (交通費, 食費, 医療費, 光熱費, 学費, 会費). 代 = the price paid for a specific thing or utility (電気代, 電話代, 食事代, バス代, タクシー代). 賃 = payment for transport or labour, or rent (運賃, 家賃, 電車賃, 賃金). 金 = a sum of money itself (罰金, 敷金, 賞金, 入学金, 保険金). 税 = tax (消費税, 所得税).",
+  "questions": [
+   {
+    "id": "f-money-2-1",
+    "sentence": "海外に長電話をして、電話（　　）が高くなった。",
+    "hint": "money suffix (電話代)",
+    "answer": "代",
+    "reading": "だい",
+    "explanation": "電話代.",
+    "translation": "I made long calls abroad and my phone bill went up.",
+    "distractors": [
+     "費",
+     "料",
+     "賃"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "費",
+      "why": "電話費 isn't standard."
+     }
+    ]
+   },
+   {
+    "id": "f-money-2-2",
+    "sentence": "飲み会の食事（　　）はみんなで割り勘にした。",
+    "hint": "money suffix (食事代)",
+    "answer": "代",
+    "reading": "だい",
+    "explanation": "食事代.",
+    "translation": "We split the cost of the meal at the party.",
+    "distractors": [
+     "費",
+     "料",
+     "賃"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "費",
+      "why": "食事費 isn't standard."
+     }
+    ]
+   },
+   {
+    "id": "f-money-2-3",
+    "sentence": "終電を逃して、タクシー（　　）が一万円もかかった。",
+    "hint": "money suffix (タクシー代)",
+    "answer": "代",
+    "reading": "だい",
+    "explanation": "タクシー代.",
+    "translation": "I missed the last train and the taxi cost 10,000 yen.",
+    "distractors": [
+     "賃",
+     "料",
+     "費"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "賃",
+      "why": "タクシー賃 isn't used now."
+     }
+    ]
+   },
+   {
+    "id": "f-money-2-4",
+    "sentence": "寒い冬はガス（　　）が上がる。",
+    "hint": "money suffix (ガス代)",
+    "answer": "代",
+    "reading": "だい",
+    "explanation": "ガス代.",
+    "translation": "The gas bill goes up in cold winters.",
+    "distractors": [
+     "料",
+     "費",
+     "賃"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "料",
+      "why": "ガス料金 is fine, but ガス料 alone isn't used."
+     }
+    ]
+   },
+   {
+    "id": "f-money-2-5",
+    "sentence": "駅に近いので、このアパートは家（　　）が高い。",
+    "hint": "money suffix (家賃 = rent)",
+    "answer": "賃",
+    "reading": "ちん",
+    "explanation": "家賃 = rent.",
+    "translation": "This flat is close to the station, so the rent is high.",
+    "distractors": [
+     "代",
+     "料",
+     "費"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "代",
+      "why": "家代 isn't a word."
+     }
+    ]
+   },
+   {
+    "id": "f-money-2-6",
+    "sentence": "子どもの電車（　　）は大人の半額だ。",
+    "hint": "money suffix (電車賃 = train fare)",
+    "answer": "賃",
+    "reading": "ちん",
+    "explanation": "電車賃 = train fare.",
+    "translation": "Children's train fare is half the adult price.",
+    "distractors": [
+     "料",
+     "費",
+     "金"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "代",
+      "note": "電車代 is also common in speech."
+     }
+    ]
+   },
+   {
+    "id": "f-money-2-7",
+    "sentence": "物価に合わせて、労働者の（　　）金を上げるべきだ。",
+    "hint": "money suffix (賃金 = wages)",
+    "answer": "賃",
+    "reading": "ちん",
+    "explanation": "賃金 = wages.",
+    "translation": "Wages should rise in line with prices.",
+    "distractors": [
+     "代",
+     "料",
+     "費"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "代",
+      "why": "代金 = the price of goods."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "money"
+  ]
+ },
+ {
+  "id": "f-money-3",
+  "category": "formation",
+  "level": "N2",
+  "title": "お金の接尾語③：〜金・〜税（と 代金）",
+  "meaning": "sum of money vs tax",
+  "nuance": "金 = a sum of money itself, often paid once or received (罰金, 敷金, 賞金, 保険金, 寄付金). 税 = tax.",
+  "compareWith": [
+   "f-suffix-cost"
+  ],
+  "comparisonNotes": "料 = a fee for a service or for using something (手数料, 入場料, 授業料, 送料, 保険料). 費 = expenses of a kind (交通費, 食費, 医療費, 光熱費, 学費, 会費). 代 = the price paid for a specific thing or utility (電気代, 電話代, 食事代, バス代, タクシー代). 賃 = payment for transport or labour, or rent (運賃, 家賃, 電車賃, 賃金). 金 = a sum of money itself (罰金, 敷金, 賞金, 入学金, 保険金). 税 = tax (消費税, 所得税).",
+  "questions": [
+   {
+    "id": "f-money-3-1",
+    "sentence": "駐車違反で罰（　　）を払った。",
+    "hint": "money suffix (罰金 = fine)",
+    "answer": "金",
+    "reading": "きん",
+    "explanation": "罰金 = fine.",
+    "translation": "I paid a fine for illegal parking.",
+    "distractors": [
+     "料",
+     "費",
+     "代"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "料",
+      "why": "罰料 isn't a word."
+     }
+    ]
+   },
+   {
+    "id": "f-money-3-2",
+    "sentence": "アパートを借りるとき、敷（　　）として家賃二か月分を払った。",
+    "hint": "money suffix (敷金 = deposit)",
+    "answer": "金",
+    "reading": "きん",
+    "explanation": "敷金 = deposit.",
+    "translation": "When renting the flat, I paid two months' rent as a deposit.",
+    "distractors": [
+     "料",
+     "費",
+     "代"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "f-money-3-3",
+    "sentence": "マラソン大会で優勝して、賞（　　）百万円を手に入れた。",
+    "hint": "money suffix (賞金 = prize money)",
+    "answer": "金",
+    "reading": "きん",
+    "explanation": "賞金 = prize money.",
+    "translation": "I won the marathon and got a million yen in prize money.",
+    "distractors": [
+     "料",
+     "費",
+     "代"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-money-3-4",
+    "sentence": "事故でけがをして、保険会社から保険（　　）が支払われた。",
+    "hint": "money suffix (保険金 = payout)",
+    "answer": "金",
+    "reading": "きん",
+    "explanation": "保険金 = payout.",
+    "translation": "I was injured in an accident and the insurer paid out.",
+    "distractors": [
+     "料",
+     "費",
+     "代"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "料",
+      "why": "保険料 = the premium you pay, not the payout."
+     }
+    ]
+   },
+   {
+    "id": "f-money-3-5",
+    "sentence": "買い物をすると、10％の消費（　　）がかかる。",
+    "hint": "money suffix (消費税)",
+    "answer": "税",
+    "reading": "ぜい",
+    "explanation": "消費税.",
+    "translation": "A 10% consumption tax is added when you shop.",
+    "distractors": [
+     "料",
+     "費",
+     "代"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "f-money-3-6",
+    "sentence": "商品の（　　）金は、届いたときに払えばいい。",
+    "hint": "money suffix (代金 = price, payment for goods)",
+    "answer": "代",
+    "reading": "だい",
+    "explanation": "代金 = price, payment for goods.",
+    "translation": "You can pay for the goods when they arrive.",
+    "distractors": [
+     "賃",
+     "税",
+     "罰"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "賃",
+      "why": "賃金 = wages."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "money"
+  ]
+ }
+]

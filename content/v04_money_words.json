@@ -1,0 +1,508 @@
+[
+ {
+  "id": "v-money-price",
+  "category": "confusable",
+  "level": "N2",
+  "title": "値段 / 価格 / 定価 / 物価 / 料金",
+  "meaning": "price / price (formal) / list price / cost of living / fee, charge",
+  "nuance": "値段 = the price of a thing (everyday). 価格 = price (formal, markets). 定価 = the fixed list price. 物価 = general price level. 料金 = a charge for a service (電気料金, タクシー料金).",
+  "compareWith": [],
+  "comparisonNotes": "物価 is prices in general, never one item. 料金 is for services and utilities.",
+  "questions": [
+   {
+    "id": "v-money-price-1",
+    "sentence": "このかばんは（　　）の三割引きで買えた。",
+    "hint": "list price",
+    "answer": "定価",
+    "reading": "ていか",
+    "explanation": "定価 = the fixed price before discounts.",
+    "translation": "I got this bag at 30% off the list price.",
+    "distractors": [
+     "物価",
+     "料金",
+     "価値"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "値段",
+      "note": "Possible in speech."
+     }
+    ]
+   },
+   {
+    "id": "v-money-price-2",
+    "sentence": "最近、（　　）が上がって生活が苦しい。",
+    "hint": "cost of living (prices in general)",
+    "answer": "物価",
+    "reading": "ぶっか",
+    "explanation": "Prices in general → 物価.",
+    "translation": "Prices have gone up lately and life is hard.",
+    "distractors": [
+     "値段",
+     "定価",
+     "料金"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "値段",
+      "why": "値段 is one item's price, not prices in general."
+     }
+    ]
+   },
+   {
+    "id": "v-money-price-3",
+    "sentence": "ガソリンの（　　）が上昇している。",
+    "hint": "price (market, formal)",
+    "answer": "価格",
+    "reading": "かかく",
+    "explanation": "Market price → 価格.",
+    "translation": "Petrol prices are rising.",
+    "distractors": [
+     "物価",
+     "定価",
+     "料金"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "値段",
+      "note": "Everyday word."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "物価",
+      "why": "物価 is general prices, not one product."
+     }
+    ]
+   },
+   {
+    "id": "v-money-price-4",
+    "sentence": "来月から水道（　　）が値上がりする。",
+    "hint": "charge (utility)",
+    "answer": "料金",
+    "reading": "りょうきん",
+    "explanation": "Utility charges → 料金.",
+    "translation": "Water charges go up next month.",
+    "distractors": [
+     "値段",
+     "物価",
+     "定価"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "値段",
+      "why": "値段 isn't used for utilities."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "money"
+  ]
+ },
+ {
+  "id": "v-money-income",
+  "category": "confusable",
+  "level": "N2",
+  "title": "給料 / 賃金 / 収入 / 所得",
+  "meaning": "salary / wages / income / taxable income",
+  "nuance": "給料 = pay from your employer. 賃金 = wages (labour economics, 最低賃金). 収入 = all income from any source. 所得 = income after deducting expenses (所得税).",
+  "compareWith": [],
+  "comparisonNotes": "収入 includes side jobs and other income. 所得 is the taxable figure.",
+  "questions": [
+   {
+    "id": "v-money-income-1",
+    "sentence": "毎月25日に（　　）が振り込まれる。",
+    "hint": "salary (from employer)",
+    "answer": "給料",
+    "reading": "きゅうりょう",
+    "explanation": "Pay from your employer → 給料.",
+    "translation": "My salary is paid in on the 25th of each month.",
+    "distractors": [
+     "所得",
+     "物価",
+     "賃金"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "給与",
+      "note": "Formal."
+     }
+    ]
+   },
+   {
+    "id": "v-money-income-2",
+    "sentence": "アルバイトを掛け持ちして、月の（　　）が増えた。",
+    "hint": "income (all sources)",
+    "answer": "収入",
+    "reading": "しゅうにゅう",
+    "explanation": "Total income from all jobs → 収入.",
+    "translation": "Working two part-time jobs, my monthly income went up.",
+    "distractors": [
+     "給料",
+     "所得",
+     "支出"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "稼ぎ",
+      "note": "Casual."
+     }
+    ]
+   },
+   {
+    "id": "v-money-income-3",
+    "sentence": "国は最低（　　）を引き上げることを決めた。",
+    "hint": "wages (minimum wage)",
+    "answer": "賃金",
+    "reading": "ちんぎん",
+    "explanation": "最低賃金 = minimum wage.",
+    "translation": "The government decided to raise the minimum wage.",
+    "distractors": [
+     "給料",
+     "収入",
+     "所得"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "給料",
+      "why": "最低給料 isn't the legal term."
+     }
+    ]
+   },
+   {
+    "id": "v-money-income-4",
+    "sentence": "（　　）税は、収入から経費などを引いた額にかかる。",
+    "hint": "taxable income",
+    "answer": "所得",
+    "reading": "しょとく",
+    "explanation": "所得税 = income tax.",
+    "translation": "Income tax is levied on income minus expenses.",
+    "distractors": [
+     "収入",
+     "給料",
+     "賃金"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "収入",
+      "why": "収入税 isn't a word."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "money"
+  ]
+ },
+ {
+  "id": "v-money-spend",
+  "category": "confusable",
+  "level": "N2",
+  "title": "費用 / 出費 / 支出 / 経費 / 支払い",
+  "meaning": "cost / outlay / expenditure / business expenses / payment",
+  "nuance": "費用 = the cost of doing something (留学の費用). 出費 = money going out, often unexpected. 支出 = expenditure (paired with 収入). 経費 = business expenses. 支払い = the act of paying.",
+  "compareWith": [],
+  "comparisonNotes": "収入 ↔ 支出. 出費がかさむ = expenses pile up. 経費で落とす = claim as a business expense.",
+  "questions": [
+   {
+    "id": "v-money-spend-1",
+    "sentence": "留学にはどのくらいの（　　）がかかりますか。",
+    "hint": "cost (of doing something)",
+    "answer": "費用",
+    "reading": "ひよう",
+    "explanation": "Cost of an undertaking → 費用.",
+    "translation": "How much does it cost to study abroad?",
+    "distractors": [
+     "支出",
+     "経費",
+     "支払い"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "v-money-spend-2",
+    "sentence": "今月は結婚式が続いて、（　　）がかさんだ。",
+    "hint": "outlay (piling up)",
+    "answer": "出費",
+    "reading": "しゅっぴ",
+    "explanation": "出費がかさむ.",
+    "translation": "With several weddings this month, expenses piled up.",
+    "distractors": [
+     "費用",
+     "経費",
+     "所得"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "支出",
+      "note": "Also possible, more formal."
+     }
+    ]
+   },
+   {
+    "id": "v-money-spend-3",
+    "sentence": "家計簿をつけて、収入と（　　）を管理している。",
+    "hint": "expenditure (opposite of 収入)",
+    "answer": "支出",
+    "reading": "ししゅつ",
+    "explanation": "収入 ↔ 支出.",
+    "translation": "I keep a household account book to track income and spending.",
+    "distractors": [
+     "出費",
+     "費用",
+     "経費"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "v-money-spend-4",
+    "sentence": "出張のタクシー代は、会社の（　　）で落とせる。",
+    "hint": "business expenses",
+    "answer": "経費",
+    "reading": "けいひ",
+    "explanation": "経費で落とす.",
+    "translation": "Taxis on business trips can be claimed as company expenses.",
+    "distractors": [
+     "出費",
+     "支出",
+     "費用"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "v-money-spend-5",
+    "sentence": "お会計はカードでの（　　）も可能です。",
+    "hint": "payment",
+    "answer": "支払い",
+    "reading": "しはらい",
+    "explanation": "The act of paying → 支払い.",
+    "translation": "You can also pay the bill by card.",
+    "distractors": [
+     "支出",
+     "出費",
+     "費用"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "お支払い",
+      "note": "Polite."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "money"
+  ]
+ },
+ {
+  "id": "v-money-save",
+  "category": "confusable",
+  "level": "N2",
+  "title": "貯金 / 預金 / 借金 / 返済 / 割引 / 値引き / 割増",
+  "meaning": "savings / deposit / debt / repayment / discount / price cut / surcharge",
+  "nuance": "貯金 = saving money (also a piggy bank). 預金 = money deposited in a bank (普通預金). 借金 = debt. 返済 = repaying. 割引 = a set discount (学生割引). 値引き = a price reduced on request or in a sale. 割増 = a surcharge (深夜割増).",
+  "compareWith": [],
+  "comparisonNotes": "割引 (fixed discount) vs 値引き (price knocked down) vs 割増 (extra charge).",
+  "questions": [
+   {
+    "id": "v-money-save-1",
+    "sentence": "毎月少しずつ（　　）して、旅行に行きたい。",
+    "hint": "save money",
+    "answer": "貯金",
+    "reading": "ちょきん",
+    "explanation": "貯金する.",
+    "translation": "I want to save a little each month and go travelling.",
+    "distractors": [
+     "預金",
+     "借金",
+     "返済"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "貯蓄",
+      "note": "Formal."
+     }
+    ]
+   },
+   {
+    "id": "v-money-save-2",
+    "sentence": "銀行に普通（　　）の口座を開いた。",
+    "hint": "bank deposit",
+    "answer": "預金",
+    "reading": "よきん",
+    "explanation": "普通預金 = ordinary savings account.",
+    "translation": "I opened an ordinary savings account at the bank.",
+    "distractors": [
+     "貯金",
+     "借金",
+     "割引"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "貯金",
+      "why": "Bank account names use 預金."
+     }
+    ]
+   },
+   {
+    "id": "v-money-save-3",
+    "sentence": "住宅ローンの（　　）があと十年残っている。",
+    "hint": "repayment",
+    "answer": "返済",
+    "reading": "へんさい",
+    "explanation": "返済 = paying back a loan.",
+    "translation": "I have ten more years of mortgage repayments.",
+    "distractors": [
+     "借金",
+     "預金",
+     "支払い"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "v-money-save-4",
+    "sentence": "学生証を見せると、（　　）料金で入れる。",
+    "hint": "discount (fixed)",
+    "answer": "割引",
+    "reading": "わりびき",
+    "explanation": "割引料金 = discounted fee.",
+    "translation": "Show your student ID and you get in at a discount.",
+    "distractors": [
+     "割増",
+     "値上げ",
+     "定価"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "割増",
+      "why": "割増 = a surcharge, the opposite."
+     }
+    ]
+   },
+   {
+    "id": "v-money-save-5",
+    "sentence": "深夜のタクシーは（　　）料金になる。",
+    "hint": "surcharge",
+    "answer": "割増",
+    "reading": "わりまし",
+    "explanation": "深夜割増.",
+    "translation": "Late-night taxis charge a surcharge.",
+    "distractors": [
+     "割引",
+     "値引き",
+     "定価"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "割引",
+      "why": "割引 = discount, the opposite."
+     }
+    ]
+   },
+   {
+    "id": "v-money-save-6",
+    "sentence": "店員に頼んだら、少し（　　）してくれた。",
+    "hint": "knocked the price down",
+    "answer": "値引き",
+    "reading": "ねびき",
+    "explanation": "値引きする = reduce the price.",
+    "translation": "I asked the clerk and they knocked a bit off the price.",
+    "distractors": [
+     "割増",
+     "値上げ",
+     "貯金"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "割引",
+      "note": "Possible."
+     },
+     {
+      "answer": "まけて",
+      "note": "Casual: まけてくれた."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "money"
+  ]
+ },
+ {
+  "id": "v-money-profit",
+  "category": "confusable",
+  "level": "N2",
+  "title": "利益 / もうけ / 黒字 / 赤字 / 損",
+  "meaning": "profit / gain / in the black / deficit / loss",
+  "nuance": "利益 = profit (formal). もうけ = profit (casual). 黒字 = surplus, in the black. 赤字 = deficit, in the red. 損 = a loss.",
+  "compareWith": [],
+  "comparisonNotes": "黒字 ↔ 赤字.",
+  "questions": [
+   {
+    "id": "v-money-profit-1",
+    "sentence": "売り上げが落ちて、会社は三年ぶりに（　　）になった。",
+    "hint": "in the red",
+    "answer": "赤字",
+    "reading": "あかじ",
+    "explanation": "赤字 = deficit.",
+    "translation": "Sales fell and the company went into the red for the first time in three years.",
+    "distractors": [
+     "黒字",
+     "利益",
+     "損"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "黒字",
+      "why": "黒字 = in the black, the opposite."
+     }
+    ]
+   },
+   {
+    "id": "v-money-profit-2",
+    "sentence": "売り上げから費用を引いた（　　）は、思ったより少なかった。",
+    "hint": "profit",
+    "answer": "利益",
+    "reading": "りえき",
+    "explanation": "Sales minus costs → 利益.",
+    "translation": "The profit after costs was smaller than expected.",
+    "distractors": [
+     "赤字",
+     "損",
+     "収入"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "もうけ",
+      "note": "Casual."
+     },
+     {
+      "answer": "儲け",
+      "note": "Kanji."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "money"
+  ]
+ }
+]

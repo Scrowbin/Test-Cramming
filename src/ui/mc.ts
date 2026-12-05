@@ -3,9 +3,69 @@ import { key } from '../grading/normalize'
 import type { GradeResult, Item, Question } from '../types'
 import { shuffle } from './common'
 
-/** Multiple-choice options: answer + explicit distractors, else known wrong answers, else sibling answers. */
+const O_ROW = 'おこそとのほもよろごぞどぼぽょ'
+const U_ROW = 'うくすつぬふむゆるぐずづぶぷゅ'
+const E_ROW = 'えけせてねへめれげぜでべぺ'
+const A_ROW = 'あかさたなはまやらわがざだばぱゃ'
+const I_ROW = 'いきしちにひみりぎじぢびぴ'
+const PAIRS = ['かが', 'きぎ', 'くぐ', 'けげ', 'こご', 'さざ', 'しじ', 'すず', 'せぜ', 'そぞ', 'ただ', 'ちぢ', 'つづ', 'てで', 'とど', 'はば', 'ひび', 'ふぶ', 'へべ', 'ほぼ']
+const VOICE: Record<string, string> = Object.fromEntries(PAIRS.flatMap(([a, b]) => [[a, b], [b, a]]))
+const SMALL = 'ゃゅょぁぃぅぇぉ'
+const SOKUON_NEXT = /[かきくけこさしすせそたちつてとぱぴぷぺぽ]/
+
+/**
+ * Kana look-alikes for pronunciation items: long ↔ short vowels and っ added/removed,
+ * the same traps the JLPT reading questions use.
+ */
+export function kanaVariants(reading: string): string[] {
+  const out = new Set<string>()
+  const r = reading
+  for (let i = 0; i < r.length; i++) {
+    const c = r[i]
+    const next = r[i + 1]
+    // shorten: drop a lengthening う / い / ー
+    const prev = r[i - 1] || '#'
+    if (
+      (c === 'う' && (O_ROW + U_ROW).includes(prev)) ||
+      (c === 'い' && (E_ROW + I_ROW).includes(prev)) ||
+      (c === 'あ' && A_ROW.includes(prev)) ||
+      (c === 'え' && E_ROW.includes(prev)) ||
+      (c === 'お' && O_ROW.includes(prev)) ||
+      c === 'ー'
+    )
+      out.add(r.slice(0, i) + r.slice(i + 1))
+    // おう ↔ おお and えい ↔ ええ spelling traps (こうり / こおり)
+    if (O_ROW.includes(prev) && (c === 'う' || c === 'お')) out.add(r.slice(0, i) + (c === 'う' ? 'お' : 'う') + r.slice(i + 1))
+    if (E_ROW.includes(prev) && (c === 'い' || c === 'え')) out.add(r.slice(0, i) + (c === 'い' ? 'え' : 'い') + r.slice(i + 1))
+    // ょう ↔ ゅう (りょう / りゅう)
+    const yo: Record<string, string> = { よ: 'ゆ', ゆ: 'よ', ょ: 'ゅ', ゅ: 'ょ' }
+    if (yo[c] && next === 'う') out.add(r.slice(0, i) + yo[c] + r.slice(i + 1))
+    // lengthen: add う after o/u-row kana that isn't already long
+    if ((O_ROW + U_ROW).includes(c) && c !== 'う' && next !== 'う' && !SMALL.includes(next ?? '')) out.add(r.slice(0, i + 1) + 'う' + r.slice(i + 1))
+    // っ: drop it, or add one before a k/s/t/p sound
+    if (c === 'っ') out.add(r.slice(0, i) + r.slice(i + 1))
+    if (i > 0 && SOKUON_NEXT.test(c) && r[i - 1] !== 'っ' && r[i - 1] !== 'ん') out.add(r.slice(0, i) + 'っ' + r.slice(i))
+  }
+  if (out.size < 3)
+    for (let i = 0; i < r.length; i++) {
+      const c = r[i]
+      // lengthen a / i / e-row vowels too
+      const ext = A_ROW.includes(c) ? 'あ' : I_ROW.includes(c) ? 'い' : E_ROW.includes(c) ? 'い' : ''
+      if (ext && r[i + 1] !== ext && !SMALL.includes(r[i + 1] ?? '') && c !== ext) out.add(r.slice(0, i + 1) + ext + r.slice(i + 1))
+      // voiced ↔ unvoiced (か↔が, て↔で)
+      const v = VOICE[c]
+      if (v) out.add(r.slice(0, i) + v + r.slice(i + 1))
+    }
+  out.delete(r)
+  return [...out]
+}
+
+/** Multiple-choice options: answer + explicit distractors, else known wrong answers, else look-alikes / siblings. */
 export function mcOptions(q: Question, item: Item): string[] | null {
-  const seen = new Set([key(q.answer)])
+  // pronunciation items are answered in kana, so the options are kana too
+  const target = q.strict ? (q.reading ?? q.answer) : q.answer
+  const seen = new Set([key(target)])
+  for (const a of [...(q.accept ?? []), ...(q.nuance ?? [])]) seen.add(key(q.strict ? (a.reading ?? a.answer) : a.answer))
   const opts: string[] = []
   const push = (s: string) => {
     const k = key(s)
@@ -14,10 +74,9 @@ export function mcOptions(q: Question, item: Item): string[] | null {
     opts.push(s)
   }
   for (const d of q.distractors ?? []) push(d)
-  for (const w of q.wrong ?? []) push(w.answer)
-  if (opts.length < 3) {
-    // valid alternatives must never be distractors
-    for (const a of [...(q.accept ?? []), ...(q.nuance ?? [])]) seen.add(key(a.answer))
+  for (const w of q.wrong ?? []) push(q.strict ? (w.reading ?? w.answer) : w.answer)
+  if (q.strict) for (const v of shuffle(kanaVariants(target))) if (opts.length < 3) push(v)
+  if (opts.length < 3 && !q.strict) {
     const siblings = shuffle(
       catalog.questions.filter((x) => x.item.category === item.category && x.item.id !== item.id && !x.q.strict),
     )
@@ -27,14 +86,15 @@ export function mcOptions(q: Question, item: Item): string[] | null {
     }
   }
   if (opts.length < 2) return null
-  return shuffle([q.answer, ...opts.slice(0, 3)])
+  return shuffle([target, ...opts.slice(0, 3)])
 }
 
 /** Grade a multiple-choice pick: only the key answer is right; a known wrong answer brings its "why not". */
 export function gradeMc(q: Question, given: string): GradeResult {
   if (!given) return { kind: 'empty' }
-  if (key(given) === key(q.answer)) return { kind: 'correct', matched: q.answer }
-  const w = q.wrong?.find((x) => key(x.answer) === key(given))
+  const target = q.strict ? (q.reading ?? q.answer) : q.answer
+  if (key(given) === key(target)) return { kind: 'correct', matched: q.answer }
+  const w = q.wrong?.find((x) => key(q.strict ? (x.reading ?? x.answer) : x.answer) === key(given))
   return { kind: 'wrong', matched: given, note: w?.why, confusedItemId: w?.itemId }
 }
 

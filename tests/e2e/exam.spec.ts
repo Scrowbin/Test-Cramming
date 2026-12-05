@@ -38,13 +38,15 @@ test('similar-word reviews are multiple choice', async ({ page }) => {
   await expect(page.locator('.badge')).toBeVisible()
 })
 
-test('exam questions show no hint', async ({ page }) => {
+test('exam questions are 4-option multiple choice with no hint', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 })
   await page.goto('/#/exam')
   await page.getByRole('button', { name: 'Start exam' }).click()
   for (let k = 0; k < 5; k++) {
     await expect(page.locator('.sentence')).toBeVisible()
     await expect(page.locator('p.hint')).toHaveCount(0)
+    await expect(page.locator('.option.numbered')).toHaveCount(4)
+    await expect(page.locator('input.answer')).toHaveCount(0)
     await page.getByRole('button', { name: "Don't know" }).click()
     await page.getByRole('button', { name: 'Next' }).click()
   }

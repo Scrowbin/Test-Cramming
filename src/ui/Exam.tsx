@@ -17,7 +17,7 @@ import { grade, isCorrect } from '../grading/grade'
 import type { GradeResult } from '../types'
 import { CATEGORIES, CATEGORY_LABEL } from '../types'
 import { CatTag, Explanation, Sentence, onEnter } from './common'
-import { alwaysMc, gradeMc, mcOptions } from './mc'
+import { gradeMc, mcOptions } from './mc'
 
 const WAVES = [20, 30, 50]
 
@@ -155,7 +155,8 @@ function ExamRunView() {
   const inputRef = useRef<HTMLInputElement>(null)
 
   const entry = currentId ? catalog.qById.get(currentId) : undefined
-  const options = useMemo(() => (entry && alwaysMc(entry.q, entry.item) ? mcOptions(entry.q, entry.item) : null), [currentId])
+  // mock-JLPT style: every question is multiple choice (free input only if no options can be built)
+  const options = useMemo(() => (entry ? mcOptions(entry.q, entry.item) : null), [currentId])
   const idx = currentId ? order.indexOf(currentId) : total
   const waveNo = Math.floor(idx / run.waveSize) + 1
   const waves = Math.max(1, Math.ceil(total / run.waveSize))
@@ -288,8 +289,9 @@ function ExamRunView() {
         {!g && options && (
           <>
             <div class="options">
-              {options.map((o) => (
-                <button class="option" lang="ja" onClick={() => submit(o)}>
+              {options.map((o, k) => (
+                <button class="option numbered" lang="ja" onClick={() => submit(o)}>
+                  <span class="num">{k + 1}</span>
                   {o}
                 </button>
               ))}

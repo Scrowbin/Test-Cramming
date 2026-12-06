@@ -84,7 +84,6 @@ function schema18(): Uint8Array {
 const opts = (over: Partial<ImportOptions> = {}): ImportOptions => ({
   decks: ['5'],
   maps: { '7': guessFieldMap(FIELDS) },
-  level: 'N1',
   skipSuspended: true,
   ...over,
 })
@@ -170,7 +169,6 @@ describe('converting notes', () => {
     expect(r.skipped).toBe(1)
     const [dep, ten, gok] = r.items
     expect(dep.category).toBe('vocab')
-    expect(dep.level).toBe('N1')
     expect(dep.tags).toEqual(['anki', deckTag('N1::Tango'), 'n1', 'verb'])
     expect(dep.reading).toBe('ではらう')
     for (const it of r.items) expect(it.questions).toEqual([])

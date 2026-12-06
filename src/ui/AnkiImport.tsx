@@ -3,7 +3,6 @@ import { db, importAnki, removeTagged, useApp } from '../state'
 import type { AnkiCollection } from '../anki/apkg'
 import type { FieldMap, ImportOptions } from '../anki/convert'
 import { FIELD_ROLES, convertCollection, deckCounts, guessFieldMap } from '../anki/convert'
-import type { Level } from '../types'
 import { Ja } from './common'
 import { ankiDecks } from './Flashcards'
 
@@ -41,7 +40,6 @@ export function AnkiImport() {
       setOpts({
         decks: c.decks.filter((d) => counts.get(d.id)).map((d) => d.id),
         maps: Object.fromEntries(c.notetypes.filter((t) => usedTypes.has(t.id)).map((t) => [t.id, guessFieldMap(t.fields)])),
-        level: 'N1',
         skipSuspended: true,
       })
     } catch (err) {
@@ -141,14 +139,6 @@ export function AnkiImport() {
 
           <div class="card form">
             <h3>Options</h3>
-            <label>Level</label>
-            <div class="seg">
-              {(['N1', 'N2', 'N3'] as Level[]).map((l) => (
-                <button class={opts.level === l ? 'on' : ''} onClick={() => setOpts({ ...opts, level: l })}>
-                  {l}
-                </button>
-              ))}
-            </div>
             <label class="check">
               <input type="checkbox" checked={history} onChange={(e) => setHistory((e.target as HTMLInputElement).checked)} />
               Keep my Anki progress (replays your Anki reviews into the scheduler)

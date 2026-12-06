@@ -1,4 +1,4 @@
-import type { Item, Level } from '../types'
+import type { Item } from '../types'
 import type { AnkiCard, AnkiCollection, AnkiNote, AnkiReview } from './apkg'
 
 /**
@@ -28,7 +28,6 @@ export interface ImportOptions {
   decks: string[]
   /** notetype id → field map */
   maps: Record<string, FieldMap>
-  level: Level
   skipSuspended: boolean
 }
 
@@ -234,7 +233,7 @@ export function convertNote(n: AnkiNote, map: FieldMap, opts: ImportOptions, dec
   return {
     id: `anki-${n.id}`,
     category: 'vocab',
-    level: opts.level,
+    level: 'N1', // required by the item type; flashcards don't use it
     title: word,
     reading: reading && reading !== word ? reading : undefined,
     meaning: meaning || '(no meaning in the Anki note)',

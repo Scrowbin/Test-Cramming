@@ -60,3 +60,27 @@ Grammar meanings, formation and register were checked against general knowledge 
 N2 grammar descriptions (e.g. 日本語能力試験 N2 grammar lists, 日本語NET, J-nihongo). Readings follow
 standard dictionary readings. Items that need double-checking can be flagged with `"review": true`
 in the JSON; the app then shows a caution badge.
+
+## N1 grammar (g10–g13)
+
+These points were chosen from a standard N1 grammar syllabus. The selection was checked against the
+tables of contents of the user's N1 grammar books (新完全マスター N1 文法, 日本語総まとめ N1 文法) and
+*A Dictionary of Advanced Japanese Grammar*. All of those are local PDFs in `mats/` and are not published.
+
+Only the **lists of points** were used. Every sentence, explanation, accepted alternative and "why not"
+note is newly written. No exercise, example sentence or answer was copied from any book.
+
+The 52 points are grouped as contrast sets:
+- が早いか / なり / そばから
+- を限りに / をもって
+- をよそに / をものともせず / を顧みず
+- に堪えない / に足る / を禁じ得ない
+- ずにはおかない / ずにはすまない
+- までもない / までだ / には及ばない
+- ずくめ / まみれ / めく
+- …and others.
+
+## Anki imports
+
+Decks imported through **Settings → Import from Anki** are stored only in the user's browser, and in
+their private sync gist if sync is turned on. They are never added to this repository.

@@ -1,0 +1,1281 @@
+[
+ {
+  "id": "n1-nitaenai",
+  "category": "grammar",
+  "level": "N1",
+  "title": "に堪えない / に堪える",
+  "meaning": "too awful to (do); deeply (feel) / worth (doing)",
+  "formation": "Vる + に堪えない（見る・聞く・読む） ・ N（感謝・喜び）+ に堪えない ・ N／Vる + に堪える（鑑賞に堪える）",
+  "register": "Formal / written",
+  "nuance": "Vるに堪えない = so bad you can't bear to. 感謝に堪えない = can't express enough gratitude. に堪える = good enough to bear (scrutiny, appreciation).",
+  "constraints": "Vるに堪えない uses a few verbs: 見る・聞く・読む.",
+  "commonMistakes": "Mixing it up with にたえる meaning 'endure' (耐える).",
+  "compareWith": [
+   "n1-nitaru",
+   "n1-wokinjienai"
+  ],
+  "comparisonNotes": "に堪えない = (1) too awful to (見るに堪えない) (2) deeply (感謝に堪えない). に足る = worth/deserving (信頼に足る). を禁じ得ない = can't help feeling (同情を禁じ得ない). てやまない = always/sincerely wish (願ってやまない).",
+  "examples": [
+   {
+    "ja": "彼の発言は聞くに堪えないものだった。",
+    "en": "His remarks were unbearable to listen to."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-nitaenai-1",
+    "sentence": "ネット上には、読む（　　）ひどい書き込みがあふれている。",
+    "hint": "too awful to (read)",
+    "answer": "に堪えない",
+    "explanation": "So bad you can't bear to read it → 読むに堪えない.",
+    "translation": "The internet is full of comments too vile to read.",
+    "distractors": [
+     "に足る",
+     "までもない",
+     "べくもない"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "にたえない",
+      "note": "Kana spelling."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "に足る",
+      "why": "に足る = worth/deserving (positive): 読むに足る = worth reading.",
+      "itemId": "n1-nitaru"
+     },
+     {
+      "answer": "までもない",
+      "why": "読むまでもない = no need to read it (obvious), not 'too awful'.",
+      "itemId": "n1-mademonai"
+     }
+    ]
+   },
+   {
+    "id": "n1-nitaenai-2",
+    "sentence": "皆様の温かいご支援に、感謝の念（　　）。",
+    "hint": "(I'm) deeply (grateful)",
+    "answer": "に堪えません",
+    "explanation": "Formal speech: 感謝の念に堪えません = I cannot thank you enough.",
+    "translation": "I am deeply grateful for everyone's warm support.",
+    "distractors": [
+     "を禁じ得ません",
+     "てやみません",
+     "に足りません"
+    ],
+    "difficulty": 3,
+    "accept": [
+     {
+      "answer": "に堪えない",
+      "note": "Plain form; correct."
+     },
+     {
+      "answer": "にたえません",
+      "note": "Kana spelling."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "を禁じ得ません",
+      "why": "を禁じ得ない is for feelings that well up despite oneself (同情・驚き), not for formal thanks.",
+      "itemId": "n1-wokinjienai"
+     },
+     {
+      "answer": "てやみません",
+      "why": "てやまない follows a verb (願ってやまない), not a noun.",
+      "itemId": "n1-teyamanai"
+     }
+    ]
+   },
+   {
+    "id": "n1-nitaenai-3",
+    "sentence": "この作品は、大人の鑑賞にも十分（　　）。",
+    "hint": "good enough to (bear scrutiny)",
+    "answer": "堪える",
+    "explanation": "Positive: good enough for adults to appreciate → 鑑賞に堪える.",
+    "translation": "This work is quite good enough to be appreciated by adults as well.",
+    "distractors": [
+     "足りない",
+     "堪えない",
+     "及ばない"
+    ],
+    "difficulty": 3,
+    "accept": [
+     {
+      "answer": "たえる",
+      "note": "Kana spelling."
+     },
+     {
+      "answer": "耐える",
+      "note": "Different kanji (endure); readable but 堪える is standard here."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "足りない",
+      "why": "鑑賞に足りない = not worth appreciating — the opposite.",
+      "itemId": "n1-nitaru"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-nitaru",
+  "category": "grammar",
+  "level": "N1",
+  "title": "に足る / に足りない（取るに足りない）",
+  "meaning": "worth (doing); deserving / trivial",
+  "formation": "N（信頼・尊敬・満足）／Vる + に足る ・ 取るに足りない／足らない",
+  "register": "Formal",
+  "nuance": "に足る = worth/deserving. 取るに足りない = not worth mentioning, trivial.",
+  "constraints": "Positive evaluation (except the fixed 取るに足りない).",
+  "commonMistakes": "Using に足る for 'enough' in quantity (use 足りる).",
+  "compareWith": [
+   "n1-nitaenai"
+  ],
+  "comparisonNotes": "に堪えない = (1) too awful to (見るに堪えない) (2) deeply (感謝に堪えない). に足る = worth/deserving (信頼に足る). を禁じ得ない = can't help feeling (同情を禁じ得ない). てやまない = always/sincerely wish (願ってやまない).",
+  "examples": [
+   {
+    "ja": "彼は信頼するに足る人物だ。",
+    "en": "He's someone worth trusting."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-nitaru-1",
+    "sentence": "彼の主張には、信じる（　　）根拠が何もない。",
+    "hint": "worth (believing)",
+    "answer": "に足る",
+    "explanation": "Grounds that would be worth believing → 信じるに足る.",
+    "translation": "His claims have no grounds worth believing.",
+    "distractors": [
+     "に堪えない",
+     "までもない",
+     "べくもない"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "に足りる",
+      "note": "Correct variant."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "に堪えない",
+      "why": "に堪えない = too awful to (bear).",
+      "itemId": "n1-nitaenai"
+     },
+     {
+      "answer": "までもない",
+      "why": "までもない = no need to.",
+      "itemId": "n1-mademonai"
+     }
+    ]
+   },
+   {
+    "id": "n1-nitaru-2",
+    "sentence": "そんな（　　）ことで、いちいち悩むことはないよ。",
+    "hint": "trivial, not worth bothering with",
+    "answer": "取るに足りない",
+    "explanation": "Fixed expression: 取るに足りない = trivial.",
+    "translation": "No need to worry about every trivial little thing like that.",
+    "distractors": [
+     "見るに堪えない",
+     "言うまでもない",
+     "信じるに足る"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "取るに足らない",
+      "note": "Same meaning."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "見るに堪えない",
+      "why": "見るに堪えない = too awful to look at.",
+      "itemId": "n1-nitaenai"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-wokinjienai",
+  "category": "grammar",
+  "level": "N1",
+  "title": "を禁じ得ない",
+  "meaning": "can't help (feeling); can't suppress",
+  "formation": "N（同情・怒り・驚き・涙）+ を禁じ得ない",
+  "register": "Formal / written",
+  "nuance": "A feeling wells up and can't be held back, triggered by something seen or heard.",
+  "constraints": "Only with emotion nouns; about the speaker's reaction.",
+  "commonMistakes": "Using it with verbs (use ずにはいられない).",
+  "compareWith": [
+   "g-zuniha",
+   "n1-nitaenai"
+  ],
+  "comparisonNotes": "に堪えない = (1) too awful to (見るに堪えない) (2) deeply (感謝に堪えない). に足る = worth/deserving (信頼に足る). を禁じ得ない = can't help feeling (同情を禁じ得ない). てやまない = always/sincerely wish (願ってやまない).",
+  "examples": [
+   {
+    "ja": "被害者の話に、涙を禁じ得なかった。",
+    "en": "I couldn't hold back tears at the victims' stories."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-wokinjienai-1",
+    "sentence": "十年間も無実の罪で服役していたという彼の話には、怒り（　　）。",
+    "hint": "can't suppress (a feeling)",
+    "answer": "を禁じ得ない",
+    "explanation": "Noun of emotion + can't hold it back → を禁じ得ない.",
+    "translation": "Hearing that he served ten years for a crime he didn't commit, I can't help feeling angry.",
+    "distractors": [
+     "に堪えない",
+     "てやまない",
+     "を余儀なくされる"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "を禁じえない",
+      "note": "Kana spelling."
+     },
+     {
+      "answer": "を感じずにはいられない",
+      "note": "Paraphrase with a verb; correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ずにはいられない",
+      "why": "ずにはいられない follows a verb (怒らずにはいられない), not a noun + を.",
+      "itemId": "g-zuniha"
+     },
+     {
+      "answer": "に堪えない",
+      "why": "怒りに堪えない is not standard; に堪えない goes with 感謝・喜び or 見る・聞く.",
+      "itemId": "n1-nitaenai"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-woyoginaku",
+  "category": "grammar",
+  "level": "N1",
+  "title": "を余儀なくされる / を余儀なくさせる",
+  "meaning": "be forced to / force (by circumstances)",
+  "formation": "N（中止・変更・撤退・入院）+ を余儀なくされる ・ 〜が N + を余儀なくさせる",
+  "register": "Formal; news",
+  "nuance": "Circumstances leave no choice. される = subject was forced; させる = A forced (someone).",
+  "constraints": "Goes with action nouns.",
+  "commonMistakes": "Mixing up される and させる.",
+  "compareWith": [
+   "g-zaruwoenai"
+  ],
+  "comparisonNotes": "を余儀なくされる ≈ ざるを得ない (forced), but with an action noun and a passive feeling.",
+  "examples": [
+   {
+    "ja": "台風のため、試合は中止を余儀なくされた。",
+    "en": "The match had to be called off because of the typhoon."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-woyoginaku-1",
+    "sentence": "資金不足のため、その会社は海外からの撤退を余儀なく（　　）。",
+    "hint": "was forced to (passive)",
+    "answer": "された",
+    "explanation": "The company was forced (by circumstances) → 余儀なくされた.",
+    "translation": "Because of a lack of funds, the company was forced to withdraw from overseas.",
+    "distractors": [
+     "させた",
+     "した",
+     "なった"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "されました",
+      "note": "Polite; same."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "させた",
+      "why": "させた = (something) forced (someone). The company is the one forced, so された.",
+      "itemId": "n1-woyoginaku"
+     },
+     {
+      "answer": "した",
+      "why": "余儀なくした is not used."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-zunihaokanai",
+  "category": "grammar",
+  "level": "N1",
+  "title": "ずにはおかない / ずにはすまない",
+  "meaning": "will certainly (cause); can't get away without",
+  "formation": "Vない + ずにはおかない（する→せずにはおかない） ・ Vない + ずにはすまない",
+  "register": "Written",
+  "nuance": "ずにはおかない = A will inevitably cause (a feeling/reaction), or someone is determined to. ずにはすまない = you can't avoid having to do it (social obligation).",
+  "constraints": "ずにはおかない often with 人を〜させずにはおかない.",
+  "commonMistakes": "Confusing it with ずにはいられない (can't help myself).",
+  "compareWith": [
+   "g-zuniha"
+  ],
+  "comparisonNotes": "ずにはいられない = I can't help doing it (my urge). ずにはおかない = A is bound to cause it in people. ずにはすまない = it won't be OK unless you do it (obligation).",
+  "examples": [
+   {
+    "ja": "この映画は見る人を感動させずにはおかない。",
+    "en": "This film is bound to move anyone who sees it."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-zunihaokanai-1",
+    "sentence": "彼の情熱的なスピーチは、聞く人の心を動かさ（　　）。",
+    "hint": "is bound to (cause)",
+    "answer": "ずにはおかない",
+    "explanation": "A strong speech inevitably moves people → ずにはおかない.",
+    "translation": "His passionate speech is bound to move the hearts of those who hear it.",
+    "distractors": [
+     "ずにはいられない",
+     "ずにはすまない",
+     "てやまない"
+    ],
+    "difficulty": 3,
+    "accept": [
+     {
+      "answer": "ずにはおかなかった",
+      "note": "Past; also natural."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ずにはいられない",
+      "why": "ずにはいられない is the speaker's own urge, not the effect on others.",
+      "itemId": "g-zuniha"
+     },
+     {
+      "answer": "ずにはすまない",
+      "why": "ずにはすまない = it's an obligation; it doesn't describe an effect on listeners.",
+      "itemId": "n1-zunihaokanai"
+     }
+    ]
+   },
+   {
+    "id": "n1-zunihaokanai-2",
+    "sentence": "大事な花瓶を割ってしまったのだから、謝ら（　　）だろう。",
+    "hint": "won't be OK without (obligation)",
+    "answer": "ずにはすまない",
+    "explanation": "Socially you'll have to apologise → ずにはすまない.",
+    "translation": "You broke an important vase, so you won't get away without apologising.",
+    "distractors": [
+     "ずにはおかない",
+     "てやまない",
+     "までもない"
+    ],
+    "difficulty": 3,
+    "accept": [
+     {
+      "answer": "ないではすまない",
+      "note": "Same meaning."
+     },
+     {
+      "answer": "ないわけにはいかない",
+      "note": "Plain equivalent; correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ずにはおかない",
+      "why": "ずにはおかない = is bound to cause (an effect); not an obligation.",
+      "itemId": "n1-zunihaokanai"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-teyamanai",
+  "category": "grammar",
+  "level": "N1",
+  "title": "てやまない",
+  "meaning": "sincerely, always (wish/hope/love)",
+  "formation": "Vて（願う・祈る・愛する・期待する）+ やまない",
+  "register": "Formal; speeches, letters",
+  "nuance": "A feeling that continues strongly.",
+  "constraints": "Only feeling verbs; usually about the speaker.",
+  "commonMistakes": "Using it with action verbs.",
+  "compareWith": [
+   "n1-wokinjienai"
+  ],
+  "comparisonNotes": "に堪えない = (1) too awful to (見るに堪えない) (2) deeply (感謝に堪えない). に足る = worth/deserving (信頼に足る). を禁じ得ない = can't help feeling (同情を禁じ得ない). てやまない = always/sincerely wish (願ってやまない).",
+  "examples": [
+   {
+    "ja": "皆様のご健康を願ってやみません。",
+    "en": "I sincerely wish you all good health."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-teyamanai-1",
+    "sentence": "卒業生の皆さんの今後のご活躍を、心より期待して（　　）。",
+    "hint": "sincerely (hope) — formal",
+    "answer": "やみません",
+    "explanation": "Formal speech, a strong lasting wish → 期待してやみません.",
+    "translation": "I sincerely look forward to your future success.",
+    "distractors": [
+     "たまりません",
+     "なりません",
+     "いられません"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "やまない",
+      "note": "Plain form; accepted."
+     },
+     {
+      "answer": "おります",
+      "note": "Polite 'I am …'; correct, plainer."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "やまれません",
+      "why": "Not a word; やむにやまれず is a different expression."
+     },
+     {
+      "answer": "たまりません",
+      "why": "てたまらない is for strong physical/emotional states (嬉しくてたまらない), not formal wishes."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-mademonai",
+  "category": "grammar",
+  "level": "N1",
+  "title": "までもない / までだ / までのことだ",
+  "meaning": "no need to / (then) I'll just / it's only that",
+  "formation": "Vる + までもない ・ Vる + までだ（までのことだ） ・ Vた + までだ",
+  "register": "Neutral",
+  "nuance": "までもない = it's so obvious there's no need. Vるまでだ = if X fails, I'll just do this. Vたまでだ = I only did (nothing special).",
+  "constraints": "",
+  "commonMistakes": "Mixing up までもない (no need) and までだ (just do).",
+  "compareWith": [
+   "n1-basoremade",
+   "n1-nihaoyobanai"
+  ],
+  "comparisonNotes": "言うまでもない = needless to say. 〜までだ = I'll simply… (resolve). Vたまでだ = I merely did… (modesty).",
+  "examples": [
+   {
+    "ja": "言うまでもなく、健康が一番大切だ。",
+    "en": "Needless to say, health is most important."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-mademonai-1",
+    "sentence": "こんな簡単な計算は、電卓を使う（　　）。",
+    "hint": "there's no need to",
+    "answer": "までもない",
+    "explanation": "So easy that a calculator isn't needed → までもない.",
+    "translation": "You don't need a calculator for such an easy calculation.",
+    "distractors": [
+     "までだ",
+     "に足る",
+     "べくもない"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "必要はない",
+      "note": "Plain 'no need'; correct."
+     },
+     {
+      "answer": "ことはない",
+      "note": "'No need to'; correct."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "には及ばない",
+      "note": "Also possible, but more formal and polite (often to reassure someone)."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "までだ",
+      "why": "使うまでだ = I'll just use it — the opposite."
+     }
+    ]
+   },
+   {
+    "id": "n1-mademonai-2",
+    "sentence": "電車が動かないなら、歩いて行く（　　）。",
+    "hint": "(then) I'll just",
+    "answer": "までだ",
+    "explanation": "If plan A fails, I'll simply do B → までだ.",
+    "translation": "If the trains aren't running, I'll just walk.",
+    "distractors": [
+     "までもない",
+     "に足る",
+     "に堪えない"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "までのことだ",
+      "note": "Same meaning."
+     },
+     {
+      "answer": "しかない",
+      "note": "Plain 'no choice but'; correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "までもない",
+      "why": "までもない = there's no need to, the opposite."
+     },
+     {
+      "answer": "ばそれまでだ",
+      "why": "ばそれまでだ follows a ば-form ('if A, it's over').",
+      "itemId": "n1-basoremade"
+     }
+    ]
+   },
+   {
+    "id": "n1-mademonai-3",
+    "sentence": "お礼なんていりません。当然のことをした（　　）です。",
+    "hint": "I merely did (modest)",
+    "answer": "まで",
+    "explanation": "Vたまでだ/です = I only did what anyone would.",
+    "translation": "No need to thank me. I only did what anyone would.",
+    "distractors": [
+     "きり",
+     "ばかり",
+     "ほど"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "だけ",
+      "note": "Plain 'only'; correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "きり",
+      "why": "したきり = and since then nothing (state remains)."
+     },
+     {
+      "answer": "ばかり",
+      "why": "したばかり = just did — doesn't express modesty here."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-nihaoyobanai",
+  "category": "grammar",
+  "level": "N1",
+  "title": "には及ばない",
+  "meaning": "there's no need to (polite); not up to the level of",
+  "formation": "Vる／N + には及ばない（及びません）",
+  "register": "Polite / formal",
+  "nuance": "(1) No need to (ご心配には及びません). (2) Not as good as (彼には及ばない).",
+  "constraints": "",
+  "commonMistakes": "",
+  "compareWith": [
+   "n1-mademonai"
+  ],
+  "comparisonNotes": "には及ばない (no need) ≈ までもない, but polite and often used to reassure others.",
+  "examples": [
+   {
+    "ja": "わざわざお越しいただくには及びません。",
+    "en": "There's no need to come all this way."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-nihaoyobanai-1",
+    "sentence": "軽い風邪ですから、ご心配（　　）。",
+    "hint": "there's no need (polite)",
+    "answer": "には及びません",
+    "explanation": "Polite reassurance → ご心配には及びません.",
+    "translation": "It's only a slight cold, so there's no need to worry.",
+    "distractors": [
+     "に堪えません",
+     "を禁じ得ません",
+     "を余儀なくされません"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "なく",
+      "note": "ご心配なく = don't worry; correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "に堪えません",
+      "why": "に堪えない = too awful/deeply.",
+      "itemId": "n1-nitaenai"
+     },
+     {
+      "answer": "を禁じ得ません",
+      "why": "を禁じ得ない = can't suppress (a feeling).",
+      "itemId": "n1-wokinjienai"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-kiraigaaru",
+  "category": "grammar",
+  "level": "N1",
+  "title": "きらいがある",
+  "meaning": "tend to (an undesirable tendency)",
+  "formation": "Vる／Nの + きらいがある",
+  "register": "Written; critical",
+  "nuance": "Someone has a (bad) tendency.",
+  "constraints": "Negative traits only.",
+  "commonMistakes": "Using it for good habits.",
+  "compareWith": [],
+  "comparisonNotes": "きらいがある = has a bad tendency. がちだ = tends to (often bad), more common/neutral.",
+  "examples": [
+   {
+    "ja": "彼は物事を大げさに言うきらいがある。",
+    "en": "He tends to exaggerate things."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-kiraigaaru-1",
+    "sentence": "最近の若者は、すぐにネットの情報を信じる（　　）。",
+    "hint": "have a (bad) tendency",
+    "answer": "きらいがある",
+    "explanation": "Critical comment on a tendency → きらいがある.",
+    "translation": "Young people these days tend to believe internet information too readily.",
+    "distractors": [
+     "までもない",
+     "に足る",
+     "てやまない"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "傾向がある",
+      "note": "Plain 'tend to'; correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "までもない",
+      "why": "までもない = no need to.",
+      "itemId": "n1-mademonai"
+     },
+     {
+      "answer": "に足る",
+      "why": "に足る = worth doing.",
+      "itemId": "n1-nitaru"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-toittaranai",
+  "category": "grammar",
+  "level": "N1",
+  "title": "といったらない / といったらありはしない",
+  "meaning": "extremely; indescribably",
+  "formation": "N／い-adj + といったらない（ったらない）",
+  "register": "Emotional; spoken–written",
+  "nuance": "The degree is beyond words (good or bad).",
+  "constraints": "",
+  "commonMistakes": "Confusing it with といっても (even though).",
+  "compareWith": [],
+  "comparisonNotes": "といったらない = beyond words. ことこの上ない = extremely (formal).",
+  "examples": [
+   {
+    "ja": "試験に合格したときのうれしさといったらなかった。",
+    "en": "I was indescribably happy when I passed the exam."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-toittaranai-1",
+    "sentence": "一人で夜の山道を歩いたときの怖さ（　　）。",
+    "hint": "indescribably (degree)",
+    "answer": "といったらなかった",
+    "explanation": "Degree beyond words → といったらない (past: なかった).",
+    "translation": "Walking a mountain path alone at night was indescribably frightening.",
+    "distractors": [
+     "に足らなかった",
+     "までもなかった",
+     "を禁じ得なかった"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "といったらない",
+      "note": "Present form; accepted."
+     },
+     {
+      "answer": "ったらなかった",
+      "note": "Casual contraction."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "といってもなかった",
+      "why": "Not a pattern."
+     },
+     {
+      "answer": "に足らなかった",
+      "why": "に足らない = not worth.",
+      "itemId": "n1-nitaru"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-kiwamaru",
+  "category": "grammar",
+  "level": "N1",
+  "title": "極まる / 極まりない / の極み / の至り",
+  "meaning": "extremely (formal)",
+  "formation": "な-adj + 極まる・極まりない（失礼極まりない） ・ N + の極み（贅沢の極み） ・ N + の至り（光栄の至り・若気の至り）",
+  "register": "Formal",
+  "nuance": "Expresses an extreme degree. 極まりない and 極まる mean the same. の至り is used for honour/youthful folly.",
+  "constraints": "Fixed collocations matter: 光栄の至り, 若気の至り, 贅沢の極み, 危険極まりない.",
+  "commonMistakes": "Mixing up の至り and の極み collocations.",
+  "compareWith": [
+   "n1-toittaranai"
+  ],
+  "comparisonNotes": "極まる／極まりない after な-adjectives; の極み／の至り after nouns (fixed pairs).",
+  "examples": [
+   {
+    "ja": "このような賞をいただき、光栄の至りです。",
+    "en": "It is the greatest honour to receive such an award."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-kiwamaru-1",
+    "sentence": "夜中に大音量で音楽を流すなんて、迷惑（　　）。",
+    "hint": "extremely (annoying)",
+    "answer": "極まりない",
+    "explanation": "な-adjective + extreme degree → 迷惑極まりない.",
+    "translation": "Playing music loudly in the middle of the night is extremely inconsiderate.",
+    "distractors": [
+     "の至りだ",
+     "に足る",
+     "までもない"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "極まる",
+      "note": "Same meaning."
+     },
+     {
+      "answer": "この上ない",
+      "note": "Same meaning."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "の至りだ",
+      "why": "の至り is for honour/youthful folly (光栄の至り), not for annoyance."
+     },
+     {
+      "answer": "に足る",
+      "why": "に足る = worth.",
+      "itemId": "n1-nitaru"
+     }
+    ]
+   },
+   {
+    "id": "n1-kiwamaru-2",
+    "sentence": "若い頃は、親に反発ばかりしていた。今思えば若気の（　　）だ。",
+    "hint": "fixed: youthful folly",
+    "answer": "至り",
+    "explanation": "Fixed expression 若気の至り = the folly of youth.",
+    "translation": "When I was young I was always rebelling against my parents. Looking back, it was just youthful folly.",
+    "distractors": [
+     "極み",
+     "限り",
+     "果て"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "いたり",
+      "note": "Kana spelling."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "極み",
+      "why": "Fixed phrase is 若気の至り, not 若気の極み."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-tobakarini",
+  "category": "grammar",
+  "level": "N1",
+  "title": "とばかりに / んばかりに",
+  "meaning": "as if to say A / almost (doing)",
+  "formation": "「quote」／plain + とばかりに ・ Vない + んばかりに（泣かんばかり）",
+  "register": "Written",
+  "nuance": "とばかりに = someone's behaviour seems to say A. んばかりに = so much that they almost did A.",
+  "constraints": "Describes others, not the speaker.",
+  "commonMistakes": "Using it about oneself.",
+  "compareWith": [
+   "n1-nagarani"
+  ],
+  "comparisonNotes": "とばかりに = looked as if saying A (今だとばかりに). んばかりに = almost (泣かんばかりに頼む).",
+  "examples": [
+   {
+    "ja": "彼は「待ってました」とばかりに立ち上がった。",
+    "en": "He stood up as if to say, 'This is what I've been waiting for.'"
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-tobakarini-1",
+    "sentence": "店員は早く帰れ（　　）、私たちの前で片付けを始めた。",
+    "hint": "as if to say",
+    "answer": "とばかりに",
+    "explanation": "Behaviour that seems to say 'go home' → とばかりに.",
+    "translation": "The staff started clearing up in front of us, as if to say, 'Go home already.'",
+    "distractors": [
+     "ながらに",
+     "なりに",
+     "ずくめで"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "と言わんばかりに",
+      "note": "Same meaning."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "んばかりに",
+      "why": "んばかりに follows a ない-stem (泣かんばかり); after a command 帰れ use とばかりに.",
+      "itemId": "n1-tobakarini"
+     },
+     {
+      "answer": "ながらに",
+      "why": "ながらに = as (it was) from the start (生まれながらに).",
+      "itemId": "n1-nagarani"
+     }
+    ]
+   },
+   {
+    "id": "n1-tobakarini-2",
+    "sentence": "母は、泣き出さ（　　）顔で私を見送った。",
+    "hint": "almost (crying)",
+    "answer": "んばかりの",
+    "explanation": "On the verge of crying → 泣き出さんばかりの (before a noun: の).",
+    "translation": "My mother saw me off looking as if she might burst into tears.",
+    "distractors": [
+     "とばかりの",
+     "んがための",
+     "ずにはおかない"
+    ],
+    "difficulty": 3,
+    "accept": [
+     {
+      "answer": "んばかりの",
+      "note": "Correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "とばかりの",
+      "why": "とばかり needs a quote/thought before it (帰れとばかりに), not a ない-stem."
+     },
+     {
+      "answer": "ないばかりの",
+      "why": "Not a pattern."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-nagarani",
+  "category": "grammar",
+  "level": "N1",
+  "title": "ながらに（して） / ながらの",
+  "meaning": "as (it has been) from the start; while staying",
+  "formation": "N／Vます-stem + ながらに（生まれながらに・涙ながらに・昔ながらの・居ながらにして）",
+  "register": "Written",
+  "nuance": "A state that stays unchanged (from birth, old times) or while staying put.",
+  "constraints": "Fixed with a few words: 生まれ・涙・昔・居.",
+  "commonMistakes": "Using it as ordinary 'while doing' (that's ながら).",
+  "compareWith": [
+   "n1-tobakarini"
+  ],
+  "comparisonNotes": "昔ながらの = unchanged since old times. 居ながらにして = without leaving where you are.",
+  "examples": [
+   {
+    "ja": "この町には昔ながらの店が残っている。",
+    "en": "Old-fashioned shops that haven't changed in years still remain in this town."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-nagarani-1",
+    "sentence": "インターネットのおかげで、家に居（　　）世界中の人と話せる。",
+    "hint": "without leaving (home)",
+    "answer": "ながらにして",
+    "explanation": "居ながらにして = while staying where you are.",
+    "translation": "Thanks to the internet, you can talk with people all over the world without leaving home.",
+    "distractors": [
+     "んばかりに",
+     "なりに",
+     "ずくめで"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "ながら",
+      "note": "居ながら alone is also used."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "んばかりに",
+      "why": "んばかりに = almost (doing).",
+      "itemId": "n1-tobakarini"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-narini",
+  "category": "grammar",
+  "level": "N1",
+  "title": "なりに / なりの",
+  "meaning": "in one's own way; as far as A can",
+  "formation": "N／plain + なりに・なりの（自分なりに・子どもなりに）",
+  "register": "Neutral",
+  "nuance": "Within A's own limits or style, A does its best.",
+  "constraints": "Often modest about oneself or kindly about others.",
+  "commonMistakes": "Confusing it with らしく (typical of).",
+  "compareWith": [],
+  "comparisonNotes": "なりに = in A's own way, within its limits. らしく = in a way typical of A.",
+  "examples": [
+   {
+    "ja": "子どもは子どもなりに悩みがある。",
+    "en": "Children have worries of their own too."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-narini-1",
+    "sentence": "結果は残念だったが、自分（　　）全力を尽くしたので後悔はない。",
+    "hint": "in my own way",
+    "answer": "なりに",
+    "explanation": "Within my own limits, I did my best → 自分なりに.",
+    "translation": "The result was disappointing, but I gave it my all in my own way, so I have no regrets.",
+    "distractors": [
+     "ならではの",
+     "ながらに",
+     "とばかりに"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "なりにも",
+      "note": "Rare but accepted."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ならではの",
+      "why": "ならでは = unique to (praise), not 'in one's own way'.",
+      "itemId": "n1-naradeha"
+     },
+     {
+      "answer": "ながらに",
+      "why": "ながらに = as from the start (生まれながらに).",
+      "itemId": "n1-nagarani"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-zukume",
+  "category": "grammar",
+  "level": "N1",
+  "title": "ずくめ / まみれ / めく",
+  "meaning": "full of; covered in; has a hint of",
+  "formation": "N + ずくめ（黒ずくめ・いいことずくめ） ・ N + まみれ（泥・汗・血） ・ N + めく（春めく・謎めいた）",
+  "register": "Neutral",
+  "nuance": "ずくめ = entirely A (colour, good things). まみれ = covered in (liquid/dirt). めく = starts to feel like A.",
+  "constraints": "まみれ is for liquids/dirt sticking all over; だらけ is broader and negative.",
+  "commonMistakes": "Using まみれ for things like 'mistakes' (use だらけ).",
+  "compareWith": [
+   "f-gachi"
+  ],
+  "comparisonNotes": "ずくめ = all A (黒ずくめ・ごちそうずくめ). まみれ = coated in (汗まみれ). だらけ = full of (bad) things (間違いだらけ). めく = has the air of (春めく).",
+  "examples": [
+   {
+    "ja": "今年はいいことずくめの一年だった。",
+    "en": "This year was full of good things."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-zukume-1",
+    "sentence": "合格に昇進に結婚と、今年はいいこと（　　）の一年だった。",
+    "hint": "full of (good things)",
+    "answer": "ずくめ",
+    "explanation": "Nothing but good things → いいことずくめ.",
+    "translation": "Passing my exam, a promotion, getting married — this year has been nothing but good news.",
+    "distractors": [
+     "まみれ",
+     "だらけ",
+     "めき"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "ばかり",
+      "note": "Plain 'only'; correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "まみれ",
+      "why": "まみれ = covered in (dirt, sweat).",
+      "itemId": "n1-zukume"
+     },
+     {
+      "answer": "だらけ",
+      "why": "だらけ is negative (間違いだらけ); いいことだらけ is non-standard.",
+      "itemId": "f-gachi"
+     }
+    ]
+   },
+   {
+    "id": "n1-zukume-2",
+    "sentence": "畑仕事を終えた父は、泥（　　）になって帰ってきた。",
+    "hint": "covered in (dirt)",
+    "answer": "まみれ",
+    "explanation": "Covered all over in mud → 泥まみれ.",
+    "translation": "My father came home covered in mud after working in the fields.",
+    "distractors": [
+     "ずくめ",
+     "めき",
+     "がち"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "だらけ",
+      "note": "泥だらけ is also natural."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ずくめ",
+      "why": "ずくめ = entirely A (colour/things); 泥ずくめ is not used."
+     }
+    ]
+   },
+   {
+    "id": "n1-zukume-3",
+    "sentence": "三月に入り、日差しもだいぶ春（　　）きた。",
+    "hint": "starting to feel like (spring)",
+    "answer": "めいて",
+    "explanation": "Has the air of spring → 春めく (て-form: 春めいてきた).",
+    "translation": "Now that it's March, the sunshine has started to feel quite spring-like.",
+    "distractors": [
+     "らしくて",
+     "ずくめて",
+     "まみれて"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "らしくて",
+      "why": "春らしくなってきた is fine, but 春らしくてきた is ungrammatical."
+     },
+     {
+      "answer": "ずくめて",
+      "why": "ずくめ isn't a verb."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-taru",
+  "category": "grammar",
+  "level": "N1",
+  "title": "たる（者） / にあるまじき",
+  "meaning": "(someone) who is A (should…) / unbecoming of A",
+  "formation": "N + たる者／たるもの ・ N + にあるまじき N（行為・発言）",
+  "register": "Formal",
+  "nuance": "たる者 = anyone in the position of A must… にあるまじき = something that someone in position A must never do.",
+  "constraints": "",
+  "commonMistakes": "",
+  "compareWith": [
+   "n1-tomonaruto"
+  ],
+  "comparisonNotes": "教師たる者 = as a teacher, one must. 教師にあるまじき行為 = conduct unbecoming of a teacher.",
+  "examples": [
+   {
+    "ja": "リーダーたる者、常に冷静でなければならない。",
+    "en": "A leader must always remain calm."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-taru-1",
+    "sentence": "市民の手本となるべき警察官（　　）行為だ。",
+    "hint": "unbecoming of (one's position)",
+    "answer": "にあるまじき",
+    "explanation": "Conduct that someone in that position must never do → にあるまじき.",
+    "translation": "That is conduct unbecoming of a police officer, who should be a model for citizens.",
+    "distractors": [
+     "たる",
+     "ならではの",
+     "なりの"
+    ],
+    "difficulty": 3,
+    "accept": [
+     {
+      "answer": "としてあるまじき",
+      "note": "Also used."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "たる",
+      "why": "警察官たる行為 doesn't work; たる者 says what someone must do, it doesn't modify 行為 this way.",
+      "itemId": "n1-taru"
+     },
+     {
+      "answer": "ならではの",
+      "why": "ならではの = unique to (praise).",
+      "itemId": "n1-naradeha"
+     }
+    ]
+   },
+   {
+    "id": "n1-taru-2",
+    "sentence": "教師（　　）者、生徒の前で嘘をついてはいけない。",
+    "hint": "anyone who is (a teacher)",
+    "answer": "たる",
+    "explanation": "Someone in the position of A must… → たる者.",
+    "translation": "A teacher must never lie in front of students.",
+    "distractors": [
+     "にあるまじき",
+     "なりの",
+     "ともなる"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "である",
+      "note": "Plain; correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "にあるまじき",
+      "why": "にあるまじき modifies an action (行為・発言), not 者 in this sense.",
+      "itemId": "n1-taru"
+     },
+     {
+      "answer": "なりの",
+      "why": "なりの = in A's own way.",
+      "itemId": "n1-narini"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ }
+]

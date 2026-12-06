@@ -1,0 +1,1248 @@
+[
+ {
+  "id": "n1-gahayaika",
+  "category": "grammar",
+  "level": "N1",
+  "title": "が早いか",
+  "meaning": "no sooner had A than B; the instant A",
+  "formation": "Vる／Vた + が早いか",
+  "register": "Written; narration",
+  "nuance": "B follows A so fast it is almost simultaneous. Describes a real event someone was seen doing, usually in the past.",
+  "constraints": "Not for the speaker's own plans, requests or orders (✗ 着くが早いか電話してください).",
+  "commonMistakes": "Using it for intentions or commands; for 'as soon as you arrive, please…' use 次第.",
+  "compareWith": [
+   "n1-nari",
+   "g-ya-inaya",
+   "n1-sobakara",
+   "g-shidai"
+  ],
+  "comparisonNotes": "が早いか = the instant A happened, B (fast, often a bit surprising; past narrative). なり = right after A, the same person did something unexpected (third person, past). や否や = as soon as (written, very close to が早いか). そばから = every time A, B immediately undoes it (habitual).",
+  "examples": [
+   {
+    "ja": "ベルが鳴るが早いか、生徒たちは教室を飛び出した。",
+    "en": "The instant the bell rang, the students rushed out of the classroom."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-gahayaika-1",
+    "sentence": "息子は家に帰る（　　）、かばんを放り出して遊びに行ってしまった。",
+    "hint": "the instant (past, observed)",
+    "answer": "が早いか",
+    "explanation": "A real past event, B followed almost instantly → が早いか.",
+    "translation": "The moment my son got home, he threw down his bag and went out to play.",
+    "distractors": [
+     "次第",
+     "そばから",
+     "からというもの"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "や否や",
+      "note": "Same meaning, equally written."
+     },
+     {
+      "answer": "やいなや",
+      "note": "Kana spelling of や否や."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "なり",
+      "note": "Also fine (帰るなり): same person, B unexpected. Slightly more about the surprise than the speed."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "次第",
+      "why": "次第 is for planned future actions (帰り次第連絡します), and needs the ます-stem.",
+      "itemId": "g-shidai"
+     },
+     {
+      "answer": "そばから",
+      "why": "そばから is for something repeated that keeps being undone (片付けるそばから散らかす).",
+      "itemId": "n1-sobakara"
+     }
+    ]
+   },
+   {
+    "id": "n1-gahayaika-2",
+    "sentence": "駅に着き（　　）、こちらから連絡いたします。",
+    "hint": "as soon as (a planned action)",
+    "answer": "次第",
+    "explanation": "Contrast check. The speaker's own future plan → V-stem + 次第. が早いか only describes past events that were seen happening.",
+    "translation": "I'll contact you as soon as I arrive at the station.",
+    "distractors": [
+     "が早いか",
+     "なり",
+     "そばから"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "が早いか",
+      "why": "が早いか can't be used for the speaker's plans or requests, and it doesn't follow the ます-stem.",
+      "itemId": "n1-gahayaika"
+     },
+     {
+      "answer": "なり",
+      "why": "なり describes a past, observed action of someone else, and follows the dictionary form.",
+      "itemId": "n1-nari"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-nari",
+  "category": "grammar",
+  "level": "N1",
+  "title": "なり",
+  "meaning": "as soon as A, (the same person) B",
+  "formation": "Vる + なり",
+  "register": "Written / narrative",
+  "nuance": "Someone did A and then immediately did an unexpected B. Same subject for A and B. Past.",
+  "constraints": "Not used about yourself or for future plans; B is not a request or intention. Don't confuse with Vたなり (= and stayed that way: 出て行ったなり帰らない).",
+  "commonMistakes": "Using it with different subjects, or about the speaker.",
+  "compareWith": [
+   "n1-gahayaika",
+   "g-ya-inaya"
+  ],
+  "comparisonNotes": "が早いか = the instant A happened, B (fast, often a bit surprising; past narrative). なり = right after A, the same person did something unexpected (third person, past). や否や = as soon as (written, very close to が早いか). そばから = every time A, B immediately undoes it (habitual).",
+  "examples": [
+   {
+    "ja": "彼は部屋に入るなり、窓を全部開けた。",
+    "en": "As soon as he walked in, he opened all the windows."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-nari-1",
+    "sentence": "部長は会議室に入ってくる（　　）、「この企画は中止だ」と言った。",
+    "hint": "the moment he came in, he (same person, unexpected)",
+    "answer": "なり",
+    "explanation": "Same subject (部長) does A and then something unexpected right away → なり.",
+    "translation": "The moment the manager walked into the meeting room, he said, 'This project is cancelled.'",
+    "distractors": [
+     "次第",
+     "以来",
+     "そばから"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "や否や",
+      "note": "Also natural here."
+     },
+     {
+      "answer": "が早いか",
+      "note": "Possible; stresses the speed."
+     },
+     {
+      "answer": "やいなや",
+      "note": "Kana spelling of や否や."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "次第",
+      "why": "次第 is for planned actions, and attaches to the ます-stem.",
+      "itemId": "g-shidai"
+     },
+     {
+      "answer": "てからというもの",
+      "why": "てからというもの is 'ever since' a lasting change, not one instant reaction.",
+      "itemId": "n1-tekaratoiumono"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-sobakara",
+  "category": "grammar",
+  "level": "N1",
+  "title": "そばから",
+  "meaning": "no sooner A than B (again and again)",
+  "formation": "Vる／Vた + そばから",
+  "register": "Neutral; often a complaint",
+  "nuance": "Each time A is done, B immediately cancels it out. Repeated, habitual.",
+  "constraints": "Not for a single event.",
+  "commonMistakes": "Using it for a one-time 'as soon as'.",
+  "compareWith": [
+   "n1-gahayaika",
+   "n1-nari"
+  ],
+  "comparisonNotes": "が早いか = the instant A happened, B (fast, often a bit surprising; past narrative). なり = right after A, the same person did something unexpected (third person, past). や否や = as soon as (written, very close to が早いか). そばから = every time A, B immediately undoes it (habitual).",
+  "examples": [
+   {
+    "ja": "覚えるそばから忘れてしまう。",
+    "en": "I forget things as soon as I learn them."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-sobakara-1",
+    "sentence": "子どもたちは、私が片付ける（　　）おもちゃを散らかしていく。",
+    "hint": "as soon as (each time — undoing it)",
+    "answer": "そばから",
+    "explanation": "Repeated pattern: every time I tidy, they mess it up again → そばから.",
+    "translation": "No sooner do I tidy up than the children scatter their toys again.",
+    "distractors": [
+     "が早いか",
+     "なり",
+     "を皮切りに"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "が早いか",
+      "why": "が早いか describes one quick event, not a repeated cycle.",
+      "itemId": "n1-gahayaika"
+     },
+     {
+      "answer": "なり",
+      "why": "なり needs the same subject and one past event.",
+      "itemId": "n1-nari"
+     }
+    ]
+   },
+   {
+    "id": "n1-sobakara-2",
+    "sentence": "このドラマは毎週、見た（　　）内容を忘れてしまう。",
+    "hint": "every time (forgotten right after)",
+    "answer": "そばから",
+    "explanation": "Habitual: each time I watch it, I forget it at once → そばから (after Vた is also fine).",
+    "translation": "With this drama, I forget what happened as soon as I've watched it, every week.",
+    "distractors": [
+     "が早いか",
+     "とたん",
+     "が最後"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "とたん",
+      "why": "たとたん is a one-off 'just as' (with surprise), not a repeated cycle.",
+      "itemId": "g-totanni"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-tekaratoiumono",
+  "category": "grammar",
+  "level": "N1",
+  "title": "てからというもの",
+  "meaning": "ever since A (and things have been different)",
+  "formation": "Vて + からというもの",
+  "register": "Written; emotional",
+  "nuance": "A was a turning point; since then a state has continued. Stronger feeling than て以来.",
+  "constraints": "Not for one later event; B is a lasting change.",
+  "commonMistakes": "Using it for a single action after A.",
+  "compareWith": [
+   "n1-nari"
+  ],
+  "comparisonNotes": "てからというもの ≈ て以来, but with a sense of a big change in the speaker's life. Neither works for one immediate reaction (that's なり／が早いか).",
+  "examples": [
+   {
+    "ja": "犬を飼い始めてからというもの、毎朝早く起きるようになった。",
+    "en": "Ever since we got a dog, I've been getting up early every morning."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-tekaratoiumono-1",
+    "sentence": "娘が生まれ（　　）、夫は人が変わったように早く帰ってくる。",
+    "hint": "ever since (a turning point)",
+    "answer": "てからというもの",
+    "explanation": "A turning point and a lasting change → てからというもの.",
+    "translation": "Ever since our daughter was born, my husband comes home early like a different person.",
+    "distractors": [
+     "るなり",
+     "るが早いか",
+     "るそばから"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "て以来",
+      "note": "Same meaning, a little plainer."
+     },
+     {
+      "answer": "てから",
+      "note": "Grammatical, but loses the 'ever since' feeling."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "るなり",
+      "why": "なり is one instant reaction, not a lasting change.",
+      "itemId": "n1-nari"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-wokawakirini",
+  "category": "grammar",
+  "level": "N1",
+  "title": "を皮切りに（して）",
+  "meaning": "starting with A (then one after another)",
+  "formation": "N + を皮切りに／を皮切りとして",
+  "register": "Formal; events, tours, launches",
+  "nuance": "A is the first of a series of similar events that follow.",
+  "constraints": "B must be a spreading series, not a single result.",
+  "commonMistakes": "Using it for a simple 'from A'.",
+  "compareWith": [
+   "n1-niitarumade",
+   "g-wotooshite"
+  ],
+  "comparisonNotes": "を皮切りに = A is the first in a series (東京を皮切りに全国で公演). から〜にかけて / に至るまで mark the range, not the starting trigger.",
+  "examples": [
+   {
+    "ja": "東京公演を皮切りに、全国ツアーが始まる。",
+    "en": "Starting with the Tokyo concert, a nationwide tour begins."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-wokawakirini-1",
+    "sentence": "この店は駅前の一号店（　　）、次々と新しい店を開いている。",
+    "hint": "starting with (and then more)",
+    "answer": "を皮切りに",
+    "explanation": "First store, followed by a series of new ones → を皮切りに.",
+    "translation": "Starting with its first store in front of the station, this chain has opened one new branch after another.",
+    "distractors": [
+     "に至るまで",
+     "を限りに",
+     "をもって"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "を皮切りとして",
+      "note": "Same pattern, a bit more formal."
+     },
+     {
+      "answer": "を皮切りにして",
+      "note": "Same pattern."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "に至るまで",
+      "why": "に至るまで marks how far something extends (to even X), not a starting point.",
+      "itemId": "n1-niitarumade"
+     },
+     {
+      "answer": "を限りに",
+      "why": "を限りに marks an end (as of X, no more).",
+      "itemId": "n1-wokagirini"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-niitarumade",
+  "category": "grammar",
+  "level": "N1",
+  "title": "に至るまで / に至って（は） / に至っては",
+  "meaning": "even down to; only when it came to; as for (extreme case)",
+  "formation": "N/Vる + に至るまで ・ N/Vる + に至って（ようやく） ・ N + に至っては",
+  "register": "Formal / written",
+  "nuance": "に至るまで stresses how far a range extends (even small details). に至って = only after things reached this (bad) point. に至っては = taking the most extreme example.",
+  "constraints": "に至って is usually with ようやく／初めて.",
+  "commonMistakes": "Mixing up に至るまで (range) and に至っては (extreme example).",
+  "compareWith": [
+   "n1-wokawakirini"
+  ],
+  "comparisonNotes": "に至るまで: 'right down to X' (scope). に至って: 'not until it came to X'. に至っては: 'and X is the worst/most extreme of all'.",
+  "examples": [
+   {
+    "ja": "服装から言葉遣いに至るまで、細かく注意された。",
+    "en": "I was told off about everything, from my clothes right down to the way I talk."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-niitarumade-1",
+    "sentence": "この旅館は、建物から食器（　　）、すべて地元の職人が作ったものだ。",
+    "hint": "right down to (scope)",
+    "answer": "に至るまで",
+    "explanation": "From the building even down to the dishes → the range extends to small details: に至るまで.",
+    "translation": "Everything at this inn, from the building right down to the tableware, was made by local craftspeople.",
+    "distractors": [
+     "を皮切りに",
+     "に至っては",
+     "をよそに"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "まで",
+      "note": "Plain 'to/even'; correct, less emphatic."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "を皮切りに",
+      "why": "を皮切りに marks the first of a series, not how far a range reaches.",
+      "itemId": "n1-wokawakirini"
+     },
+     {
+      "answer": "に至っては",
+      "why": "に至っては singles out an extreme example and comments on it (…に至っては、一度も来ない)."
+     }
+    ]
+   },
+   {
+    "id": "n1-niitarumade-2",
+    "sentence": "被害者が出る（　　）、ようやく市は道路の改修を決めた。",
+    "hint": "only when it came to (with ようやく)",
+    "answer": "に至って",
+    "explanation": "Only after things reached a serious point did the city act → に至って + ようやく.",
+    "translation": "Only when someone got hurt did the city finally decide to repair the road.",
+    "distractors": [
+     "に至るまで",
+     "を限りに",
+     "が早いか"
+    ],
+    "difficulty": 3,
+    "accept": [
+     {
+      "answer": "に至り",
+      "note": "Written form of に至って."
+     },
+     {
+      "answer": "に至って初めて",
+      "note": "Also natural ('not until')."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "に至るまで",
+      "why": "に至るまで marks a range (even down to), not 'not until'."
+     },
+     {
+      "answer": "を限りに",
+      "why": "を限りに means 'as of (this) — and no more'.",
+      "itemId": "n1-wokagirini"
+     }
+    ]
+   },
+   {
+    "id": "n1-niitarumade-3",
+    "sentence": "最近の学生は本を読まない。弟（　　）、漫画すら読まない。",
+    "hint": "as for (the most extreme case)",
+    "answer": "に至っては",
+    "explanation": "Picks out the most extreme example and adds a comment → に至っては.",
+    "translation": "Students these days don't read books. My younger brother, for one, doesn't even read manga.",
+    "distractors": [
+     "に至るまで",
+     "ならでは",
+     "をおいて"
+    ],
+    "difficulty": 3,
+    "accept": [
+     {
+      "answer": "にいたっては",
+      "note": "Kana spelling."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "に至るまで",
+      "why": "に至るまで marks scope ('right down to'), and needs a range: AからBに至るまで."
+     },
+     {
+      "answer": "ならでは",
+      "why": "ならでは means 'unique to', which doesn't fit.",
+      "itemId": "n1-naradeha"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-wokagirini",
+  "category": "grammar",
+  "level": "N1",
+  "title": "を限りに",
+  "meaning": "as of (this point), no longer",
+  "formation": "N（今日・今月・今回…） + を限りに",
+  "register": "Formal; announcements",
+  "nuance": "Something that has continued ends at A.",
+  "constraints": "A is a time or occasion; B is an ending (retire, quit, close).",
+  "commonMistakes": "Confusing it with に限り (only / limited to).",
+  "compareWith": [
+   "n1-womotte",
+   "g-wotowazu"
+  ],
+  "comparisonNotes": "を限りに = from now on, no more (今日を限りに酒をやめる). をもって = formal 'as of', in official notices (本日をもって閉店). に限り = only (先着100名に限り).",
+  "examples": [
+   {
+    "ja": "今日を限りに、たばこをやめる。",
+    "en": "As of today, I'm giving up smoking."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-wokagirini-1",
+    "sentence": "今月（　　）、この劇場は四十年の歴史に幕を下ろす。",
+    "hint": "as of (end of)",
+    "answer": "を限りに",
+    "explanation": "Something that lasted 40 years ends at this point → を限りに.",
+    "translation": "This theatre will close at the end of this month after forty years.",
+    "distractors": [
+     "に限り",
+     "を皮切りに",
+     "に至って"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "をもって",
+      "note": "Same meaning, official tone."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "に限り",
+      "why": "に限り means 'only (for)': 今月に限り半額 = half-price this month only."
+     },
+     {
+      "answer": "を皮切りに",
+      "why": "を皮切りに marks a start, the opposite of an end.",
+      "itemId": "n1-wokawakirini"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-womotte",
+  "category": "grammar",
+  "level": "N1",
+  "title": "をもって",
+  "meaning": "as of; by means of (formal)",
+  "formation": "N + をもって（をもちまして）",
+  "register": "Very formal; notices, ceremonies, speeches",
+  "nuance": "(1) Time: marks an official ending point. (2) Means: by A (書面をもって通知する).",
+  "constraints": "Too stiff for everyday conversation.",
+  "commonMistakes": "Using it in casual speech.",
+  "compareWith": [
+   "n1-wokagirini"
+  ],
+  "comparisonNotes": "をもって (time) ≈ を限りに but official. をもって (means) ≈ で／によって, formal.",
+  "examples": [
+   {
+    "ja": "本日をもちまして、受付を終了いたしました。",
+    "en": "Registration closed as of today."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-womotte-1",
+    "sentence": "合否の結果は、後日書面（　　）お知らせいたします。",
+    "hint": "by means of (formal)",
+    "answer": "をもって",
+    "explanation": "Formal 'by (letter)' → をもって.",
+    "translation": "We will notify you of the result in writing at a later date.",
+    "distractors": [
+     "を限りに",
+     "を皮切りに",
+     "をよそに"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "にて",
+      "note": "Formal 'by/at'; natural in notices."
+     },
+     {
+      "answer": "で",
+      "note": "Plain 'by'; correct but less formal."
+     },
+     {
+      "answer": "によって",
+      "note": "Correct, a little heavy here."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "を限りに",
+      "why": "を限りに marks an end in time, not a means.",
+      "itemId": "n1-wokagirini"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-naradeha",
+  "category": "grammar",
+  "level": "N1",
+  "title": "ならでは（の）",
+  "meaning": "unique to A; that only A could do",
+  "formation": "N + ならではの N ・ N + ならでは（だ）",
+  "register": "Praise; ads, reviews",
+  "nuance": "Something only A has or can do. Positive evaluation.",
+  "constraints": "Not for negative traits.",
+  "commonMistakes": "Using it for faults or for a simple 'because it's A'.",
+  "compareWith": [
+   "n1-wooite"
+  ],
+  "comparisonNotes": "ならでは = only A has this (positive). をおいて〜ない = no one other than A (choice). だけあって = as expected of A (reason + praise).",
+  "examples": [
+   {
+    "ja": "この味は老舗ならではだ。",
+    "en": "Only a long-established shop could make this flavour."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-naradeha-1",
+    "sentence": "職人の手作り（　　）温かみが感じられる器だ。",
+    "hint": "unique to (handmade)",
+    "answer": "ならではの",
+    "explanation": "A quality that only handmade work has → ならではの.",
+    "translation": "This bowl has a warmth that only handmade work can give.",
+    "distractors": [
+     "をおいての",
+     "にひきかえ",
+     "はおろか"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "ならでは",
+      "note": "Accepted without の (the gap ends before 温かみ)."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "をおいて",
+      "why": "をおいて needs a negative: AをおいてほかにいないB.",
+      "itemId": "n1-wooite"
+     },
+     {
+      "answer": "にひきかえ",
+      "why": "にひきかえ contrasts two things ('in contrast to').",
+      "itemId": "n1-nihikikae"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-wooite",
+  "category": "grammar",
+  "level": "N1",
+  "title": "をおいて（ほかに）〜ない",
+  "meaning": "no one/nothing but A",
+  "formation": "N + をおいて（ほかに）〜ない",
+  "register": "Formal; strong recommendation",
+  "nuance": "A is the only suitable choice.",
+  "constraints": "Needs a negative or rhetorical question after it (ほかにいない／いるだろうか).",
+  "commonMistakes": "Forgetting the negative.",
+  "compareWith": [
+   "n1-naradeha"
+  ],
+  "comparisonNotes": "をおいて〜ない = A is the only choice. ならでは = a feature only A has.",
+  "examples": [
+   {
+    "ja": "この役を演じられるのは、彼をおいてほかにいない。",
+    "en": "No one but him could play this role."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-wooite-1",
+    "sentence": "この難しい交渉を任せられるのは、田中さん（　　）ほかにいない。",
+    "hint": "no one other than (with ない)",
+    "answer": "をおいて",
+    "explanation": "The only possible choice + ほかにいない → をおいて.",
+    "translation": "There's no one but Tanaka we could trust with this difficult negotiation.",
+    "distractors": [
+     "ならでは",
+     "はおろか",
+     "をよそに"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "を除いて",
+      "note": "Grammatical ('except'), but the emphasis on the only choice is lost; accepted."
+     },
+     {
+      "answer": "以外に",
+      "note": "Plain 'other than'; correct, less formal."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ならでは",
+      "why": "ならでは describes a feature only A has; it isn't followed by ほかにいない.",
+      "itemId": "n1-naradeha"
+     },
+     {
+      "answer": "はおろか",
+      "why": "はおろか = 'let alone', which doesn't fit.",
+      "itemId": "n1-haoroka"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-nitodomarazu",
+  "category": "grammar",
+  "level": "N1",
+  "title": "にとどまらず",
+  "meaning": "not limited to A; going beyond A",
+  "formation": "N／V plain + にとどまらず",
+  "register": "Written; news",
+  "nuance": "Something spreads beyond the expected scope A.",
+  "constraints": "B is a wider area/range.",
+  "commonMistakes": "Mixing it up with に限らず (not only — general statement).",
+  "compareWith": [
+   "n1-haoroka",
+   "g-wotowazu"
+  ],
+  "comparisonNotes": "にとどまらず = an effect spreads past A. に限らず = not only A, but generally. はおろか = not even (the basic A) — let alone.",
+  "examples": [
+   {
+    "ja": "その影響は国内にとどまらず、世界中に広がった。",
+    "en": "Its impact didn't stay within the country; it spread worldwide."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-nitodomarazu-1",
+    "sentence": "大雨の被害は県内（　　）、隣の県にまで及んだ。",
+    "hint": "not staying within (spread further)",
+    "answer": "にとどまらず",
+    "explanation": "The damage went beyond the prefecture → にとどまらず.",
+    "translation": "The heavy-rain damage didn't stop at the prefecture; it reached neighbouring ones too.",
+    "distractors": [
+     "はおろか",
+     "に至っては",
+     "をおいて"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "だけでなく",
+      "note": "Plain 'not only'; correct."
+     },
+     {
+      "answer": "のみならず",
+      "note": "Formal 'not only'; correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "はおろか",
+      "why": "はおろか = 'let alone' and usually comes with a negative.",
+      "itemId": "n1-haoroka"
+     },
+     {
+      "answer": "に至るまで",
+      "why": "に至るまで marks the extent of a list, not spreading beyond.",
+      "itemId": "n1-niitarumade"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-haoroka",
+  "category": "grammar",
+  "level": "N1",
+  "title": "はおろか",
+  "meaning": "let alone A; not to mention A",
+  "formation": "N + はおろか、N + も／さえ／まで",
+  "register": "Neutral–written; often negative",
+  "nuance": "B is the more basic/extreme case: if even B is (not) true, A obviously is (not). Often with ない.",
+  "constraints": "The speaker's own will/requests can't follow.",
+  "commonMistakes": "Putting the bigger thing after はおろか in the wrong order.",
+  "compareWith": [
+   "n1-nitodomarazu",
+   "g-dokoroka"
+  ],
+  "comparisonNotes": "はおろか = A is obvious; even B (the extreme). もさることながら = A is good, but B even more. どころか = far from A, actually the opposite.",
+  "examples": [
+   {
+    "ja": "彼は漢字はおろか、ひらがなも書けない。",
+    "en": "He can't write hiragana, let alone kanji."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-haoroka-1",
+    "sentence": "忙しくて、旅行（　　）、近所を散歩する時間さえない。",
+    "hint": "let alone (with さえ…ない)",
+    "answer": "はおろか",
+    "explanation": "Even the smaller thing (a walk) is impossible, so travel obviously is → はおろか.",
+    "translation": "I'm so busy I don't even have time for a walk around the neighbourhood, let alone a trip.",
+    "distractors": [
+     "もさることながら",
+     "にとどまらず",
+     "をものともせず"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "どころか",
+      "note": "Also fits ('far from travelling, not even a walk')."
+     },
+     {
+      "answer": "は言うまでもなく",
+      "note": "Correct, plainer."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "もさることながら",
+      "why": "もさることながら praises A then B; it isn't used with a negative.",
+      "itemId": "n1-mosarukotonagara"
+     },
+     {
+      "answer": "にとどまらず",
+      "why": "にとどまらず describes something spreading beyond A.",
+      "itemId": "n1-nitodomarazu"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-mosarukotonagara",
+  "category": "grammar",
+  "level": "N1",
+  "title": "もさることながら",
+  "meaning": "A, of course, but B even more",
+  "formation": "N + もさることながら",
+  "register": "Formal; evaluation",
+  "nuance": "Acknowledges A, then puts more weight on B. Usually positive.",
+  "constraints": "Not with negatives like はおろか.",
+  "commonMistakes": "Using it for 'let alone'.",
+  "compareWith": [
+   "n1-haoroka"
+  ],
+  "comparisonNotes": "もさることながら = A matters, B matters more. はおろか = not even B, so certainly not A.",
+  "examples": [
+   {
+    "ja": "この店は料理もさることながら、景色がすばらしい。",
+    "en": "The food here is good, but the view is even better."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-mosarukotonagara-1",
+    "sentence": "この映画は、ストーリー（　　）、音楽の美しさが印象に残った。",
+    "hint": "A is good, but B even more",
+    "answer": "もさることながら",
+    "explanation": "Story is acknowledged; the music impressed even more → もさることながら.",
+    "translation": "The story of this film was good, but it was the beauty of the music that stayed with me.",
+    "distractors": [
+     "はおろか",
+     "にひきかえ",
+     "をよそに"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "はもちろん",
+      "note": "Plain 'of course A'; correct."
+     },
+     {
+      "answer": "もいいが",
+      "note": "Casual paraphrase; correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "はおろか",
+      "why": "はおろか comes with a negative ('let alone'); here both are positive.",
+      "itemId": "n1-haoroka"
+     },
+     {
+      "answer": "にひきかえ",
+      "why": "にひきかえ sets two things in contrast (good vs bad).",
+      "itemId": "n1-nihikikae"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-woyosoni",
+  "category": "grammar",
+  "level": "N1",
+  "title": "をよそに",
+  "meaning": "ignoring (others' worry/opinion)",
+  "formation": "N（心配・反対・期待…） + をよそに",
+  "register": "Written",
+  "nuance": "Someone acts without regard to others' feelings or the situation. Often slightly critical.",
+  "constraints": "A is usually others' feelings or an atmosphere.",
+  "commonMistakes": "Confusing it with をものともせず (overcoming a difficulty, admirable).",
+  "compareWith": [
+   "n1-womonotomosezu",
+   "g-mokamawazu"
+  ],
+  "comparisonNotes": "をよそに = disregarding (others' worry) — often critical. をものともせず = undaunted by a hardship — admiring. もかまわず = not minding (人目, 汚れ).",
+  "examples": [
+   {
+    "ja": "親の心配をよそに、彼は一人で旅に出た。",
+    "en": "Paying no heed to his parents' worries, he set off travelling alone."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-woyosoni-1",
+    "sentence": "住民の反対（　　）、工事は予定通り始められた。",
+    "hint": "disregarding (people's opposition)",
+    "answer": "をよそに",
+    "explanation": "Residents' opposition was ignored → をよそに.",
+    "translation": "Ignoring the residents' opposition, construction began as scheduled.",
+    "distractors": [
+     "を皮切りに",
+     "をおいて",
+     "ならではの"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "を無視して",
+      "note": "Plain 'ignoring'; correct."
+     },
+     {
+      "answer": "にもかかわらず",
+      "note": "'Despite'; also natural."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "をものともせず",
+      "why": "をものともせず praises someone for overcoming a hardship; 'opposition' as an obstacle bravely overcome doesn't suit a construction project.",
+      "itemId": "n1-womonotomosezu"
+     },
+     {
+      "answer": "を皮切りに",
+      "why": "を皮切りに marks the first of a series.",
+      "itemId": "n1-wokawakirini"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-womonotomosezu",
+  "category": "grammar",
+  "level": "N1",
+  "title": "をものともせず（に）",
+  "meaning": "undaunted by; in defiance of (hardship)",
+  "formation": "N（困難・けが・悪天候…） + をものともせず",
+  "register": "Written; admiring",
+  "nuance": "Overcomes a difficulty bravely. Used about others, with admiration.",
+  "constraints": "Not about the speaker; not for ignoring people's feelings.",
+  "commonMistakes": "Using it for oneself.",
+  "compareWith": [
+   "n1-woyosoni"
+  ],
+  "comparisonNotes": "をものともせず = bravely overcoming a hardship (praise). をよそに = ignoring others' concerns (often critical).",
+  "examples": [
+   {
+    "ja": "彼女はけがをものともせず、決勝まで勝ち進んだ。",
+    "en": "Undaunted by her injury, she fought her way to the final."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-womonotomosezu-1",
+    "sentence": "救助隊は激しい吹雪（　　）、山小屋へ向かった。",
+    "hint": "undaunted by (a hardship)",
+    "answer": "をものともせず",
+    "explanation": "Brave action against a hardship (blizzard) → をものともせず.",
+    "translation": "Undaunted by the fierce blizzard, the rescue team headed for the mountain hut.",
+    "distractors": [
+     "をよそに",
+     "ならではの",
+     "を限りに"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "にもめげず",
+      "note": "'Not discouraged by'; natural."
+     },
+     {
+      "answer": "にも負けず",
+      "note": "Plain 'not beaten by'; natural."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "をよそに",
+      "why": "をよそに means ignoring others' feelings; a blizzard isn't something you 'disregard' like that.",
+      "itemId": "n1-woyosoni"
+     },
+     {
+      "answer": "ならではの",
+      "why": "ならでは = unique to.",
+      "itemId": "n1-naradeha"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-nihikikae",
+  "category": "grammar",
+  "level": "N1",
+  "title": "にひきかえ",
+  "meaning": "in contrast to A",
+  "formation": "N／V plain + の + にひきかえ",
+  "register": "Written; evaluative",
+  "nuance": "Contrasts two things, usually praising one and criticising the other.",
+  "constraints": "Subjective comparison, not neutral data.",
+  "commonMistakes": "Using it for neutral differences (use に対して).",
+  "compareWith": [
+   "g-toiedomo"
+  ],
+  "comparisonNotes": "にひきかえ = subjective contrast (good vs bad). に対して = neutral contrast.",
+  "examples": [
+   {
+    "ja": "兄が社交的なのにひきかえ、弟はおとなしい。",
+    "en": "In contrast to his outgoing older brother, the younger one is quiet."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-nihikikae-1",
+    "sentence": "まじめな姉（　　）、妹は毎日遊んでばかりいる。",
+    "hint": "in contrast to (evaluative)",
+    "answer": "にひきかえ",
+    "explanation": "Praising one sister and criticising the other → にひきかえ.",
+    "translation": "Unlike her hard-working older sister, the younger one does nothing but play every day.",
+    "distractors": [
+     "をよそに",
+     "もさることながら",
+     "をおいて"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "に比べて",
+      "note": "Plain 'compared with'; correct."
+     },
+     {
+      "answer": "と違って",
+      "note": "Plain 'unlike'; correct."
+     },
+     {
+      "answer": "に対して",
+      "note": "Neutral contrast; acceptable."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "をよそに",
+      "why": "をよそに = ignoring (others' concerns).",
+      "itemId": "n1-woyosoni"
+     },
+     {
+      "answer": "もさることながら",
+      "why": "もさることながら adds a stronger second positive point.",
+      "itemId": "n1-mosarukotonagara"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-toiedomo",
+  "category": "grammar",
+  "level": "N1",
+  "title": "といえども",
+  "meaning": "even though; even (A, who should know better)",
+  "formation": "N／plain form + といえども（たとえ〜といえども）",
+  "register": "Formal / written",
+  "nuance": "Even if A is true (even a pro/expert), B still holds. Often with も／ない.",
+  "constraints": "Stiff; in speech use といっても／でも.",
+  "commonMistakes": "Confusing it with とはいえ (concession about a fact you just stated).",
+  "compareWith": [
+   "g-toiedomo",
+   "n1-naraiza"
+  ],
+  "comparisonNotes": "といえども = even (someone/something you'd expect to be an exception). とはいえ = admittedly A, but. ならいざしらず = A would be one thing, but not B.",
+  "examples": [
+   {
+    "ja": "専門家といえども、間違えることはある。",
+    "en": "Even experts make mistakes."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-toiedomo-1",
+    "sentence": "どんなに優秀な医者（　　）、すべての病気を治せるわけではない。",
+    "hint": "even (a top doctor)",
+    "answer": "といえども",
+    "explanation": "Even someone expected to manage can't → といえども.",
+    "translation": "Even the most brilliant doctor can't cure every disease.",
+    "distractors": [
+     "ならいざしらず",
+     "にひきかえ",
+     "をもって"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "でも",
+      "note": "Plain 'even'; correct."
+     },
+     {
+      "answer": "であっても",
+      "note": "Correct, a bit more formal."
+     },
+     {
+      "answer": "といっても",
+      "note": "Spoken version; acceptable."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ならいざしらず",
+      "why": "ならいざしらず = 'A would be one thing, but'. It introduces an exception, not 'even A'.",
+      "itemId": "n1-naraiza"
+     },
+     {
+      "answer": "にひきかえ",
+      "why": "にひきかえ contrasts two things.",
+      "itemId": "n1-nihikikae"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-naraiza",
+  "category": "grammar",
+  "level": "N1",
+  "title": "ならいざしらず",
+  "meaning": "A would be one thing, but (B is unacceptable)",
+  "formation": "N／plain + ならいざしらず",
+  "register": "Written; critical",
+  "nuance": "If it were A, it could be excused; but this is B, so it isn't.",
+  "constraints": "Usually criticises B.",
+  "commonMistakes": "Using it like といえども.",
+  "compareWith": [
+   "n1-toiedomo"
+  ],
+  "comparisonNotes": "ならいざしらず = A could be excused, B can't. といえども = even A (no exception).",
+  "examples": [
+   {
+    "ja": "子どもならいざしらず、大人がそんなことをするなんて。",
+    "en": "From a child it might be forgivable, but an adult doing that?"
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-naraiza-1",
+    "sentence": "初心者（　　）、十年もやっているのにこんな失敗をするとは。",
+    "hint": "if it were a beginner, fine — but",
+    "answer": "ならいざしらず",
+    "explanation": "A beginner could be excused; someone with ten years' experience can't → ならいざしらず.",
+    "translation": "From a beginner I'd understand, but making this kind of mistake after ten years?",
+    "distractors": [
+     "といえども",
+     "にひきかえ",
+     "をよそに"
+    ],
+    "difficulty": 3,
+    "accept": [
+     {
+      "answer": "ならともかく",
+      "note": "Close in meaning, a bit plainer."
+     },
+     {
+      "answer": "ならまだしも",
+      "note": "Close in meaning."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "といえども",
+      "why": "といえども = 'even A'. 'Even a beginner, after ten years…' doesn't make sense.",
+      "itemId": "n1-toiedomo"
+     },
+     {
+      "answer": "を皮切りに",
+      "why": "を皮切りに marks the start of a series.",
+      "itemId": "n1-wokawakirini"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ }
+]

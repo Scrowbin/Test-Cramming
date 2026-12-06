@@ -1,0 +1,351 @@
+[
+ {
+  "id": "n1-taritomo",
+  "category": "grammar",
+  "level": "N1",
+  "title": "たりとも〜ない",
+  "meaning": "not even (one)",
+  "formation": "一 + counter + たりとも〜ない（一円たりとも・一日たりとも）",
+  "register": "Written / emphatic",
+  "nuance": "Not even the smallest amount.",
+  "constraints": "Only after 1 + counter; needs a negative.",
+  "commonMistakes": "Using it with numbers other than 1.",
+  "compareWith": [
+   "n1-dani"
+  ],
+  "comparisonNotes": "たりとも = not even one (1円たりとも). だに = even (just thinking — 想像するだに). すら = even (≈ さえ, written). と思いきや = I thought A, but actually not.",
+  "examples": [
+   {
+    "ja": "一日たりとも練習を休んだことはない。",
+    "en": "I haven't missed a single day of practice."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-taritomo-1",
+    "sentence": "試験まであと一か月。一日（　　）無駄にはできない。",
+    "hint": "not even (one day)",
+    "answer": "たりとも",
+    "explanation": "一 + counter + たりとも + negative.",
+    "translation": "Only a month until the exam. I can't waste even a single day.",
+    "distractors": [
+     "ずくめ",
+     "まみれ",
+     "なりに"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "として",
+      "note": "一日として〜ない is also used."
+     },
+     {
+      "answer": "も",
+      "note": "Plain; correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "すら",
+      "why": "すら is possible in some contexts but 一日すら is uncommon; the set phrase is 一日たりとも.",
+      "itemId": "n1-dani"
+     },
+     {
+      "answer": "ずくめ",
+      "why": "ずくめ = full of.",
+      "itemId": "n1-zukume"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-dani",
+  "category": "grammar",
+  "level": "N1",
+  "title": "だに / すら",
+  "meaning": "even (just A)",
+  "formation": "Vる（考える・想像する・聞く）+ だに ・ N + だに〜ない（夢にだに思わない） ・ N + すら",
+  "register": "Written",
+  "nuance": "だに = even just doing A (is enough to…), or not even A. すら ≈ さえ.",
+  "constraints": "だに is limited to a few verbs/nouns.",
+  "commonMistakes": "",
+  "compareWith": [
+   "n1-taritomo"
+  ],
+  "comparisonNotes": "たりとも = not even one (1円たりとも). だに = even (just thinking — 想像するだに). すら = even (≈ さえ, written). と思いきや = I thought A, but actually not.",
+  "examples": [
+   {
+    "ja": "事故のことは、思い出すだに恐ろしい。",
+    "en": "Even remembering the accident is terrifying."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-dani-1",
+    "sentence": "地震がもう一度来たらと思うと、想像する（　　）恐ろしい。",
+    "hint": "even just (imagining)",
+    "answer": "だに",
+    "explanation": "Just imagining it is frightening → 想像するだに.",
+    "translation": "If another earthquake came… just imagining it is frightening.",
+    "distractors": [
+     "たりとも",
+     "までもなく",
+     "とばかりに"
+    ],
+    "difficulty": 3,
+    "accept": [
+     {
+      "answer": "だけで",
+      "note": "Plain 'just'; correct."
+     },
+     {
+      "answer": "だけでも",
+      "note": "Correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "たりとも",
+      "why": "たりとも follows 一 + counter.",
+      "itemId": "n1-taritomo"
+     },
+     {
+      "answer": "までもなく",
+      "why": "までもなく = without needing to.",
+      "itemId": "n1-mademonai"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-toomoikiya",
+  "category": "grammar",
+  "level": "N1",
+  "title": "と思いきや",
+  "meaning": "I thought A, but (surprisingly) not",
+  "formation": "plain + と思いきや",
+  "register": "Written–spoken",
+  "nuance": "The expectation A turned out wrong.",
+  "constraints": "B is unexpected.",
+  "commonMistakes": "Using it for expectations that came true.",
+  "compareWith": [],
+  "comparisonNotes": "と思いきや = expected A, but no. と思ったら = just when I thought A (could be confirmed).",
+  "examples": [
+   {
+    "ja": "簡単に勝てると思いきや、最後に逆転された。",
+    "en": "I thought we'd win easily, but we were beaten at the end."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-toomoikiya-1",
+    "sentence": "今日は晴れる（　　）、午後から急に雨が降り出した。",
+    "hint": "I expected A, but not",
+    "answer": "と思いきや",
+    "explanation": "Expectation (sunny) turned out wrong → と思いきや.",
+    "translation": "I thought it would be sunny today, but it suddenly started raining in the afternoon.",
+    "distractors": [
+     "とばかりに",
+     "とあれば",
+     "といえども"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "かと思ったら",
+      "note": "Spoken equivalent; correct."
+     },
+     {
+      "answer": "と思ったのに",
+      "note": "Plain; correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "とばかりに",
+      "why": "とばかりに = as if to say.",
+      "itemId": "n1-tobakarini"
+     },
+     {
+      "answer": "とあれば",
+      "why": "とあれば = if it's for….",
+      "itemId": "n1-toareba"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-nisokushite",
+  "category": "grammar",
+  "level": "N1",
+  "title": "に即して / を踏まえて",
+  "meaning": "in line with (facts/rules) / based on (taking into account)",
+  "formation": "N（事実・現実・法律）+ に即して ・ N（結果・意見・経験）+ を踏まえて",
+  "register": "Formal",
+  "nuance": "に即して = in accordance with actual facts/rules. を踏まえて = taking A as the basis for a next step.",
+  "constraints": "",
+  "commonMistakes": "Swapping them; を踏まえて needs a following decision/plan.",
+  "compareWith": [
+   "g-wotooshite"
+  ],
+  "comparisonNotes": "に即して = matching reality/rules. に基づいて = based on (data, law). を踏まえて = taking into account (results, opinions) and building on them.",
+  "examples": [
+   {
+    "ja": "事実に即して報告してください。",
+    "en": "Please report in line with the facts."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-nisokushite-1",
+    "sentence": "前回の反省（　　）、今回は準備期間を長くとった。",
+    "hint": "building on (taking into account)",
+    "answer": "を踏まえて",
+    "explanation": "Taking last time's lessons as a basis for the next step → を踏まえて.",
+    "translation": "Taking last time's lessons into account, we allowed a longer preparation period this time.",
+    "distractors": [
+     "に即して",
+     "をよそに",
+     "を皮切りに"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "を生かして",
+      "note": "Plain 'making use of'; correct."
+     },
+     {
+      "answer": "に基づいて",
+      "note": "Acceptable."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "に即して",
+      "why": "に即して = in line with (facts, rules); 反省に即して is unnatural.",
+      "itemId": "n1-nisokushite"
+     },
+     {
+      "answer": "をよそに",
+      "why": "をよそに = ignoring.",
+      "itemId": "n1-woyosoni"
+     }
+    ]
+   },
+   {
+    "id": "n1-nisokushite-2",
+    "sentence": "法律は時代の変化（　　）見直されるべきだ。",
+    "hint": "in line with (reality)",
+    "answer": "に即して",
+    "explanation": "In accordance with actual changes → に即して.",
+    "translation": "Laws should be reviewed in line with the changes of the times.",
+    "distractors": [
+     "をよそに",
+     "をものともせず",
+     "にひきかえ"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "に合わせて",
+      "note": "Plain; correct."
+     },
+     {
+      "answer": "に応じて",
+      "note": "Correct."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "を踏まえて",
+      "note": "Also natural: 'taking the changes into account', i.e. building on them rather than matching them."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-wokaerimizu",
+  "category": "grammar",
+  "level": "N1",
+  "title": "を顧みず / もかえりみず",
+  "meaning": "without regard for (risk to oneself)",
+  "formation": "N（危険・身の安全・家庭）+ を顧みず",
+  "register": "Written",
+  "nuance": "Acts without considering danger or cost to oneself (often brave, sometimes reckless).",
+  "constraints": "",
+  "commonMistakes": "",
+  "compareWith": [
+   "n1-womonotomosezu",
+   "n1-woyosoni"
+  ],
+  "comparisonNotes": "を顧みず = not considering (one's own safety). をものともせず = undaunted by (a hardship). をよそに = ignoring others' worries.",
+  "examples": [
+   {
+    "ja": "彼は危険を顧みず、川に飛び込んだ。",
+    "en": "He jumped into the river without regard for the danger."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-wokaerimizu-1",
+    "sentence": "消防士は自らの危険（　　）、燃える家に飛び込んで子どもを救った。",
+    "hint": "without regard for (one's own danger)",
+    "answer": "を顧みず",
+    "explanation": "Not considering danger to oneself → を顧みず.",
+    "translation": "Without regard for his own safety, the firefighter rushed into the burning house and saved the child.",
+    "distractors": [
+     "をよそに",
+     "を皮切りに",
+     "にひきかえ"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "もかえりみず",
+      "note": "Kana + も; same."
+     },
+     {
+      "answer": "を顧みずに",
+      "note": "With に; same."
+     },
+     {
+      "answer": "をかえりみず",
+      "note": "Kana spelling."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "をものともせず",
+      "note": "Also natural: stresses bravely overcoming the danger."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "をよそに",
+      "why": "をよそに is for others' worries/opinions, not one's own danger.",
+      "itemId": "n1-woyosoni"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ }
+]

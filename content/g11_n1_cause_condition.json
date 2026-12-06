@@ -1,0 +1,872 @@
+[
+ {
+  "id": "n1-yueni",
+  "category": "grammar",
+  "level": "N1",
+  "title": "ゆえ（に） / がゆえ（に）",
+  "meaning": "because of; therefore (formal)",
+  "formation": "N（の）／plain + ゆえ（に）・がゆえに ・ 文頭: ゆえに",
+  "register": "Very formal / written",
+  "nuance": "States a cause in a logical, stiff way. 若さゆえ = because of youth.",
+  "constraints": "Too stiff for conversation.",
+  "commonMistakes": "Using it in casual speech.",
+  "compareWith": [
+   "n1-toatte",
+   "n1-kototote"
+  ],
+  "comparisonNotes": "ゆえ(に) = therefore/because (stiff, written). とあって = because of this special situation, (people) naturally… (observer's view). こととて = because (apologising; old-fashioned). んがため / べく = in order to (strong will, formal).",
+  "examples": [
+   {
+    "ja": "若さゆえの過ちだった。",
+    "en": "It was a mistake of youth."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-yueni-1",
+    "sentence": "彼は正直である（　　）、損をすることも多い。",
+    "hint": "because (formal)",
+    "answer": "がゆえに",
+    "explanation": "Formal cause → がゆえに (after a plain verb/である).",
+    "translation": "Because he is honest, he often ends up losing out.",
+    "distractors": [
+     "とあって",
+     "べく",
+     "とあれば"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "ゆえに",
+      "note": "Also correct."
+     },
+     {
+      "answer": "ために",
+      "note": "Plain 'because'; correct."
+     },
+     {
+      "answer": "ので",
+      "note": "Plain; correct but casual for this style."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "とあって",
+      "why": "とあって describes how people naturally react to a special situation (連休とあって混雑した).",
+      "itemId": "n1-toatte"
+     },
+     {
+      "answer": "べく",
+      "why": "べく means 'in order to'.",
+      "itemId": "n1-beku"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-toatte",
+  "category": "grammar",
+  "level": "N1",
+  "title": "とあって",
+  "meaning": "because of (a special situation), naturally…",
+  "formation": "N／plain + とあって",
+  "register": "Written; news-like",
+  "nuance": "A is a special circumstance; B is the natural result seen by an observer (crowds, excitement).",
+  "constraints": "Not for the speaker's own will; B is an observed result.",
+  "commonMistakes": "Using it for personal reasons/excuses.",
+  "compareWith": [
+   "n1-yueni",
+   "n1-toareba"
+  ],
+  "comparisonNotes": "ゆえ(に) = therefore/because (stiff, written). とあって = because of this special situation, (people) naturally… (observer's view). こととて = because (apologising; old-fashioned). んがため / べく = in order to (strong will, formal).",
+  "examples": [
+   {
+    "ja": "連休とあって、観光地はどこも混雑している。",
+    "en": "It's a long weekend, so tourist spots are crowded everywhere."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-toatte-1",
+    "sentence": "人気歌手が来る（　　）、会場には朝から長い列ができた。",
+    "hint": "because (special situation → natural result)",
+    "answer": "とあって",
+    "explanation": "Special situation (a famous singer) → naturally a long queue. Observer's view → とあって.",
+    "translation": "Because a popular singer was coming, a long queue formed at the venue from early morning.",
+    "distractors": [
+     "とあれば",
+     "んがため",
+     "なくして"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "ので",
+      "note": "Plain 'because'; correct."
+     },
+     {
+      "answer": "ため",
+      "note": "Neutral 'because'; correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "とあれば",
+      "why": "とあれば is a condition ('if it's for…, I'll even…'), not a cause of something that happened.",
+      "itemId": "n1-toareba"
+     },
+     {
+      "answer": "んがため",
+      "why": "んがため means 'in order to'.",
+      "itemId": "n1-ngatame"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-kototote",
+  "category": "grammar",
+  "level": "N1",
+  "title": "こととて",
+  "meaning": "because (apologetic, old-fashioned)",
+  "formation": "N の／plain + こととて",
+  "register": "Old-fashioned, formal",
+  "nuance": "Gives a reason as an apology or excuse (慣れぬこととて = since I'm unused to it).",
+  "constraints": "Often with ぬ／ない forms and apologies.",
+  "commonMistakes": "Using it for positive reasons.",
+  "compareWith": [
+   "n1-yueni"
+  ],
+  "comparisonNotes": "ゆえ(に) = therefore/because (stiff, written). とあって = because of this special situation, (people) naturally… (observer's view). こととて = because (apologising; old-fashioned). んがため / べく = in order to (strong will, formal).",
+  "examples": [
+   {
+    "ja": "慣れぬこととて、ご迷惑をおかけしました。",
+    "en": "Being unused to it, I caused you trouble."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-kototote-1",
+    "sentence": "何分子どものした（　　）、どうかお許しください。",
+    "hint": "because (apologising)",
+    "answer": "こととて",
+    "explanation": "Apologetic reason: it was a child who did it → こととて.",
+    "translation": "As it was done by a child, please forgive it.",
+    "distractors": [
+     "とあって",
+     "べく",
+     "が最後"
+    ],
+    "difficulty": 3,
+    "accept": [
+     {
+      "answer": "ことなので",
+      "note": "Plain version; correct."
+     },
+     {
+      "answer": "ことですから",
+      "note": "Polite plain version; correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "とあって",
+      "why": "とあって describes an observed natural result, not an apology.",
+      "itemId": "n1-toatte"
+     },
+     {
+      "answer": "べく",
+      "why": "べく = in order to.",
+      "itemId": "n1-beku"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-ngatame",
+  "category": "grammar",
+  "level": "N1",
+  "title": "んがため（に）",
+  "meaning": "in order to (strong determination)",
+  "formation": "V ない-form + んがため（に）（する→せんがため）",
+  "register": "Very formal / written",
+  "nuance": "Purpose with strong will, often a big goal.",
+  "constraints": "Not for everyday small purposes.",
+  "commonMistakes": "Wrong form: 勝つ→勝たんがため, する→せんがため.",
+  "compareWith": [
+   "n1-beku"
+  ],
+  "comparisonNotes": "ゆえ(に) = therefore/because (stiff, written). とあって = because of this special situation, (people) naturally… (observer's view). こととて = because (apologising; old-fashioned). んがため / べく = in order to (strong will, formal).",
+  "examples": [
+   {
+    "ja": "勝たんがために、彼は毎日練習を重ねた。",
+    "en": "Determined to win, he practised every day."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-ngatame-1",
+    "sentence": "夢を実現させ（　　）、彼は寝る間も惜しんで働いた。",
+    "hint": "in order to (strong will)",
+    "answer": "んがため",
+    "explanation": "Strong-willed purpose, written → ない-stem + んがため (実現させ＋ん).",
+    "translation": "Determined to make his dream come true, he worked without even sleeping.",
+    "distractors": [
+     "るなり",
+     "るが早いか",
+     "たら最後"
+    ],
+    "difficulty": 3,
+    "accept": [
+     {
+      "answer": "んがために",
+      "note": "With に; same."
+     },
+     {
+      "answer": "るために",
+      "note": "Plain 'in order to'; correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "るなり",
+      "why": "なり = as soon as.",
+      "itemId": "n1-nari"
+     },
+     {
+      "answer": "るが早いか",
+      "why": "が早いか = the instant.",
+      "itemId": "n1-gahayaika"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-beku",
+  "category": "grammar",
+  "level": "N1",
+  "title": "べく / べくもない",
+  "meaning": "in order to; (there's) no way to",
+  "formation": "Vる + べく（する→すべく） ・ Vる + べくもない",
+  "register": "Formal / written",
+  "nuance": "べく = purpose, formal. べくもない = impossible (知るべくもない = no way of knowing).",
+  "constraints": "B after べく is not a request or order.",
+  "commonMistakes": "Confusing べくもない with べきではない (shouldn't).",
+  "compareWith": [
+   "n1-ngatame"
+  ],
+  "comparisonNotes": "ゆえ(に) = therefore/because (stiff, written). とあって = because of this special situation, (people) naturally… (observer's view). こととて = because (apologising; old-fashioned). んがため / べく = in order to (strong will, formal).",
+  "examples": [
+   {
+    "ja": "留学すべく、貯金をしている。",
+    "en": "I'm saving money to study abroad."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-beku-1",
+    "sentence": "事故の原因を明らかにす（　　）、調査委員会が設置された。",
+    "hint": "in order to (formal)",
+    "answer": "べく",
+    "explanation": "Formal purpose → すべく.",
+    "translation": "An investigative committee was set up to determine the cause of the accident.",
+    "distractors": [
+     "べき",
+     "るがゆえに",
+     "るとあって"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "るために",
+      "note": "Plain 'in order to'; correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "べき",
+      "why": "べき = should; it can't link to the next clause like this."
+     },
+     {
+      "answer": "るがゆえに",
+      "why": "がゆえに = because, not 'in order to'.",
+      "itemId": "n1-yueni"
+     }
+    ]
+   },
+   {
+    "id": "n1-beku-2",
+    "sentence": "田舎の古い家では、都会のような便利さは望む（　　）。",
+    "hint": "there's no way to (impossible)",
+    "answer": "べくもない",
+    "explanation": "Impossible to expect → 望むべくもない.",
+    "translation": "In an old country house, there's no hope of city-style convenience.",
+    "distractors": [
+     "べきではない",
+     "に足らない",
+     "までもない"
+    ],
+    "difficulty": 3,
+    "wrong": [
+     {
+      "answer": "べきではない",
+      "why": "べきではない = shouldn't, a judgement; the point is that it's impossible."
+     },
+     {
+      "answer": "に足らない",
+      "why": "に足らない = not worth (doing).",
+      "itemId": "n1-nitaru"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-toareba",
+  "category": "grammar",
+  "level": "N1",
+  "title": "とあれば",
+  "meaning": "if it's (for) A, (I'll do anything)",
+  "formation": "N／plain + とあれば",
+  "register": "Written / formal",
+  "nuance": "If it's a special reason like this, the speaker is willing to do B, even something hard.",
+  "constraints": "B is the speaker's resolve or what's acceptable.",
+  "commonMistakes": "Using it for natural results (とあって).",
+  "compareWith": [
+   "n1-toatte"
+  ],
+  "comparisonNotes": "とあれば = condition ('if it's for X, I'll…'). とあって = cause ('because it was X, people…').",
+  "examples": [
+   {
+    "ja": "子どものためとあれば、どんな苦労も惜しまない。",
+    "en": "If it's for my children, I'll spare no effort."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-toareba-1",
+    "sentence": "社長の命令（　　）、従うしかない。",
+    "hint": "if it's (that special reason)",
+    "answer": "とあれば",
+    "explanation": "If it's the president's order, the speaker will go along with it → とあれば.",
+    "translation": "If it's an order from the president, we have no choice but to obey.",
+    "distractors": [
+     "とあって",
+     "こととて",
+     "なくして"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "なら",
+      "note": "Plain 'if'; correct."
+     },
+     {
+      "answer": "であれば",
+      "note": "Formal 'if'; correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "とあって",
+      "why": "とあって gives a cause for an observed result; here it's a condition for the speaker's decision.",
+      "itemId": "n1-toatte"
+     },
+     {
+      "answer": "こととて",
+      "why": "こととて is an apologetic reason.",
+      "itemId": "n1-kototote"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-tarasaigo",
+  "category": "grammar",
+  "level": "N1",
+  "title": "たら最後 / が最後",
+  "meaning": "once A happens, it's all over",
+  "formation": "Vた + ら最後 ・ Vた + が最後",
+  "register": "Neutral; warnings",
+  "nuance": "Once A happens, a bad situation B inevitably follows.",
+  "constraints": "B is a bad, irreversible result.",
+  "commonMistakes": "Using it for good results.",
+  "compareWith": [
+   "n1-basoremade"
+  ],
+  "comparisonNotes": "たら最後 = once A, it's hopeless (bad result follows). ばそれまでだ = if A, everything is wasted.",
+  "examples": [
+   {
+    "ja": "あの人に話したら最後、すぐに町中に広まる。",
+    "en": "Once you tell him, the whole town will know."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-tarasaigo-1",
+    "sentence": "この本は、読み始め（　　）、最後まで止まらなくなる。",
+    "hint": "once you start, there's no stopping",
+    "answer": "たら最後",
+    "explanation": "Once A happens, B is inevitable → たら最後.",
+    "translation": "Once you start reading this book, you can't stop until the end.",
+    "distractors": [
+     "るなり",
+     "るべく",
+     "るそばから"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "たが最後",
+      "note": "Same meaning, a bit stiffer."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "るなり",
+      "why": "なり = as soon as (one past event).",
+      "itemId": "n1-nari"
+     },
+     {
+      "answer": "れば",
+      "why": "Plain 'if'; it loses the 'once — there's no going back' sense, and is too weak here."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-nakushite",
+  "category": "grammar",
+  "level": "N1",
+  "title": "なくして（は）",
+  "meaning": "without A, B (is impossible)",
+  "formation": "N + なくして（は）〜ない",
+  "register": "Formal",
+  "nuance": "A is essential; without it B can't happen.",
+  "constraints": "Followed by a negative or impossibility.",
+  "commonMistakes": "Using it for 'without (doing)' in a neutral way (use ずに／なしで).",
+  "compareWith": [
+   "g-naikotoniha"
+  ],
+  "comparisonNotes": "なくしては〜ない = without A, B impossible (formal). ないことには = unless A happens (spoken-ish). を抜きにしては = leaving A out, B impossible.",
+  "examples": [
+   {
+    "ja": "努力なくして成功はない。",
+    "en": "There's no success without effort."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-nakushite-1",
+    "sentence": "皆さんの協力（　　）、この計画は成功しなかっただろう。",
+    "hint": "without (it would be impossible)",
+    "answer": "なくしては",
+    "explanation": "Without A, B impossible → なくしては.",
+    "translation": "Without everyone's cooperation, this plan would not have succeeded.",
+    "distractors": [
+     "とあれば",
+     "をもって",
+     "ゆえに"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "なくして",
+      "note": "Without は; same."
+     },
+     {
+      "answer": "がなければ",
+      "note": "Plain 'if there were no'; correct."
+     },
+     {
+      "answer": "なしには",
+      "note": "Correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "とあれば",
+      "why": "とあれば = 'if it's for…, I'll do it'.",
+      "itemId": "n1-toareba"
+     },
+     {
+      "answer": "をもって",
+      "why": "をもって = by means of / as of.",
+      "itemId": "n1-womotte"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-monowo",
+  "category": "grammar",
+  "level": "N1",
+  "title": "ものを",
+  "meaning": "if only (but…); regret or reproach",
+  "formation": "plain form (often ば／たら…のに) + ものを",
+  "register": "Written / emotional",
+  "nuance": "Expresses regret or criticism that someone didn't do what would have helped. Like のに, stronger.",
+  "constraints": "Usually after a ば／たら clause.",
+  "commonMistakes": "Using it for neutral facts.",
+  "compareWith": [
+   "n1-basoremade"
+  ],
+  "comparisonNotes": "ものを ≈ のに (regret/reproach) but more emotional and literary.",
+  "examples": [
+   {
+    "ja": "言ってくれれば手伝ったものを。",
+    "en": "If only you'd told me, I'd have helped."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-monowo-1",
+    "sentence": "早く病院に行けば治った（　　）、彼は我慢してしまった。",
+    "hint": "would have — but (regret)",
+    "answer": "ものを",
+    "explanation": "It would have healed if he'd gone early; regret/reproach → ものを.",
+    "translation": "It would have healed if he'd gone to hospital early, but he just put up with it.",
+    "distractors": [
+     "ものの",
+     "ゆえに",
+     "とあって"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "のに",
+      "note": "Plain version; correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ものの",
+      "why": "ものの = although; it doesn't express regret over what could have been.",
+      "itemId": "g-monono"
+     },
+     {
+      "answer": "ばそれまでだ",
+      "why": "ばそれまでだ ends a sentence ('if A, it's all over').",
+      "itemId": "n1-basoremade"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-basoremade",
+  "category": "grammar",
+  "level": "N1",
+  "title": "ばそれまでだ / たらそれまでだ",
+  "meaning": "if A, that's the end of it (all is wasted)",
+  "formation": "Vば／Vたら + それまでだ",
+  "register": "Neutral",
+  "nuance": "If A happens, everything done so far means nothing.",
+  "constraints": "",
+  "commonMistakes": "Confusing it with までだ (I'll just do…).",
+  "compareWith": [
+   "n1-tarasaigo"
+  ],
+  "comparisonNotes": "ばそれまでだ = if A, all is lost. たら最後 = once A, a bad result follows. までだ = (if X fails) I'll just do Y.",
+  "examples": [
+   {
+    "ja": "いくら練習しても、本番で緊張してしまえばそれまでだ。",
+    "en": "However much you practise, if you freeze up on the day, that's it."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-basoremade-1",
+    "sentence": "どんなに高いカメラでも、使わなければ（　　）。",
+    "hint": "that's the end of it (all wasted)",
+    "answer": "それまでだ",
+    "explanation": "If you don't use it, it's worth nothing → ばそれまでだ.",
+    "translation": "However expensive a camera is, if you don't use it, it's worthless.",
+    "distractors": [
+     "までだ",
+     "までもない",
+     "に足らない"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "それまで",
+      "note": "Without だ; accepted."
+     },
+     {
+      "answer": "意味がない",
+      "note": "Plain paraphrase; correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "までだ",
+      "why": "Vばまでだ isn't a pattern; までだ follows a dictionary form ('I'll just do…')."
+     },
+     {
+      "answer": "たら最後",
+      "why": "たら最後 needs a following clause describing the bad result.",
+      "itemId": "n1-tarasaigo"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-youdeha",
+  "category": "grammar",
+  "level": "N1",
+  "title": "ようでは",
+  "meaning": "if (someone does such a bad thing), then (bad outcome)",
+  "formation": "V plain + ようでは（〜ない／困る）",
+  "register": "Neutral; criticism, warning",
+  "nuance": "If the present bad state continues, a bad result follows.",
+  "constraints": "B is negative.",
+  "commonMistakes": "Using it for neutral conditions.",
+  "compareWith": [
+   "n1-basoremade"
+  ],
+  "comparisonNotes": "ようでは = if you're like this, (bad result). ないことには = unless A, B can't happen.",
+  "examples": [
+   {
+    "ja": "こんな問題が解けないようでは、合格は難しい。",
+    "en": "If you can't solve a problem like this, passing will be hard."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-youdeha-1",
+    "sentence": "毎日遅刻する（　　）、信用されないのも当然だ。",
+    "hint": "if (you're like this), (bad result)",
+    "answer": "ようでは",
+    "explanation": "A bad habit → a bad result → ようでは.",
+    "translation": "If you're late every day, it's no wonder people don't trust you.",
+    "distractors": [
+     "とあれば",
+     "なくしては",
+     "がゆえに"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "ようじゃ",
+      "note": "Spoken contraction; same."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "とあれば",
+      "why": "とあれば = if it's (for) that, I'll do it — a positive resolve.",
+      "itemId": "n1-toareba"
+     },
+     {
+      "answer": "なくしては",
+      "why": "なくしては follows a noun ('without A').",
+      "itemId": "n1-nakushite"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-ikan",
+  "category": "grammar",
+  "level": "N1",
+  "title": "いかんで（は） / いかんによらず",
+  "meaning": "depending on A; regardless of A",
+  "formation": "N（の）+ いかんで／いかんによっては ・ N（の）+ いかんによらず／いかんにかかわらず",
+  "register": "Very formal; notices",
+  "nuance": "いかんで = B depends on A. いかんによらず = whatever A is, B.",
+  "constraints": "Formal, often in rules.",
+  "commonMistakes": "Mixing up いかんで and いかんによらず.",
+  "compareWith": [
+   "g-shidai",
+   "g-wotowazu"
+  ],
+  "comparisonNotes": "いかんで ≈ 次第で (formal). いかんによらず ≈ にかかわらず (formal).",
+  "examples": [
+   {
+    "ja": "結果のいかんによらず、参加費は返金できません。",
+    "en": "Regardless of the result, the entry fee cannot be refunded."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-ikan-1",
+    "sentence": "今後の努力（　　）、レギュラーになれる可能性もある。",
+    "hint": "depending on",
+    "answer": "いかんで",
+    "explanation": "B depends on A → いかんで (≈ 次第で).",
+    "translation": "Depending on your efforts from now on, you could make the regular team.",
+    "distractors": [
+     "いかんによらず",
+     "をよそに",
+     "をものともせず"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "いかんでは",
+      "note": "With は; same."
+     },
+     {
+      "answer": "次第で",
+      "note": "Plain equivalent; correct."
+     },
+     {
+      "answer": "次第では",
+      "note": "Correct."
+     },
+     {
+      "answer": "によっては",
+      "note": "Correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "いかんによらず",
+      "why": "いかんによらず = regardless of, the opposite meaning.",
+      "itemId": "n1-ikan"
+     }
+    ]
+   },
+   {
+    "id": "n1-ikan-2",
+    "sentence": "理由の（　　）、無断欠勤は認められない。",
+    "hint": "regardless of",
+    "answer": "いかんによらず",
+    "explanation": "Whatever the reason, B → いかんによらず.",
+    "translation": "Regardless of the reason, absence without notice is not allowed.",
+    "distractors": [
+     "いかんで",
+     "いかんでは",
+     "ならでは"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "いかんにかかわらず",
+      "note": "Same meaning."
+     },
+     {
+      "answer": "いかんを問わず",
+      "note": "Same meaning."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "いかんで",
+      "why": "いかんで = depending on, the opposite of what's meant.",
+      "itemId": "n1-ikan"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-tomonaruto",
+  "category": "grammar",
+  "level": "N1",
+  "title": "ともなると / ともなれば",
+  "meaning": "once it gets to be A (a higher level), naturally B",
+  "formation": "N／Vる + ともなると・ともなれば",
+  "register": "Neutral–written",
+  "nuance": "When things reach a higher level/stage A, B is natural.",
+  "constraints": "A is a stage, position or time that's 'more' than usual.",
+  "commonMistakes": "Using it for simple conditions.",
+  "compareWith": [
+   "n1-toatte"
+  ],
+  "comparisonNotes": "ともなると = once it's at level A, naturally B. とあって = because of a special event, people did B.",
+  "examples": [
+   {
+    "ja": "大学生ともなると、自分のことは自分でしなければならない。",
+    "en": "Once you're a university student, you have to look after yourself."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-tomonaruto-1",
+    "sentence": "社長（　　）、休日でも仕事の電話がかかってくる。",
+    "hint": "once you're (at that level)",
+    "answer": "ともなると",
+    "explanation": "A higher position → naturally B → ともなると.",
+    "translation": "Once you're a company president, you get work calls even on holidays.",
+    "distractors": [
+     "とあって",
+     "ならいざしらず",
+     "といえども"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "ともなれば",
+      "note": "Same meaning."
+     },
+     {
+      "answer": "になると",
+      "note": "Plain; correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "とあって",
+      "why": "とあって is for a specific special event causing a result.",
+      "itemId": "n1-toatte"
+     },
+     {
+      "answer": "ならいざしらず",
+      "why": "ならいざしらず = A would be one thing, but.",
+      "itemId": "n1-naraiza"
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ }
+]

@@ -74,6 +74,8 @@ export interface Item {
   personal?: boolean
   /** flagged for double-checking: shown with a caution badge */
   review?: boolean
+  /** personal items: last change (ms), so sync keeps the newer copy */
+  updatedAt?: number
 }
 
 export type GradeKind = 'correct' | 'alternative' | 'nuance' | 'wrong' | 'unknown' | 'empty'

@@ -1,6 +1,6 @@
 import { render } from 'preact'
 import { App } from './App'
-import { init } from './state'
+import { init, syncNow } from './state'
 import { requestPersistence } from './data/store'
 import './styles.css'
 import { registerSW } from 'virtual:pwa-register'
@@ -21,4 +21,13 @@ void updateSW
 init().then(() => {
   render(<App />, document.getElementById('app')!)
   requestPersistence()
+  // sync on open, and when the app goes to the background (at most once a minute)
+  void syncNow()
+  let last = Date.now()
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden' && Date.now() - last > 60_000) {
+      last = Date.now()
+      void syncNow()
+    }
+  })
 })

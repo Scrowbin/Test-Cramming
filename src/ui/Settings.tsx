@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'preact/hooks'
-import { db, replaceDB, resetAll, saveSettings, useApp } from '../state'
+import { db, replaceDB, resetAll, saveSettings, syncNow, syncStatus, useApp } from '../state'
+import { setSyncToken, syncToken } from '../data/sync'
 import { exportJSON, parseImport, requestPersistence } from '../data/store'
 import { maxIntervalFor } from '../srs/scheduler'
 
@@ -72,6 +73,8 @@ export function Settings() {
         />
       </div>
 
+      <SyncCard />
+
       <div class="card">
         <h3>Anki</h3>
         <p class="muted">Bring in an Anki deck (.apkg). It's read on this device and can be removed again.</p>
@@ -124,6 +127,75 @@ export function Settings() {
           Reset everything
         </button>
       </div>
+    </div>
+  )
+}
+
+const TOKEN_URL = 'https://github.com/settings/tokens/new?scopes=gist&description=JLPT%20Cram%20sync'
+
+/** Phone ↔ laptop sync through a private gist in the user's GitHub account. */
+function SyncCard() {
+  const [token, setToken] = useState('')
+  const [, force] = useState(0)
+  const on = !!syncToken()
+  const last = Number(localStorage.getItem('lastSync') ?? 0)
+
+  async function connect() {
+    if (!token.trim()) return
+    setSyncToken(token)
+    setToken('')
+    if (!(await syncNow())) setSyncToken('')
+    force((x) => x + 1)
+  }
+
+  return (
+    <div class="card form">
+      <h3>Sync between devices</h3>
+      {on ? (
+        <>
+          <p class="muted">
+            Syncs when the app opens and when you leave it. Last sync: {last ? new Date(last).toLocaleString() : 'never'}
+            {syncStatus.busy && ' · syncing…'}
+          </p>
+          <div class="row">
+            <button class="primary" disabled={syncStatus.busy} onClick={() => syncNow()}>
+              Sync now
+            </button>
+            <button
+              class="secondary"
+              onClick={() => {
+                if (confirm('Stop syncing on this device? Your data here and in the cloud stays.')) {
+                  setSyncToken('')
+                  force((x) => x + 1)
+                }
+              }}
+            >
+              Turn off
+            </button>
+          </div>
+        </>
+      ) : (
+        <>
+          <p class="muted">
+            Keeps your phone and laptop in step (your progress, own entries and Anki imports). It stores one private
+            gist in your GitHub account, so it needs a GitHub token. Use the <b>same token on both devices</b>.
+          </p>
+          <ol class="muted">
+            <li>
+              <a href={TOKEN_URL} target="_blank" rel="noopener">
+                Create a token
+              </a>{' '}
+              (classic, only the <b>gist</b> box ticked, expiry as you like).
+            </li>
+            <li>Paste it here and connect. Do the same on the other device.</li>
+          </ol>
+          <input type="password" placeholder="ghp_…" value={token} onInput={(e) => setToken((e.target as HTMLInputElement).value)} />
+          <button class="primary" disabled={!token.trim() || syncStatus.busy} onClick={connect}>
+            {syncStatus.busy ? 'Connecting…' : 'Connect'}
+          </button>
+        </>
+      )}
+      {syncStatus.error && <p class="note">Sync failed: {syncStatus.error}</p>}
     </div>
   )
 }

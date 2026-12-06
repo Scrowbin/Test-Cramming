@@ -2,14 +2,15 @@ import { useEffect, useState } from 'preact/hooks'
 import type { Catalog } from './data/content'
 import { buildCatalog } from './data/content'
 import type { CardState, DB } from './data/store'
-import { clearDB, loadDB, save } from './data/store'
+import { clearDB, loadDB, save, saveAll } from './data/store'
 import { rate } from './srs/scheduler'
 import type { ExamRun, GradeResult, Item, LogEntry, Question, Settings, TestRecord } from './types'
 import { DEFAULT_SETTINGS, EMPTY_EXAM } from './types'
 import type { Review as AnkiReview } from './anki/convert'
 import { NO_EXAM_TAG } from './anki/convert'
+import { mergeDB, syncToken, syncWithGist } from './data/sync'
 
-export let db: DB = { cards: {}, logs: [], tests: [], personal: [], settings: DEFAULT_SETTINGS, exam: EMPTY_EXAM }
+export let db: DB = { cards: {}, logs: [], tests: [], personal: [], settings: DEFAULT_SETTINGS, exam: EMPTY_EXAM, stamps: {}, tombstones: {} }
 export let catalog: Catalog = buildCatalog([])
 
 const listeners = new Set<() => void>()
@@ -36,8 +37,33 @@ export async function init() {
 export async function replaceDB(next: DB) {
   db = next
   catalog = buildCatalog(db.personal)
-  await save(db)
+  await saveAll(db)
   emit()
+}
+
+// ---------------------------------------------------------------- sync
+
+export const syncStatus = { busy: false, error: '' }
+
+/** Merge with the cloud copy. Answers given while the network call runs are merged in again afterwards. */
+export async function syncNow(): Promise<boolean> {
+  if (!syncToken() || syncStatus.busy) return false
+  syncStatus.busy = true
+  syncStatus.error = ''
+  emit()
+  try {
+    const merged = await syncWithGist(() => db)
+    db = mergeDB(db, merged)
+    catalog = buildCatalog(db.personal)
+    await saveAll(db)
+    return true
+  } catch (e) {
+    syncStatus.error = (e as Error).message
+    return false
+  } finally {
+    syncStatus.busy = false
+    emit()
+  }
 }
 
 export async function resetAll() {
@@ -109,7 +135,8 @@ export async function markTestAnswerCorrect(qid: string, ts: number, prev: CardS
   emit()
 }
 
-export async function savePersonal(item: Item) {
+export async function savePersonal(input: Item) {
+  const item = { ...input, updatedAt: Date.now() }
   const i = db.personal.findIndex((p) => p.id === item.id)
   if (i >= 0) db.personal[i] = item
   else db.personal.push(item)
@@ -122,8 +149,9 @@ export async function deletePersonal(id: string) {
   const item = db.personal.find((p) => p.id === id)
   db.personal = db.personal.filter((p) => p.id !== id)
   if (item) for (const q of item.questions) delete db.cards[q.id]
+  db.tombstones = { ...db.tombstones, [id]: Date.now() }
   catalog = buildCatalog(db.personal)
-  await save(db, 'personal', 'cards')
+  await save(db, 'personal', 'cards', 'tombstones')
   emit()
 }
 
@@ -136,7 +164,8 @@ export async function deletePersonal(id: string) {
  */
 export async function importAnki(items: Item[], history: Record<string, AnkiReview[]>): Promise<number> {
   const byId = new Map(db.personal.map((p) => [p.id, p]))
-  for (const it of items) byId.set(it.id, it)
+  const now = Date.now()
+  for (const it of items) byId.set(it.id, { ...it, updatedAt: now })
   db.personal = [...byId.values()]
   let scheduled = 0
   for (const it of items) {
@@ -163,8 +192,10 @@ export async function removeTagged(tag: string) {
   const gone = db.personal.filter((p) => p.tags?.includes(tag))
   for (const it of gone) for (const q of it.questions) delete db.cards[q.id]
   db.personal = db.personal.filter((p) => !p.tags?.includes(tag))
+  const now = Date.now()
+  db.tombstones = { ...db.tombstones, ...Object.fromEntries(gone.map((p) => [p.id, now])) }
   catalog = buildCatalog(db.personal)
-  await save(db, 'personal', 'cards')
+  await save(db, 'personal', 'cards', 'tombstones')
   emit()
 }
 
@@ -173,7 +204,7 @@ export async function setTaggedInExam(tag: string, inExam: boolean) {
   db.personal = db.personal.map((p) => {
     if (!p.tags?.includes(tag)) return p
     const tags = p.tags.filter((t) => t !== NO_EXAM_TAG)
-    return { ...p, tags: inExam ? tags : [...tags, NO_EXAM_TAG] }
+    return { ...p, tags: inExam ? tags : [...tags, NO_EXAM_TAG], updatedAt: Date.now() }
   })
   catalog = buildCatalog(db.personal)
   await save(db, 'personal')

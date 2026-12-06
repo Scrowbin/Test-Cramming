@@ -47,6 +47,20 @@ Imported cards are stored only on this device as your own entries, never in this
 delete a whole deck again later. Imported decks are left out of the full-bank Exam unless you tick
 “In the Exam”.
 
+## Sync between phone and laptop
+
+**Settings → Sync between devices.** Paste a GitHub token that has only the `gist` scope, and use the
+same token on each device. The app then keeps one private gist, `jlpt-cram-sync.json`, in your account.
+It syncs when the app opens, when you leave it, and when you tap **Sync now**.
+
+Merging never loses study:
+- Answers are combined from both devices.
+- Each card keeps the schedule with more reviews.
+- For your own entries, the newer copy wins. A deletion sticks unless the entry was added again later.
+- Settings and the exam state come from whichever device changed them last.
+
+The token stays in that browser's local storage and isn't included in backup files.
+
 ## How grading works
 
 1. The answer is normalized: full-width/half-width, spaces, punctuation and 〜 are ignored, and katakana is folded to hiragana.

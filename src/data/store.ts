@@ -12,9 +12,14 @@ export interface DB {
   personal: Item[]
   settings: Settings
   exam: ExamData
+  /** key → when it last changed on this device (sync: newer settings/exam win) */
+  stamps: Partial<Record<StampedKey, number>>
+  /** personal item id → when it was deleted (sync: so a deletion isn't undone by the other device) */
+  tombstones: Record<string, number>
 }
 
-const KEYS = ['cards', 'logs', 'tests', 'personal', 'settings', 'exam'] as const
+const KEYS = ['cards', 'logs', 'tests', 'personal', 'settings', 'exam', 'stamps', 'tombstones'] as const
+export type StampedKey = 'cards' | 'logs' | 'tests' | 'personal' | 'settings' | 'exam' | 'tombstones'
 
 /** Fill defaults; the short-lived ☆ "starred" list meant "I know this", so fold it into `known`. */
 function migrateSettings(raw: (Partial<Settings> & { starred?: string[] }) | undefined): Settings {
@@ -27,8 +32,10 @@ function migrateSettings(raw: (Partial<Settings> & { starred?: string[] }) | und
 }
 
 export async function loadDB(): Promise<DB> {
-  const [cards, logs, tests, personal, settings, exam] = await Promise.all(KEYS.map((k) => get(k)))
+  const [cards, logs, tests, personal, settings, exam, stamps, tombstones] = await Promise.all(KEYS.map((k) => get(k)))
   return {
+    stamps: stamps ?? {},
+    tombstones: tombstones ?? {},
     cards: cards ?? {},
     logs: logs ?? [],
     tests: tests ?? [],
@@ -38,8 +45,16 @@ export async function loadDB(): Promise<DB> {
   }
 }
 
-export async function save(db: DB, ...keys: (keyof DB)[]): Promise<void> {
-  await Promise.all((keys.length ? keys : KEYS).map((k) => set(k, db[k])))
+/** Save some keys and note that they changed now. */
+export async function save(db: DB, ...keys: StampedKey[]): Promise<void> {
+  const now = Date.now()
+  for (const k of keys) db.stamps[k] = now
+  await Promise.all([...keys, 'stamps' as const].map((k) => set(k, db[k])))
+}
+
+/** Save everything as-is (restore / sync result), without touching the change stamps. */
+export async function saveAll(db: DB): Promise<void> {
+  await Promise.all(KEYS.map((k) => set(k, db[k])))
 }
 
 export async function clearDB(): Promise<void> {
@@ -68,6 +83,8 @@ export function parseImport(text: string): DB {
     personal: raw.personal ?? [],
     settings: migrateSettings(raw.settings),
     exam: { ...EMPTY_EXAM, ...(raw.exam ?? {}) },
+    stamps: raw.stamps ?? {},
+    tombstones: raw.tombstones ?? {},
   }
 }
 

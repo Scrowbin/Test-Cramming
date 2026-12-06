@@ -198,6 +198,9 @@ function ImportedDecks() {
             <b>{d.name}</b>
             <span class="muted"> {d.n} cards</span>
           </div>
+          <a class="link" href={`#/anki/deck/${encodeURIComponent(tag)}`}>
+            Edit
+          </a>
           <button class="link" onClick={() => confirm(`Delete “${d.name}” and its progress from this app? (Anki itself is untouched.)`) && removeTagged(tag)}>
             Delete
           </button>

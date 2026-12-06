@@ -8,6 +8,7 @@ import { Add } from './ui/Add'
 import { Settings } from './ui/Settings'
 import { AnkiImport } from './ui/AnkiImport'
 import { Flashcards } from './ui/Flashcards'
+import { DeckEditor } from './ui/DeckEditor'
 
 function useHash() {
   const [h, setH] = useState(location.hash.slice(2) || 'review')
@@ -33,7 +34,7 @@ const TABS = [
 
 export function App() {
   const route = useHash()
-  const [head, arg] = route.split('/')
+  const [head, arg, arg2] = route.split('/')
   let page
   switch (head) {
     case 'test':
@@ -58,7 +59,8 @@ export function App() {
       page = <Settings />
       break
     case 'anki':
-      page = arg === 'import' ? <AnkiImport /> : <Flashcards />
+      page =
+        arg === 'import' ? <AnkiImport /> : arg === 'deck' ? <DeckEditor tag={decodeURIComponent(arg2 ?? '')} /> : <Flashcards />
       break
     default:
       page = <Review />

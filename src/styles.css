@@ -218,3 +218,10 @@ details.result[open] summary { margin-bottom: 8px; }
 .flash-reading { font-size: 1.3rem; text-align: center; margin: 0 0 8px; }
 .flash-meaning { font-size: 1.05rem; }
 .flash .hl { color: var(--accent); }
+.deck-row { cursor: pointer; justify-content: flex-start; }
+.deck-row .grow { flex: 1; min-width: 0; }
+.deck-row input { width: 20px; height: 20px; flex: none; }
+.flash .card-head .link { margin-left: auto; color: var(--muted); font-size: 0.85rem; }
+.new-per-day { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 0.9rem; }
+.new-per-day button { min-height: 34px; min-width: 38px; padding: 2px 10px; }
+.new-per-day b { color: var(--fg); min-width: 2.2em; text-align: center; }

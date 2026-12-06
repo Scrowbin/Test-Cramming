@@ -151,11 +151,20 @@ export async function savePersonal(input: Item) {
 }
 
 export async function deletePersonal(id: string) {
-  const item = db.personal.find((p) => p.id === id)
-  db.personal = db.personal.filter((p) => p.id !== id)
-  if (item) for (const q of item.questions) delete db.cards[q.id]
-  delete db.cards[id]
-  db.tombstones = { ...db.tombstones, [id]: Date.now() }
+  await deleteItems([id])
+}
+
+/** Delete personal items (entries or flashcards) with their progress; tombstoned so sync keeps them gone. */
+export async function deleteItems(ids: string[]) {
+  const gone = new Set(ids)
+  const now = Date.now()
+  for (const it of db.personal) {
+    if (!gone.has(it.id)) continue
+    for (const q of it.questions) delete db.cards[q.id]
+  }
+  for (const id of ids) delete db.cards[id]
+  db.personal = db.personal.filter((p) => !gone.has(p.id))
+  db.tombstones = { ...db.tombstones, ...Object.fromEntries(ids.map((id) => [id, now])) }
   catalog = buildCatalog(db.personal)
   await save(db, 'personal', 'cards', 'tombstones')
   emit()
@@ -210,17 +219,7 @@ export async function recordFlash(item: Item, rating: number) {
 
 /** Delete every item carrying the tag (an imported deck), with its progress. */
 export async function removeTagged(tag: string) {
-  const gone = db.personal.filter((p) => p.tags?.includes(tag))
-  for (const it of gone) {
-    for (const q of it.questions) delete db.cards[q.id]
-    delete db.cards[it.id]
-  }
-  db.personal = db.personal.filter((p) => !p.tags?.includes(tag))
-  const now = Date.now()
-  db.tombstones = { ...db.tombstones, ...Object.fromEntries(gone.map((p) => [p.id, now])) }
-  catalog = buildCatalog(db.personal)
-  await save(db, 'personal', 'cards', 'tombstones')
-  emit()
+  await deleteItems(db.personal.filter((p) => p.tags?.includes(tag)).map((p) => p.id))
 }
 
 export async function toggleKnown(itemId: string) {

@@ -41,7 +41,12 @@ Again / Hard / Good / Easy). They don't appear in Review, Test, the Exam, Browse
 Scheduling uses the app's FSRS (`ts-fsrs`), with Anki-style learning steps (1 min, 10 min). FSRS is
 the algorithm current Anki versions offer in place of the older SM-2, and it predicts forgetting
 better. Your Anki review history is replayed through it, so cards you already know aren't new
-here. New flashcards per day is a separate setting (default 20).
+here. New flashcards per day is a separate setting (default 20), adjustable with − / + on the
+Anki tab itself or in Settings.
+
+Removing cards: **Remove card** on a flashcard while studying, or **Decks → Edit** to search a deck,
+tick cards and remove them in one go. Removed cards and their progress are deleted from this app
+(and from your other devices through sync); Anki itself is untouched.
 
 Fields are mapped by name, and you can change the mapping before importing. Imported cards are
 stored as your own entries, never in this public repo. You can delete a whole deck again later.

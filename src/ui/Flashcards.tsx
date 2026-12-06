@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'preact/hooks'
-import { catalog, db, recordFlash, useApp } from '../state'
-import { buildFlashQueue, isFlashcard } from '../srs/flash'
+import { catalog, db, deleteItems, recordFlash, saveSettings, useApp } from '../state'
+import { buildFlashQueue, isFlashcard, newFlashToday } from '../srs/flash'
 import { fmtInterval, previewIntervals } from '../srs/scheduler'
 import type { Item } from '../types'
 import { Ja } from './common'
@@ -100,6 +100,19 @@ export function Flashcards() {
     return () => window.removeEventListener('keydown', h)
   })
 
+  async function removeCurrent() {
+    if (!current || busy) return
+    if (!confirm(`Remove “${current.title}” from this deck? Its progress is deleted too. (Anki itself is untouched.)`)) return
+    setBusy(true)
+    await deleteItems([current.id])
+    setShown(false)
+    setBusy(false)
+    setTick((t) => t + 1)
+  }
+
+  const perDay = db.settings.ankiNewPerDay
+  const setPerDay = (n: number) => saveSettings({ ...db.settings, ankiNewPerDay: Math.max(0, Math.min(500, n)) }).then(() => setTick((t) => t + 1))
+
   const pick = (d: string | null) => {
     localStorage.setItem('ankiDeck', d ?? '')
     setDeck(d)
@@ -148,13 +161,24 @@ export function Flashcards() {
           Decks
         </a>
       </div>
+      <div class="new-per-day">
+        <span>New cards per day</span>
+        <button class="secondary" aria-label="Fewer new cards per day" disabled={perDay <= 0} onClick={() => setPerDay(perDay - 5)}>
+          −
+        </button>
+        <b>{perDay}</b>
+        <button class="secondary" aria-label="More new cards per day" disabled={perDay >= 500} onClick={() => setPerDay(perDay + 5)}>
+          +
+        </button>
+        <span>({newFlashToday(db.logs)} seen today)</span>
+      </div>
 
       {!current && (
         <div class="card empty">
           <h2>Deck done for today 🎉</h2>
           {queue.nextDue && <p>Next card due {queue.nextDue.toLocaleString()}.</p>}
           <p>
-            New cards per day can be changed in <a href="#/settings">Settings</a>.
+            Want more today? Raise <b>New cards per day</b> above.
           </p>
         </div>
       )}
@@ -164,6 +188,9 @@ export function Flashcards() {
           <div class="card-head">
             <span class="tag">{decks.get(current.tags?.find((t) => t.startsWith('deck:')) ?? '')?.name ?? 'Anki'}</span>
             {!card && <span class="tag new">new</span>}
+            <button class="link" disabled={busy} onClick={removeCurrent}>
+              Remove card
+            </button>
           </div>
           <div class="flash-front" lang="ja">
             {current.title}

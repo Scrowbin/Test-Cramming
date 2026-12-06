@@ -1,0 +1,1322 @@
+[
+ {
+  "id": "r-n1-01",
+  "category": "vocab",
+  "level": "N1",
+  "title": "発作",
+  "reading": "ほっさ",
+  "meaning": "fit, attack (illness)",
+  "nuance": "発 is read ほっ here, as in 発端（ほったん）.",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "祖父は夜中に心臓の発作を起こした。",
+    "en": "My grandfather had a heart attack in the night."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-01-1",
+    "sentence": "祖父は夜中に心臓の【発作】を起こした。　読み：（　　）",
+    "hint": "Reading of 発作 (fit, attack (illness)) — exact kana",
+    "answer": "発作",
+    "reading": "ほっさ",
+    "strict": true,
+    "explanation": "発作 = ほっさ. 発 is read ほっ here, as in 発端（ほったん）.",
+    "translation": "My grandfather had a heart attack in the night.",
+    "distractors": [
+     "はっさ",
+     "ほっさく",
+     "はっさく"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "はっさ",
+      "reading": "はっさ",
+      "why": "発 is read ほっ here, as in 発端（ほったん）."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r-n1-02",
+  "category": "vocab",
+  "level": "N1",
+  "title": "境内",
+  "reading": "けいだい",
+  "meaning": "shrine/temple grounds",
+  "nuance": "境 = けい (not きょう), 内 = だい (not ない).",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "神社の境内で祭りが開かれた。",
+    "en": "A festival was held in the shrine grounds."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-02-1",
+    "sentence": "神社の【境内】で祭りが開かれた。　読み：（　　）",
+    "hint": "Reading of 境内 (shrine/temple grounds) — exact kana",
+    "answer": "境内",
+    "reading": "けいだい",
+    "strict": true,
+    "explanation": "境内 = けいだい. 境 = けい (not きょう), 内 = だい (not ない).",
+    "translation": "A festival was held in the shrine grounds.",
+    "distractors": [
+     "きょうない",
+     "けいない",
+     "きょうだい"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "きょうない",
+      "reading": "きょうない",
+      "why": "境 = けい (not きょう), 内 = だい (not ない)."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r-n1-03",
+  "category": "vocab",
+  "level": "N1",
+  "title": "素性",
+  "reading": "すじょう",
+  "meaning": "(someone's) background, origins",
+  "nuance": "素 = す, 性 = じょう: both unusual readings.",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "彼の素性を知る者はいなかった。",
+    "en": "No one knew where he came from."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-03-1",
+    "sentence": "彼の【素性】を知る者はいなかった。　読み：（　　）",
+    "hint": "Reading of 素性 ((someone's) background, origins) — exact kana",
+    "answer": "素性",
+    "reading": "すじょう",
+    "strict": true,
+    "explanation": "素性 = すじょう. 素 = す, 性 = じょう: both unusual readings.",
+    "translation": "No one knew where he came from.",
+    "distractors": [
+     "そせい",
+     "すしょう",
+     "そじょう"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "そせい",
+      "reading": "そせい",
+      "why": "素 = す, 性 = じょう: both unusual readings."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r-n1-04",
+  "category": "vocab",
+  "level": "N1",
+  "title": "相殺",
+  "reading": "そうさい",
+  "meaning": "offset, cancel out",
+  "nuance": "殺 is さい here (not さつ).",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "値上げの効果は、売り上げの減少で相殺された。",
+    "en": "The effect of the price rise was cancelled out by falling sales."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-04-1",
+    "sentence": "値上げの効果は、売り上げの減少で【相殺】された。　読み：（　　）",
+    "hint": "Reading of 相殺 (offset, cancel out) — exact kana",
+    "answer": "相殺",
+    "reading": "そうさい",
+    "strict": true,
+    "explanation": "相殺 = そうさい. 殺 is さい here (not さつ).",
+    "translation": "The effect of the price rise was cancelled out by falling sales.",
+    "distractors": [
+     "そうさつ",
+     "あいさい",
+     "そうせつ"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "そうさつ",
+      "reading": "そうさつ",
+      "why": "殺 is さい here (not さつ)."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r-n1-05",
+  "category": "vocab",
+  "level": "N1",
+  "title": "遂行",
+  "reading": "すいこう",
+  "meaning": "carrying out (a task)",
+  "nuance": "遂 = すい; 行 = こう.",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "任務を最後まで遂行する。",
+    "en": "Carry the mission through to the end."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-05-1",
+    "sentence": "任務を最後まで【遂行】する。　読み：（　　）",
+    "hint": "Reading of 遂行 (carrying out (a task)) — exact kana",
+    "answer": "遂行",
+    "reading": "すいこう",
+    "strict": true,
+    "explanation": "遂行 = すいこう. 遂 = すい; 行 = こう.",
+    "translation": "Carry the mission through to the end.",
+    "distractors": [
+     "ついこう",
+     "すいぎょう",
+     "ずいこう"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "ついこう",
+      "reading": "ついこう",
+      "why": "遂 = すい; 行 = こう."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r-n1-06",
+  "category": "vocab",
+  "level": "N1",
+  "title": "生涯",
+  "reading": "しょうがい",
+  "meaning": "lifetime",
+  "nuance": "生 = しょう, as in 一生.",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "彼は生涯をかけて研究を続けた。",
+    "en": "He devoted his whole life to his research."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-06-1",
+    "sentence": "彼は【生涯】をかけて研究を続けた。　読み：（　　）",
+    "hint": "Reading of 生涯 (lifetime) — exact kana",
+    "answer": "生涯",
+    "reading": "しょうがい",
+    "strict": true,
+    "explanation": "生涯 = しょうがい. 生 = しょう, as in 一生.",
+    "translation": "He devoted his whole life to his research.",
+    "distractors": [
+     "せいがい",
+     "しょうがえ",
+     "せいかい"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "せいがい",
+      "reading": "せいがい",
+      "why": "生 = しょう, as in 一生."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r-n1-07",
+  "category": "vocab",
+  "level": "N1",
+  "title": "会釈",
+  "reading": "えしゃく",
+  "meaning": "a slight bow (greeting)",
+  "nuance": "会 = え here, as in 会得（えとく）.",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "廊下ですれ違った先輩に軽く会釈した。",
+    "en": "I gave a slight bow to a senior colleague I passed in the corridor."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-07-1",
+    "sentence": "廊下ですれ違った先輩に軽く【会釈】した。　読み：（　　）",
+    "hint": "Reading of 会釈 (a slight bow (greeting)) — exact kana",
+    "answer": "会釈",
+    "reading": "えしゃく",
+    "strict": true,
+    "explanation": "会釈 = えしゃく. 会 = え here, as in 会得（えとく）.",
+    "translation": "I gave a slight bow to a senior colleague I passed in the corridor.",
+    "distractors": [
+     "かいしゃく",
+     "かいせき",
+     "えしゃっく"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "かいしゃく",
+      "reading": "かいしゃく",
+      "why": "会 = え here, as in 会得（えとく）."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r-n1-08",
+  "category": "vocab",
+  "level": "N1",
+  "title": "出納",
+  "reading": "すいとう",
+  "meaning": "receipts and payments",
+  "nuance": "出 = すい, 納 = とう: both special readings.",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "経理部で現金の出納を担当している。",
+    "en": "I handle cash receipts and payments in accounting."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-08-1",
+    "sentence": "経理部で現金の【出納】を担当している。　読み：（　　）",
+    "hint": "Reading of 出納 (receipts and payments) — exact kana",
+    "answer": "出納",
+    "reading": "すいとう",
+    "strict": true,
+    "explanation": "出納 = すいとう. 出 = すい, 納 = とう: both special readings.",
+    "translation": "I handle cash receipts and payments in accounting.",
+    "distractors": [
+     "しゅつのう",
+     "すいのう",
+     "しゅっとう"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "しゅつのう",
+      "reading": "しゅつのう",
+      "why": "出 = すい, 納 = とう: both special readings."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r-n1-09",
+  "category": "vocab",
+  "level": "N1",
+  "title": "気配",
+  "reading": "けはい",
+  "meaning": "sign, indication (of presence)",
+  "nuance": "気 = け, as in 寒気（さむけ）. 気配り（きくばり） is a different word.",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "後ろに人の気配を感じた。",
+    "en": "I sensed someone behind me."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-09-1",
+    "sentence": "後ろに人の【気配】を感じた。　読み：（　　）",
+    "hint": "Reading of 気配 (sign, indication (of presence)) — exact kana",
+    "answer": "気配",
+    "reading": "けはい",
+    "strict": true,
+    "explanation": "気配 = けはい. 気 = け, as in 寒気（さむけ）. 気配り（きくばり） is a different word.",
+    "translation": "I sensed someone behind me.",
+    "distractors": [
+     "きはい",
+     "けいはい",
+     "きくばり"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "きはい",
+      "reading": "きはい",
+      "why": "気 = け, as in 寒気（さむけ）. 気配り（きくばり） is a different word."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r-n1-10",
+  "category": "vocab",
+  "level": "N1",
+  "title": "抑揚",
+  "reading": "よくよう",
+  "meaning": "intonation",
+  "nuance": "抑 = よく, 揚 = よう.",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "抑揚をつけて詩を朗読する。",
+    "en": "Read the poem aloud with intonation."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-10-1",
+    "sentence": "【抑揚】をつけて詩を朗読する。　読み：（　　）",
+    "hint": "Reading of 抑揚 (intonation) — exact kana",
+    "answer": "抑揚",
+    "reading": "よくよう",
+    "strict": true,
+    "explanation": "抑揚 = よくよう. 抑 = よく, 揚 = よう.",
+    "translation": "Read the poem aloud with intonation.",
+    "distractors": [
+     "ようよう",
+     "よくおう",
+     "おくよう"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "ようよう",
+      "reading": "ようよう",
+      "why": "抑 = よく, 揚 = よう."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r-n1-11",
+  "category": "vocab",
+  "level": "N1",
+  "title": "頻繁",
+  "reading": "ひんぱん",
+  "meaning": "frequent",
+  "nuance": "繁 becomes ぱん after ん.",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "この道は頻繁に事故が起きる。",
+    "en": "Accidents happen frequently on this road."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-11-1",
+    "sentence": "この道は【頻繁】に事故が起きる。　読み：（　　）",
+    "hint": "Reading of 頻繁 (frequent) — exact kana",
+    "answer": "頻繁",
+    "reading": "ひんぱん",
+    "strict": true,
+    "explanation": "頻繁 = ひんぱん. 繁 becomes ぱん after ん.",
+    "translation": "Accidents happen frequently on this road.",
+    "distractors": [
+     "ひんばん",
+     "びんぱん",
+     "ひんはん"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "ひんばん",
+      "reading": "ひんばん",
+      "why": "繁 becomes ぱん after ん."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r-n1-12",
+  "category": "vocab",
+  "level": "N1",
+  "title": "拍子",
+  "reading": "ひょうし",
+  "meaning": "rhythm, beat; the moment",
+  "nuance": "拍 = ひょう in 拍子 (はく in 拍手).",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "転んだ拍子に眼鏡を落とした。",
+    "en": "I dropped my glasses when I fell."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-12-1",
+    "sentence": "転んだ【拍子】に眼鏡を落とした。　読み：（　　）",
+    "hint": "Reading of 拍子 (rhythm, beat; the moment) — exact kana",
+    "answer": "拍子",
+    "reading": "ひょうし",
+    "strict": true,
+    "explanation": "拍子 = ひょうし. 拍 = ひょう in 拍子 (はく in 拍手).",
+    "translation": "I dropped my glasses when I fell.",
+    "distractors": [
+     "はくし",
+     "ひょうじ",
+     "はくじ"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "はくし",
+      "reading": "はくし",
+      "why": "拍 = ひょう in 拍子 (はく in 拍手)."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r-n1-13",
+  "category": "vocab",
+  "level": "N1",
+  "title": "措置",
+  "reading": "そち",
+  "meaning": "measure, step",
+  "nuance": "Short そ, short ち. 処置（しょち） is a different word (treatment).",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "政府は緊急の措置を講じた。",
+    "en": "The government took emergency measures."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-13-1",
+    "sentence": "政府は緊急の【措置】を講じた。　読み：（　　）",
+    "hint": "Reading of 措置 (measure, step) — exact kana",
+    "answer": "措置",
+    "reading": "そち",
+    "strict": true,
+    "explanation": "措置 = そち. Short そ, short ち. 処置（しょち） is a different word (treatment).",
+    "translation": "The government took emergency measures.",
+    "distractors": [
+     "しょち",
+     "そうち",
+     "さくち"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "しょち",
+      "reading": "しょち",
+      "why": "Short そ, short ち. 処置（しょち） is a different word (treatment)."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r-n1-14",
+  "category": "vocab",
+  "level": "N1",
+  "title": "該当",
+  "reading": "がいとう",
+  "meaning": "applicable, falling under",
+  "nuance": "該 = がい (voiced). かいとう is 回答/解答.",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "該当する項目に丸をつけてください。",
+    "en": "Circle the items that apply."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-14-1",
+    "sentence": "【該当】する項目に丸をつけてください。　読み：（　　）",
+    "hint": "Reading of 該当 (applicable, falling under) — exact kana",
+    "answer": "該当",
+    "reading": "がいとう",
+    "strict": true,
+    "explanation": "該当 = がいとう. 該 = がい (voiced). かいとう is 回答/解答.",
+    "translation": "Circle the items that apply.",
+    "distractors": [
+     "かいとう",
+     "がいどう",
+     "かくとう"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "かいとう",
+      "reading": "かいとう",
+      "why": "該 = がい (voiced). かいとう is 回答/解答."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r-n1-15",
+  "category": "vocab",
+  "level": "N1",
+  "title": "凝視",
+  "reading": "ぎょうし",
+  "meaning": "stare, gaze fixedly",
+  "nuance": "凝 = ぎょう (long), as in 凝固.",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "彼は画面を凝視したまま動かなかった。",
+    "en": "He stared at the screen without moving."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-15-1",
+    "sentence": "彼は画面を【凝視】したまま動かなかった。　読み：（　　）",
+    "hint": "Reading of 凝視 (stare, gaze fixedly) — exact kana",
+    "answer": "凝視",
+    "reading": "ぎょうし",
+    "strict": true,
+    "explanation": "凝視 = ぎょうし. 凝 = ぎょう (long), as in 凝固.",
+    "translation": "He stared at the screen without moving.",
+    "distractors": [
+     "ぎし",
+     "ぎょし",
+     "こうし"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "ぎし",
+      "reading": "ぎし",
+      "why": "凝 = ぎょう (long), as in 凝固."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r-n1-16",
+  "category": "vocab",
+  "level": "N1",
+  "title": "督促",
+  "reading": "とくそく",
+  "meaning": "dunning, pressing (for payment)",
+  "nuance": "督 = とく (unvoiced), 促 = そく.",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "家賃の支払いを督促された。",
+    "en": "I was pressed to pay my rent."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-16-1",
+    "sentence": "家賃の支払いを【督促】された。　読み：（　　）",
+    "hint": "Reading of 督促 (dunning, pressing (for payment)) — exact kana",
+    "answer": "督促",
+    "reading": "とくそく",
+    "strict": true,
+    "explanation": "督促 = とくそく. 督 = とく (unvoiced), 促 = そく.",
+    "translation": "I was pressed to pay my rent.",
+    "distractors": [
+     "とくしょく",
+     "どくそく",
+     "ちょくそく"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "とくしょく",
+      "reading": "とくしょく",
+      "why": "督 = とく (unvoiced), 促 = そく."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r-n1-17",
+  "category": "vocab",
+  "level": "N1",
+  "title": "漂う",
+  "reading": "ただよう",
+  "meaning": "drift, float; hang in the air",
+  "nuance": "さまよう（彷徨う） = wander, a different verb.",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "どこからか甘い花の香りが漂う。",
+    "en": "A sweet floral scent drifts in from somewhere."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-17-1",
+    "sentence": "どこからか甘い花の香りが【漂う】。　読み：（　　）",
+    "hint": "Reading of 漂う (drift, float; hang in the air) — exact kana",
+    "answer": "漂う",
+    "reading": "ただよう",
+    "strict": true,
+    "explanation": "漂う = ただよう. さまよう（彷徨う） = wander, a different verb.",
+    "translation": "A sweet floral scent drifts in from somewhere.",
+    "distractors": [
+     "さまよう",
+     "ひょうう",
+     "ただよふ"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "さまよう",
+      "reading": "さまよう",
+      "why": "さまよう（彷徨う） = wander, a different verb."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r-n1-18",
+  "category": "vocab",
+  "level": "N1",
+  "title": "綻びる",
+  "reading": "ほころびる",
+  "meaning": "come apart (seam); begin to bloom",
+  "nuance": "綻 = ほころ(びる). 綻ぶ（ほころぶ） also exists.",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "着古したシャツは、すぐに袖口が綻びる。",
+    "en": "With a well-worn shirt, the cuffs soon come apart."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-18-1",
+    "sentence": "着古したシャツは、すぐに袖口が【綻びる】。　読み：（　　）",
+    "hint": "Reading of 綻びる (come apart (seam); begin to bloom) — exact kana",
+    "answer": "綻びる",
+    "reading": "ほころびる",
+    "strict": true,
+    "explanation": "綻びる = ほころびる. 綻 = ほころ(びる). 綻ぶ（ほころぶ） also exists.",
+    "translation": "With a well-worn shirt, the cuffs soon come apart.",
+    "distractors": [
+     "ほどこびる",
+     "たんびる",
+     "ほころぶる"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "ほどこびる",
+      "reading": "ほどこびる",
+      "why": "綻 = ほころ(びる). 綻ぶ（ほころぶ） also exists."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r-n1-19",
+  "category": "vocab",
+  "level": "N1",
+  "title": "甚だ",
+  "reading": "はなはだ",
+  "meaning": "extremely (formal)",
+  "nuance": "甚 = はなは(だ); 甚大 is じんだい.",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "そのような発言は甚だ遺憾である。",
+    "en": "Such remarks are extremely regrettable."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-19-1",
+    "sentence": "そのような発言は【甚だ】遺憾である。　読み：（　　）",
+    "hint": "Reading of 甚だ (extremely (formal)) — exact kana",
+    "answer": "甚だ",
+    "reading": "はなはだ",
+    "strict": true,
+    "explanation": "甚だ = はなはだ. 甚 = はなは(だ); 甚大 is じんだい.",
+    "translation": "Such remarks are extremely regrettable.",
+    "distractors": [
+     "はなだはだ",
+     "じんだ",
+     "ひどだ"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "はなだはだ",
+      "reading": "はなだはだ",
+      "why": "甚 = はなは(だ); 甚大 is じんだい."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r-n1-20",
+  "category": "vocab",
+  "level": "N1",
+  "title": "斡旋",
+  "reading": "あっせん",
+  "meaning": "good offices, arranging (a job etc.)",
+  "nuance": "Small っ; せ stays unvoiced.",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "大学の斡旋で就職が決まった。",
+    "en": "I got a job through the university's placement service."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-20-1",
+    "sentence": "大学の【斡旋】で就職が決まった。　読み：（　　）",
+    "hint": "Reading of 斡旋 (good offices, arranging (a job etc.)) — exact kana",
+    "answer": "斡旋",
+    "reading": "あっせん",
+    "strict": true,
+    "explanation": "斡旋 = あっせん. Small っ; せ stays unvoiced.",
+    "translation": "I got a job through the university's placement service.",
+    "distractors": [
+     "あつせん",
+     "かんせん",
+     "あっぜん"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "あつせん",
+      "reading": "あつせん",
+      "why": "Small っ; せ stays unvoiced."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r-n1-21",
+  "category": "vocab",
+  "level": "N1",
+  "title": "憤り",
+  "reading": "いきどおり",
+  "meaning": "indignation",
+  "nuance": "怒り（いかり） is a different word; 憤り is moral indignation.",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "不公平な判決に憤りを覚えた。",
+    "en": "I felt indignant at the unfair ruling."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-21-1",
+    "sentence": "不公平な判決に【憤り】を覚えた。　読み：（　　）",
+    "hint": "Reading of 憤り (indignation) — exact kana",
+    "answer": "憤り",
+    "reading": "いきどおり",
+    "strict": true,
+    "explanation": "憤り = いきどおり. 怒り（いかり） is a different word; 憤り is moral indignation.",
+    "translation": "I felt indignant at the unfair ruling.",
+    "distractors": [
+     "いかり",
+     "ふんり",
+     "いきおり"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "いかり",
+      "reading": "いかり",
+      "why": "怒り（いかり） is a different word; 憤り is moral indignation."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r-n1-22",
+  "category": "vocab",
+  "level": "N1",
+  "title": "培う",
+  "reading": "つちかう",
+  "meaning": "cultivate, foster",
+  "nuance": "養う（やしなう） is a different verb.",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "読書は豊かな想像力を培う。",
+    "en": "Reading fosters a rich imagination."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-22-1",
+    "sentence": "読書は豊かな想像力を【培う】。　読み：（　　）",
+    "hint": "Reading of 培う (cultivate, foster) — exact kana",
+    "answer": "培う",
+    "reading": "つちかう",
+    "strict": true,
+    "explanation": "培う = つちかう. 養う（やしなう） is a different verb.",
+    "translation": "Reading fosters a rich imagination.",
+    "distractors": [
+     "やしなう",
+     "ばいかう",
+     "つちかふ"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "やしなう",
+      "reading": "やしなう",
+      "why": "養う（やしなう） is a different verb."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r-n1-23",
+  "category": "vocab",
+  "level": "N1",
+  "title": "阻む",
+  "reading": "はばむ",
+  "meaning": "obstruct, block",
+  "nuance": "拒む（こばむ） = refuse, a different verb.",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "大雪が登山隊の行く手を阻む。",
+    "en": "Heavy snow blocks the climbers' way."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-23-1",
+    "sentence": "大雪が登山隊の行く手を【阻む】。　読み：（　　）",
+    "hint": "Reading of 阻む (obstruct, block) — exact kana",
+    "answer": "阻む",
+    "reading": "はばむ",
+    "strict": true,
+    "explanation": "阻む = はばむ. 拒む（こばむ） = refuse, a different verb.",
+    "translation": "Heavy snow blocks the climbers' way.",
+    "distractors": [
+     "こばむ",
+     "そむ",
+     "はばぶ"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "こばむ",
+      "reading": "こばむ",
+      "why": "拒む（こばむ） = refuse, a different verb."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r-n1-24",
+  "category": "vocab",
+  "level": "N1",
+  "title": "緩和",
+  "reading": "かんわ",
+  "meaning": "easing, relaxation",
+  "nuance": "緩 = かん, as in 緩慢.",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "規制が緩和され、新しい会社が増えた。",
+    "en": "Regulations were eased and more new companies appeared."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-24-1",
+    "sentence": "規制が【緩和】され、新しい会社が増えた。　読み：（　　）",
+    "hint": "Reading of 緩和 (easing, relaxation) — exact kana",
+    "answer": "緩和",
+    "reading": "かんわ",
+    "strict": true,
+    "explanation": "緩和 = かんわ. 緩 = かん, as in 緩慢.",
+    "translation": "Regulations were eased and more new companies appeared.",
+    "distractors": [
+     "えんわ",
+     "だんわ",
+     "かんな"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "えんわ",
+      "reading": "えんわ",
+      "why": "緩 = かん, as in 緩慢."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r-n1-25",
+  "category": "vocab",
+  "level": "N1",
+  "title": "妨げる",
+  "reading": "さまたげる",
+  "meaning": "hinder",
+  "nuance": "た stays unvoiced: さまたげる.",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "騒音が睡眠を妨げる。",
+    "en": "Noise disturbs sleep."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-25-1",
+    "sentence": "騒音が睡眠を【妨げる】。　読み：（　　）",
+    "hint": "Reading of 妨げる (hinder) — exact kana",
+    "answer": "妨げる",
+    "reading": "さまたげる",
+    "strict": true,
+    "explanation": "妨げる = さまたげる. た stays unvoiced: さまたげる.",
+    "translation": "Noise disturbs sleep.",
+    "distractors": [
+     "さまだげる",
+     "ぼうげる",
+     "ふせげる"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "さまだげる",
+      "reading": "さまだげる",
+      "why": "た stays unvoiced: さまたげる."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r-n1-26",
+  "category": "vocab",
+  "level": "N1",
+  "title": "示唆",
+  "reading": "しさ",
+  "meaning": "suggestion, hint",
+  "nuance": "示 = し here (not じ as in 指示).",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "この調査結果は重要なことを示唆している。",
+    "en": "These findings suggest something important."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-26-1",
+    "sentence": "この調査結果は重要なことを【示唆】している。　読み：（　　）",
+    "hint": "Reading of 示唆 (suggestion, hint) — exact kana",
+    "answer": "示唆",
+    "reading": "しさ",
+    "strict": true,
+    "explanation": "示唆 = しさ. 示 = し here (not じ as in 指示).",
+    "translation": "These findings suggest something important.",
+    "distractors": [
+     "じさ",
+     "しさく",
+     "じしゃ"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "じさ",
+      "reading": "じさ",
+      "why": "示 = し here (not じ as in 指示)."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r-n1-27",
+  "category": "vocab",
+  "level": "N1",
+  "title": "偏る",
+  "reading": "かたよる",
+  "meaning": "be biased, lean to one side",
+  "nuance": "偏 = かたよ(る); 偏見 is へんけん.",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "外食ばかりだと、栄養が偏る。",
+    "en": "If you always eat out, your diet becomes unbalanced."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-27-1",
+    "sentence": "外食ばかりだと、栄養が【偏る】。　読み：（　　）",
+    "hint": "Reading of 偏る (be biased, lean to one side) — exact kana",
+    "answer": "偏る",
+    "reading": "かたよる",
+    "strict": true,
+    "explanation": "偏る = かたよる. 偏 = かたよ(る); 偏見 is へんけん.",
+    "translation": "If you always eat out, your diet becomes unbalanced.",
+    "distractors": [
+     "かたむる",
+     "へんよる",
+     "かたる"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "かたむる",
+      "reading": "かたむる",
+      "why": "偏 = かたよ(る); 偏見 is へんけん."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r-n1-28",
+  "category": "vocab",
+  "level": "N1",
+  "title": "由緒",
+  "reading": "ゆいしょ",
+  "meaning": "history, lineage",
+  "nuance": "由 = ゆい here; 緒 = しょ.",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "この寺は由緒ある建物だ。",
+    "en": "This temple is a building with a long history."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-28-1",
+    "sentence": "この寺は【由緒】ある建物だ。　読み：（　　）",
+    "hint": "Reading of 由緒 (history, lineage) — exact kana",
+    "answer": "由緒",
+    "reading": "ゆいしょ",
+    "strict": true,
+    "explanation": "由緒 = ゆいしょ. 由 = ゆい here; 緒 = しょ.",
+    "translation": "This temple is a building with a long history.",
+    "distractors": [
+     "ゆうしょ",
+     "ゆいちょ",
+     "ゆうちょ"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "ゆうしょ",
+      "reading": "ゆうしょ",
+      "why": "由 = ゆい here; 緒 = しょ."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r-n1-29",
+  "category": "vocab",
+  "level": "N1",
+  "title": "懸念",
+  "reading": "けねん",
+  "meaning": "concern, worry",
+  "nuance": "懸 = け here (けん in 懸命).",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "専門家は景気の悪化を懸念している。",
+    "en": "Experts are worried about the economy worsening."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-29-1",
+    "sentence": "専門家は景気の悪化を【懸念】している。　読み：（　　）",
+    "hint": "Reading of 懸念 (concern, worry) — exact kana",
+    "answer": "懸念",
+    "reading": "けねん",
+    "strict": true,
+    "explanation": "懸念 = けねん. 懸 = け here (けん in 懸命).",
+    "translation": "Experts are worried about the economy worsening.",
+    "distractors": [
+     "けんねん",
+     "かねん",
+     "けいねん"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "けんねん",
+      "reading": "けんねん",
+      "why": "懸 = け here (けん in 懸命)."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r-n1-30",
+  "category": "vocab",
+  "level": "N1",
+  "title": "潔い",
+  "reading": "いさぎよい",
+  "meaning": "manly, graceful (accepting defeat)",
+  "nuance": "潔 = いさぎよ(い); 清潔 is せいけつ.",
+  "tags": [
+   "n1-syllabus",
+   "kanji-reading"
+  ],
+  "examples": [
+   {
+    "ja": "負けを認めるとは、潔い態度だ。",
+    "en": "Admitting defeat like that is a graceful attitude."
+   }
+  ],
+  "questions": [
+   {
+    "id": "r-n1-30-1",
+    "sentence": "負けを認めるとは、【潔い】態度だ。　読み：（　　）",
+    "hint": "Reading of 潔い (manly, graceful (accepting defeat)) — exact kana",
+    "answer": "潔い",
+    "reading": "いさぎよい",
+    "strict": true,
+    "explanation": "潔い = いさぎよい. 潔 = いさぎよ(い); 清潔 is せいけつ.",
+    "translation": "Admitting defeat like that is a graceful attitude.",
+    "distractors": [
+     "いさぎいい",
+     "きよい",
+     "いさぎよしい"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "いさぎいい",
+      "reading": "いさぎいい",
+      "why": "潔 = いさぎよ(い); 清潔 is せいけつ."
+     }
+    ]
+   }
+  ]
+ }
+]

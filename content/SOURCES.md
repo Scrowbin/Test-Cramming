@@ -100,6 +100,26 @@ is newly written, and no exercise was copied.
 Where a second word is also natural in a sentence, it is listed as an accepted answer or as a nuance
 answer, and it is never used as a multiple-choice distractor.
 
+## N1 kanji readings, paraphrase and grammar part C (p02, v07, g14)
+
+Chosen from a standard N1 syllabus and checked against the word and point lists of the user's N1
+books (新完全マスター N1 語彙・文法, 日本語総まとめ N1 語彙・漢字・文法, Kanji master N1). Only the
+**choice of words and points** was used. Every sentence and explanation is newly written.
+
+- **Kanji readings (p02), 30 words, in the style of 問題1.** You give the exact kana. The wrong options
+  are typical near-misses: voiced or unvoiced, long or short vowels, っ, and the word's other
+  readings. Examples: 発作, 境内, 素性, 相殺, 出納, 会釈, 気配, 措置, 斡旋, 憤り, 培う, 阻む.
+- **Paraphrase (v07), 19 questions, in the style of 問題3.** You recall the N1 word from an everyday
+  synonym given in the hint. Adverbs: 終始, 極力, 断じて, とっさに, かねがね, おのずと, 唐突に, 目下.
+  Other words: 打ち明ける, 怠る, ためらう, 乏しい, 著しい, 煩雑, 斬新 and others.
+- **Grammar part C (g14), 26 points in 6 contrast sets:**
+  - 限りだ / 極み / 始末だ / 羽目になる / ずじまい
+  - にかこつけて / にかまけて / 手前 / ところを
+  - であれ / といい〜といい / ようが / ようにも〜ない
+  - ではあるまいし / ないまでも / ばこそ / たところで
+  - にかたくない / てしかるべき / てはばからない / ではすまない / べからず
+  - と相まって / にもまして / かたわら / ともなく
+
 ## Anki imports
 
 Decks imported through **Anki → Import from Anki** are stored only in the user's browser, and in

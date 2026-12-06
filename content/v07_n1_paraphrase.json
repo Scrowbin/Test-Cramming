@@ -1,0 +1,427 @@
+[
+ {
+  "id": "s-n1-adverbs",
+  "category": "confusable",
+  "level": "N1",
+  "title": "言い換え N1：副詞（終始・極力・かねがね・おのずと…）",
+  "meaning": "paraphrase pairs: adverbs",
+  "nuance": "Paraphrase section: pick the word closest in meaning. Here you recall the N1 word from its everyday synonym (in the hint).",
+  "compareWith": [],
+  "comparisonNotes": "Learn each pair both ways.",
+  "tags": [
+   "n1-syllabus"
+  ],
+  "questions": [
+   {
+    "id": "s-n1-adverbs-1",
+    "sentence": "会議の間、彼は（　　）黙っていた。",
+    "hint": "≈ 最初から最後までずっと",
+    "answer": "終始",
+    "reading": "しゅうし",
+    "explanation": "終始 = from start to finish.",
+    "translation": "He kept silent all through the meeting.",
+    "distractors": [
+     "極力",
+     "断じて",
+     "かねがね"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "ずっと",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-n1-adverbs-2",
+    "sentence": "無駄な出費は（　　）抑えてください。",
+    "hint": "≈ できるだけ",
+    "answer": "極力",
+    "reading": "きょくりょく",
+    "explanation": "極力 = as much as possible.",
+    "translation": "Please keep unnecessary spending down as much as you can.",
+    "distractors": [
+     "終始",
+     "断じて",
+     "とっさに"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "できるだけ",
+      "note": "Synonym."
+     },
+     {
+      "answer": "なるべく",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-n1-adverbs-3",
+    "sentence": "そんな不正は（　　）許さない。",
+    "hint": "≈ 決して",
+    "answer": "断じて",
+    "reading": "だんじて",
+    "explanation": "断じて〜ない = absolutely not.",
+    "translation": "I will never allow that kind of dishonesty.",
+    "distractors": [
+     "極力",
+     "終始",
+     "おのずと"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "決して",
+      "note": "Synonym."
+     },
+     {
+      "answer": "絶対に",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-n1-adverbs-4",
+    "sentence": "名前を呼ばれて、（　　）振り返った。",
+    "hint": "≈ 瞬間的に・反射的に",
+    "answer": "とっさに",
+    "explanation": "とっさに = on the spur of the moment, reflexively.",
+    "translation": "When my name was called, I turned around without thinking.",
+    "distractors": [
+     "極力",
+     "かねがね",
+     "断じて"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "咄嗟に",
+      "note": "Kanji spelling."
+     },
+     {
+      "answer": "反射的に",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-n1-adverbs-5",
+    "sentence": "お噂は（　　）伺っております。",
+    "hint": "≈ 以前から",
+    "answer": "かねがね",
+    "explanation": "かねがね = for some time (polite set phrase).",
+    "translation": "I've heard a great deal about you.",
+    "distractors": [
+     "とっさに",
+     "終始",
+     "唐突に"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "かねて",
+      "note": "Same meaning."
+     },
+     {
+      "answer": "以前から",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-n1-adverbs-6",
+    "sentence": "毎日続けていれば、（　　）結果はついてくる。",
+    "hint": "≈ 自然に",
+    "answer": "おのずと",
+    "explanation": "おのずと = naturally, of itself.",
+    "translation": "If you keep it up every day, results will follow naturally.",
+    "distractors": [
+     "断じて",
+     "唐突に",
+     "かねがね"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "自ずと",
+      "note": "Kanji spelling."
+     },
+     {
+      "answer": "自然に",
+      "note": "Synonym."
+     },
+     {
+      "answer": "おのずから",
+      "note": "Same meaning."
+     }
+    ]
+   },
+   {
+    "id": "s-n1-adverbs-7",
+    "sentence": "彼は会議の途中で（　　）会社を辞めると言い出した。",
+    "hint": "≈ 突然",
+    "answer": "唐突に",
+    "reading": "とうとつに",
+    "explanation": "唐突に = abruptly, out of the blue.",
+    "translation": "In the middle of the meeting he suddenly announced he was quitting.",
+    "distractors": [
+     "極力",
+     "おのずと",
+     "終始"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "突然",
+      "note": "Synonym."
+     },
+     {
+      "answer": "いきなり",
+      "note": "Synonym."
+     }
+    ]
+   },
+   {
+    "id": "s-n1-adverbs-8",
+    "sentence": "原因については、（　　）調査中です。",
+    "hint": "≈ 今のところ・現在",
+    "answer": "目下",
+    "reading": "もっか",
+    "explanation": "目下 = at present (formal).",
+    "translation": "The cause is currently under investigation.",
+    "distractors": [
+     "かねがね",
+     "とっさに",
+     "終始"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "現在",
+      "note": "Synonym."
+     },
+     {
+      "answer": "今",
+      "note": "Synonym."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s-n1-words",
+  "category": "confusable",
+  "level": "N1",
+  "title": "言い換え N1：動詞・形容詞・名詞（打ち明ける・怠る・乏しい・煩雑…）",
+  "meaning": "paraphrase pairs: verbs, adjectives, nouns",
+  "nuance": "Paraphrase section: pick the word closest in meaning. Here you recall the N1 word from its everyday synonym (in the hint).",
+  "compareWith": [],
+  "comparisonNotes": "Learn each pair both ways.",
+  "tags": [
+   "n1-syllabus"
+  ],
+  "questions": [
+   {
+    "id": "s-n1-words-1",
+    "sentence": "長年の悩みを、初めて親友に（　　）。",
+    "hint": "≈ 隠さずに話した",
+    "answer": "打ち明けた",
+    "reading": "うちあけた",
+    "explanation": "打ち明ける = confide.",
+    "translation": "For the first time, I told my best friend about something that had troubled me for years.",
+    "distractors": [
+     "打ち切った",
+     "打ち込んだ",
+     "打ち消した"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "s-n1-words-2",
+    "sentence": "安全確認を（　　）ために、事故が起きた。",
+    "hint": "≈ しなければならないことをしなかった",
+    "answer": "怠った",
+    "reading": "おこたった",
+    "explanation": "怠る = neglect a duty.",
+    "translation": "The accident happened because the safety check was skipped.",
+    "distractors": [
+     "ためらった",
+     "試みた",
+     "損なった"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "s-n1-words-3",
+    "sentence": "本当のことを言うのを（　　）。",
+    "hint": "≈ 迷ってなかなかできなかった",
+    "answer": "ためらった",
+    "explanation": "ためらう = hesitate.",
+    "translation": "I hesitated to tell the truth.",
+    "distractors": [
+     "怠った",
+     "試みた",
+     "企てた"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "躊躇った",
+      "note": "Kanji spelling."
+     }
+    ]
+   },
+   {
+    "id": "s-n1-words-4",
+    "sentence": "優勝への（　　）を語った。",
+    "hint": "≈ 張り切った気持ち",
+    "answer": "意気込み",
+    "reading": "いきごみ",
+    "explanation": "意気込み = eagerness, determination.",
+    "translation": "He talked about how determined he was to win.",
+    "distractors": [
+     "心得",
+     "下心",
+     "余波"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "決意",
+      "note": "Close."
+     }
+    ]
+   },
+   {
+    "id": "s-n1-words-5",
+    "sentence": "警察は事件の（　　）をつかめずにいる。",
+    "hint": "≈ ヒント",
+    "answer": "手がかり",
+    "reading": "てがかり",
+    "explanation": "手がかり = clue.",
+    "translation": "The police still have no clue in the case.",
+    "distractors": [
+     "手配",
+     "手際",
+     "手分け"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "手掛かり",
+      "note": "Kanji spelling."
+     }
+    ]
+   },
+   {
+    "id": "s-n1-words-6",
+    "sentence": "ほんの（　　）お礼の品ですが、どうぞ。",
+    "hint": "≈ 小さな・わずかな",
+    "answer": "ささやかな",
+    "explanation": "ささやか = modest, small.",
+    "translation": "It's only a small token of thanks, but please accept it.",
+    "distractors": [
+     "おびただしい",
+     "著しい",
+     "華々しい"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "s-n1-words-7",
+    "sentence": "事故現場には、（　　）数の車が集まっていた。",
+    "hint": "≈ 非常に多い",
+    "answer": "おびただしい",
+    "explanation": "おびただしい = enormous (number or amount).",
+    "translation": "A huge number of cars had gathered at the scene of the accident.",
+    "distractors": [
+     "ささやかな",
+     "乏しい",
+     "慎ましい"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "夥しい",
+      "note": "Kanji spelling."
+     }
+    ]
+   },
+   {
+    "id": "s-n1-words-8",
+    "sentence": "彼はまだ若く、経験に（　　）。",
+    "hint": "≈ 少ない",
+    "answer": "乏しい",
+    "reading": "とぼしい",
+    "explanation": "乏しい = lacking, scarce.",
+    "translation": "He's still young and short on experience.",
+    "distractors": [
+     "著しい",
+     "心細い",
+     "煩わしい"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "s-n1-words-9",
+    "sentence": "ここ数年、技術の進歩が（　　）。",
+    "hint": "≈ 目立って大きい",
+    "answer": "著しい",
+    "reading": "いちじるしい",
+    "explanation": "著しい = remarkable, striking.",
+    "translation": "Technology has advanced remarkably over the last few years.",
+    "distractors": [
+     "乏しい",
+     "煩わしい",
+     "慎ましい"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "目覚ましい",
+      "note": "Close (positive)."
+     }
+    ]
+   },
+   {
+    "id": "s-n1-words-10",
+    "sentence": "ビザの申請は手続きが（　　）だ。",
+    "hint": "≈ 複雑で面倒",
+    "answer": "煩雑",
+    "reading": "はんざつ",
+    "explanation": "煩雑 = complicated and troublesome.",
+    "translation": "Applying for a visa involves complicated paperwork.",
+    "distractors": [
+     "斬新",
+     "簡素",
+     "円満"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "面倒",
+      "note": "Close."
+     }
+    ]
+   },
+   {
+    "id": "s-n1-words-11",
+    "sentence": "若いデザイナーの（　　）な発想が評価された。",
+    "hint": "≈ 今までになく新しい",
+    "answer": "斬新",
+    "reading": "ざんしん",
+    "explanation": "斬新 = novel, original.",
+    "translation": "The young designer's fresh ideas were praised.",
+    "distractors": [
+     "陳腐",
+     "煩雑",
+     "頑丈"
+    ],
+    "difficulty": 2
+   }
+  ]
+ }
+]

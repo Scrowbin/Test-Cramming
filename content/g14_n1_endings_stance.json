@@ -1,0 +1,1382 @@
+[
+ {
+  "id": "n1-kagiri",
+  "category": "grammar",
+  "level": "N1",
+  "title": "限りだ",
+  "meaning": "extremely (the speaker's feeling)",
+  "formation": "いA／なAな + 限りだ",
+  "register": "Formal speech",
+  "nuance": "The speaker's own strong feeling, often in speeches and letters.",
+  "constraints": "Only for feelings (うれしい・心細い・寂しい); not for facts.",
+  "commonMistakes": "Using it after nouns: use Nの極み.",
+  "compareWith": [
+   "n1-kiwami",
+   "n1-shimatsu",
+   "n1-hame",
+   "n1-zujimai"
+  ],
+  "comparisonNotes": "限りだ = the speaker's feeling is extreme (うれしい限り). Nの極み = the height of N (感激の極み). 始末だ = a bad end result of someone's behaviour. 羽目になる = end up forced into something unwanted. ずじまい = ended up never doing it.",
+  "examples": [
+   {
+    "ja": "一人で異国に暮らすのは、心細い限りだ。",
+    "en": "Living alone in a foreign country is extremely lonely."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-kagiri-1",
+    "sentence": "遠くから大勢の方にお越しいただき、うれしい（　　）です。",
+    "hint": "extremely (my feeling)",
+    "answer": "限り",
+    "reading": "かぎり",
+    "explanation": "Speaker's strong feeling after an adjective → 限りだ.",
+    "translation": "I'm truly delighted that so many of you came from so far away.",
+    "distractors": [
+     "極み",
+     "始末",
+     "次第"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "極み",
+      "why": "極み follows a noun (喜びの極み), not an adjective."
+     },
+     {
+      "answer": "始末",
+      "why": "始末だ is for a bad outcome of someone's behaviour."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-kiwami",
+  "category": "grammar",
+  "level": "N1",
+  "title": "Nの極み",
+  "meaning": "the height of N",
+  "formation": "N + の極み",
+  "register": "Formal",
+  "nuance": "The extreme degree of a state, often in formal thanks or criticism (感激の極み, 贅沢の極み).",
+  "constraints": "After nouns.",
+  "commonMistakes": "Writing うれしいの極み; use うれしい限り.",
+  "compareWith": [
+   "n1-kagiri",
+   "n1-shimatsu",
+   "n1-hame",
+   "n1-zujimai"
+  ],
+  "comparisonNotes": "限りだ = the speaker's feeling is extreme (うれしい限り). Nの極み = the height of N (感激の極み). 始末だ = a bad end result of someone's behaviour. 羽目になる = end up forced into something unwanted. ずじまい = ended up never doing it.",
+  "examples": [
+   {
+    "ja": "最高級の食材ばかりの料理は、贅沢の極みだ。",
+    "en": "A meal of nothing but the finest ingredients is the height of luxury."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-kiwami-1",
+    "sentence": "このような名誉ある賞をいただき、感激の（　　）です。",
+    "hint": "the height of",
+    "answer": "極み",
+    "reading": "きわみ",
+    "explanation": "Noun + の極み = the height of.",
+    "translation": "Receiving such a prestigious award moves me beyond words.",
+    "distractors": [
+     "限り",
+     "始末",
+     "一方"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "至り",
+      "note": "感激の至り is also a set formal phrase."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "限り",
+      "why": "限りだ follows adjectives (うれしい限り), not Nの."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-shimatsu",
+  "category": "grammar",
+  "level": "N1",
+  "title": "始末だ",
+  "meaning": "end up (in a bad state)",
+  "formation": "Vる + 始末だ",
+  "register": "Critical",
+  "nuance": "After a run of bad behaviour, it finally came to this bad result. Speaker disapproves.",
+  "constraints": "Negative results only.",
+  "commonMistakes": "Using it for a neutral outcome.",
+  "compareWith": [
+   "n1-kagiri",
+   "n1-kiwami",
+   "n1-hame",
+   "n1-zujimai"
+  ],
+  "comparisonNotes": "限りだ = the speaker's feeling is extreme (うれしい限り). Nの極み = the height of N (感激の極み). 始末だ = a bad end result of someone's behaviour. 羽目になる = end up forced into something unwanted. ずじまい = ended up never doing it.",
+  "examples": [
+   {
+    "ja": "彼は遅刻を繰り返し、ついに無断欠勤までする始末だ。",
+    "en": "He kept turning up late and now he's even skipping work without notice."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-shimatsu-1",
+    "sentence": "弟は遊んでばかりいて、ついには大学を退学させられる（　　）だ。",
+    "hint": "end up (bad result of behaviour)",
+    "answer": "始末",
+    "reading": "しまつ",
+    "explanation": "A bad final result of someone's behaviour → 始末だ.",
+    "translation": "My brother did nothing but play, and in the end he even got expelled from university.",
+    "distractors": [
+     "限り",
+     "極み",
+     "次第"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "限り",
+      "why": "限りだ is the speaker's feeling, after an adjective."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-hame",
+  "category": "grammar",
+  "level": "N1",
+  "title": "羽目になる",
+  "meaning": "end up having to (unwillingly)",
+  "formation": "Vる + 羽目になる",
+  "register": "Conversational",
+  "nuance": "Forced into an unpleasant situation, often by bad luck or your own mistake.",
+  "constraints": "With になる／に陥る.",
+  "commonMistakes": "Using 始末 with になる.",
+  "compareWith": [
+   "n1-kagiri",
+   "n1-kiwami",
+   "n1-shimatsu",
+   "n1-zujimai"
+  ],
+  "comparisonNotes": "限りだ = the speaker's feeling is extreme (うれしい限り). Nの極み = the height of N (感激の極み). 始末だ = a bad end result of someone's behaviour. 羽目になる = end up forced into something unwanted. ずじまい = ended up never doing it.",
+  "examples": [
+   {
+    "ja": "断れなくて、幹事を引き受ける羽目になった。",
+    "en": "I couldn't say no, so I ended up organising the party."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-hame-1",
+    "sentence": "財布を忘れたせいで、駅から家まで歩いて帰る（　　）になった。",
+    "hint": "end up having to (unwillingly)",
+    "answer": "羽目",
+    "reading": "はめ",
+    "explanation": "Forced into something unpleasant → 羽目になる.",
+    "translation": "Because I forgot my wallet, I ended up having to walk home from the station.",
+    "distractors": [
+     "始末",
+     "限り",
+     "極み"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "こと",
+      "note": "ことになった is plain and also correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "始末",
+      "why": "始末だ judges someone's behaviour and is used with だ, not になる."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-zujimai",
+  "category": "grammar",
+  "level": "N1",
+  "title": "ずじまい",
+  "meaning": "ended up never doing",
+  "formation": "Vない-stem + ずじまい (する → せずじまい)",
+  "register": "Neutral",
+  "nuance": "Something you meant or hoped to do never happened, and now the chance is gone. Regret.",
+  "constraints": "Past events.",
+  "commonMistakes": "Writing 見えないじまい.",
+  "compareWith": [
+   "n1-kagiri",
+   "n1-kiwami",
+   "n1-shimatsu",
+   "n1-hame"
+  ],
+  "comparisonNotes": "限りだ = the speaker's feeling is extreme (うれしい限り). Nの極み = the height of N (感激の極み). 始末だ = a bad end result of someone's behaviour. 羽目になる = end up forced into something unwanted. ずじまい = ended up never doing it.",
+  "examples": [
+   {
+    "ja": "忙しくて、結局その映画は見ずじまいだった。",
+    "en": "I was so busy I never got to see that film."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-zujimai-1",
+    "sentence": "旅行中は雨続きで、楽しみにしていた富士山は結局見え（　　）だった。",
+    "hint": "ended up never (seeing)",
+    "answer": "ずじまい",
+    "explanation": "Hoped to, never happened → ずじまい.",
+    "translation": "It rained the whole trip, and I never got to see Mt Fuji after all.",
+    "distractors": [
+     "っぱなし",
+     "がち",
+     "きり"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "っぱなし",
+      "why": "っぱなし = left in a state (つけっぱなし), not 'never did'."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-kakotsukete",
+  "category": "grammar",
+  "level": "N1",
+  "title": "にかこつけて",
+  "meaning": "using X as an excuse",
+  "formation": "N + にかこつけて",
+  "register": "Written / critical",
+  "nuance": "X is a pretext for doing something else you wanted to do.",
+  "constraints": "X is not the real reason.",
+  "commonMistakes": "Confusing it with にかまけて.",
+  "compareWith": [
+   "n1-kamakete",
+   "n1-temae",
+   "n1-tokorowo"
+  ],
+  "comparisonNotes": "にかこつけて = use X as an excuse. にかまけて = so taken up with X that you neglect something. 手前 = because of how it looks to others (having said X). ところを = (formal) despite your being in state X: thanks or apology.",
+  "examples": [
+   {
+    "ja": "父の病気にかこつけて、彼は会社を休んだ。",
+    "en": "He used his father's illness as an excuse to skip work."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-kakotsukete-1",
+    "sentence": "彼は出張に（　　）、観光ばかりしている。",
+    "hint": "using X as an excuse",
+    "answer": "かこつけて",
+    "explanation": "Business trip as a pretext → にかこつけて.",
+    "translation": "He uses his business trips as an excuse to go sightseeing.",
+    "distractors": [
+     "かまけて",
+     "先立って",
+     "際して"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "かまけて",
+      "why": "にかまけて = so busy with X that you neglect something else."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-kamakete",
+  "category": "grammar",
+  "level": "N1",
+  "title": "にかまけて",
+  "meaning": "so taken up with X that (neglect Y)",
+  "formation": "N + にかまけて",
+  "register": "Neutral; regretful",
+  "nuance": "Being busy with X is why Y got neglected.",
+  "constraints": "Followed by neglect (おろそかにする, 〜ない).",
+  "commonMistakes": "Using it for an excuse.",
+  "compareWith": [
+   "n1-kakotsukete",
+   "n1-temae",
+   "n1-tokorowo"
+  ],
+  "comparisonNotes": "にかこつけて = use X as an excuse. にかまけて = so taken up with X that you neglect something. 手前 = because of how it looks to others (having said X). ところを = (formal) despite your being in state X: thanks or apology.",
+  "examples": [
+   {
+    "ja": "育児にかまけて、自分のことは後回しになっている。",
+    "en": "Busy with the kids, I've put myself last."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-kamakete-1",
+    "sentence": "仕事に（　　）、家族と過ごす時間をおろそかにしてしまった。",
+    "hint": "so busy with (that I neglected)",
+    "answer": "かまけて",
+    "explanation": "Busy with X, neglected Y → にかまけて.",
+    "translation": "I was so caught up in work that I neglected time with my family.",
+    "distractors": [
+     "かこつけて",
+     "先立って",
+     "際して"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "かこつけて",
+      "why": "にかこつけて = use X as an excuse."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-temae",
+  "category": "grammar",
+  "level": "N1",
+  "title": "手前",
+  "meaning": "because of how it would look (having done X)",
+  "formation": "Vた／Vる／Nの + 手前",
+  "register": "Conversational",
+  "nuance": "Having said or done X in front of others, you can't go back on it without losing face.",
+  "constraints": "Followed by わけにはいかない, なければならない etc.",
+  "commonMistakes": "Using it as a simple 'because'.",
+  "compareWith": [
+   "n1-kakotsukete",
+   "n1-kamakete",
+   "n1-tokorowo"
+  ],
+  "comparisonNotes": "にかこつけて = use X as an excuse. にかまけて = so taken up with X that you neglect something. 手前 = because of how it looks to others (having said X). ところを = (formal) despite your being in state X: thanks or apology.",
+  "examples": [
+   {
+    "ja": "できると言った手前、今さら断れない。",
+    "en": "Having said I could do it, I can't back out now."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-temae-1",
+    "sentence": "部下に時間を守れと言った（　　）、自分が遅刻するわけにはいかない。",
+    "hint": "having said (so I'd lose face)",
+    "answer": "手前",
+    "reading": "てまえ",
+    "explanation": "Face in front of others → 手前.",
+    "translation": "Having told my staff to be on time, I can hardly be late myself.",
+    "distractors": [
+     "反面",
+     "ものの",
+     "末"
+    ],
+    "difficulty": 2,
+    "nuance": [
+     {
+      "answer": "以上",
+      "note": "Grammatical (since I said so), but loses the 'saving face' sense."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-tokorowo",
+  "category": "grammar",
+  "level": "N1",
+  "title": "ところを",
+  "meaning": "(formal) when you are (busy etc.)",
+  "formation": "Plain / Nの + ところを",
+  "register": "Formal set phrases",
+  "nuance": "Acknowledges the listener's situation when thanking or apologising (お忙しいところを).",
+  "constraints": "Mostly fixed phrases.",
+  "commonMistakes": "Confusing it with ものを (regret).",
+  "compareWith": [
+   "n1-kakotsukete",
+   "n1-kamakete",
+   "n1-temae"
+  ],
+  "comparisonNotes": "にかこつけて = use X as an excuse. にかまけて = so taken up with X that you neglect something. 手前 = because of how it looks to others (having said X). ところを = (formal) despite your being in state X: thanks or apology.",
+  "examples": [
+   {
+    "ja": "お休みのところを申し訳ありません。",
+    "en": "I'm sorry to disturb you on your day off."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-tokorowo-1",
+    "sentence": "お忙しい（　　）お越しいただき、ありがとうございます。",
+    "hint": "when you are (busy)",
+    "answer": "ところを",
+    "explanation": "Thanks that acknowledge the listener's state → ところを.",
+    "translation": "Thank you for coming when you're so busy.",
+    "distractors": [
+     "ものを",
+     "くせに",
+     "一方で"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "ところ",
+      "note": "お忙しいところ, without を, is equally common."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ものを",
+      "why": "ものを expresses regret: 'if only…'."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-deare",
+  "category": "grammar",
+  "level": "N1",
+  "title": "であれ",
+  "meaning": "whatever / even if (it is) X",
+  "formation": "N／疑問詞 + であれ",
+  "register": "Written",
+  "nuance": "The conclusion holds whatever X is.",
+  "constraints": "Often with 何・誰・どこ.",
+  "commonMistakes": "Using だって in formal writing.",
+  "compareWith": [
+   "n1-toii",
+   "n1-youga",
+   "n1-younimo"
+  ],
+  "comparisonNotes": "であれ = whatever X is / even if X. 〜といい〜といい = both X and Y (judging). ようが／ようと = no matter how. ようにも〜ない = want to but can't.",
+  "examples": [
+   {
+    "ja": "理由が何であれ、約束を破ったのは事実だ。",
+    "en": "Whatever the reason, the fact is you broke your promise."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-deare-1",
+    "sentence": "相手が誰（　　）、間違っていることは間違っていると言うべきだ。",
+    "hint": "whoever (it is)",
+    "answer": "であれ",
+    "explanation": "Whoever X is → 疑問詞 + であれ.",
+    "translation": "Whoever it is, you should say when they're wrong.",
+    "distractors": [
+     "といい",
+     "とあって",
+     "なりに"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "であろうと",
+      "note": "Same meaning."
+     },
+     {
+      "answer": "でも",
+      "note": "Plainer."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-toii",
+  "category": "grammar",
+  "level": "N1",
+  "title": "〜といい〜といい",
+  "meaning": "both X and Y (in judging)",
+  "formation": "N + といい + N + といい",
+  "register": "Neutral",
+  "nuance": "Gives two examples to back up an overall evaluation.",
+  "constraints": "Followed by a judgement.",
+  "commonMistakes": "Using it just to list.",
+  "compareWith": [
+   "n1-deare",
+   "n1-youga",
+   "n1-younimo"
+  ],
+  "comparisonNotes": "であれ = whatever X is / even if X. 〜といい〜といい = both X and Y (judging). ようが／ようと = no matter how. ようにも〜ない = want to but can't.",
+  "examples": [
+   {
+    "ja": "色といい形といい、申し分ない。",
+    "en": "Both the colour and the shape are perfect."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-toii-1",
+    "sentence": "味（　　）値段といい、この店は申し分ない。",
+    "hint": "both X and Y (evaluation)",
+    "answer": "といい",
+    "explanation": "Two examples backing a judgement → 〜といい〜といい.",
+    "translation": "Both the taste and the price are perfect at this restaurant.",
+    "distractors": [
+     "であれ",
+     "やら",
+     "なり"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "やら",
+      "why": "〜やら〜やら lists things (often a mess of troubles), not examples for a judgement."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-youga",
+  "category": "grammar",
+  "level": "N1",
+  "title": "ようが／ようと",
+  "meaning": "no matter (how/what)",
+  "formation": "Vよう + が／と",
+  "register": "Written / strong",
+  "nuance": "Whatever happens, the speaker's position doesn't change.",
+  "constraints": "Often with 疑問詞 or 〜ようが〜まいが.",
+  "commonMistakes": "Confusing with ようにも〜ない.",
+  "compareWith": [
+   "n1-deare",
+   "n1-toii",
+   "n1-younimo"
+  ],
+  "comparisonNotes": "であれ = whatever X is / even if X. 〜といい〜といい = both X and Y (judging). ようが／ようと = no matter how. ようにも〜ない = want to but can't.",
+  "examples": [
+   {
+    "ja": "雨が降ろうが、試合は行う。",
+    "en": "Rain or not, the match will go ahead."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-youga-1",
+    "sentence": "周りにどう思われ（　　）、自分の決めた道を行く。",
+    "hint": "no matter (what people think)",
+    "answer": "ようが",
+    "explanation": "No matter how → ようが.",
+    "translation": "Whatever people think of me, I'll follow the path I chose.",
+    "distractors": [
+     "ようにも",
+     "ものなら",
+     "ばこそ"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "ようと",
+      "note": "Same meaning."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ようにも",
+      "why": "ようにも〜ない = want to but can't."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-younimo",
+  "category": "grammar",
+  "level": "N1",
+  "title": "ようにも〜ない",
+  "meaning": "want to but can't",
+  "formation": "Vよう + にも + Vpot.ない",
+  "register": "Neutral",
+  "nuance": "You'd like to do it, but circumstances make it impossible.",
+  "constraints": "The same verb usually repeats in potential negative.",
+  "commonMistakes": "Using ようが here.",
+  "compareWith": [
+   "n1-deare",
+   "n1-toii",
+   "n1-youga"
+  ],
+  "comparisonNotes": "であれ = whatever X is / even if X. 〜といい〜といい = both X and Y (judging). ようが／ようと = no matter how. ようにも〜ない = want to but can't.",
+  "examples": [
+   {
+    "ja": "足が痛くて、歩こうにも歩けない。",
+    "en": "My leg hurts so much I can't walk even if I try."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-younimo-1",
+    "sentence": "電話番号がわからないので、連絡し（　　）できない。",
+    "hint": "(want to) but can't",
+    "answer": "ようにも",
+    "explanation": "Want to, but impossible → ようにも〜ない.",
+    "translation": "I don't know the number, so I can't contact them even if I want to.",
+    "distractors": [
+     "ようが",
+     "ようと",
+     "ばこそ"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "ようが",
+      "why": "ようが = no matter what."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-dewaarumaishi",
+  "category": "grammar",
+  "level": "N1",
+  "title": "ではあるまいし",
+  "meaning": "it's not as if X (so…)",
+  "formation": "N + ではあるまいし (casual: じゃあるまいし)",
+  "register": "Spoken; scolding",
+  "nuance": "X isn't the case, so behave accordingly. Often criticism or advice.",
+  "constraints": "Followed by judgement, advice or command.",
+  "commonMistakes": "Using it in formal writing.",
+  "compareWith": [
+   "n1-naimademo",
+   "n1-bakoso",
+   "n1-tatokorode"
+  ],
+  "comparisonNotes": "ではあるまいし = it's not as if X, so. ないまでも = even if not X, at least Y. ばこそ = precisely because. たところで = even if you do it (it won't help).",
+  "examples": [
+   {
+    "ja": "子どもじゃあるまいし、一人で行けるよ。",
+    "en": "I'm not a child. I can go by myself."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-dewaarumaishi-1",
+    "sentence": "新人（　　）、こんな簡単なミスをするなんて。",
+    "hint": "it's not as if (you were)",
+    "answer": "ではあるまいし",
+    "explanation": "It's not as if you were a beginner → ではあるまいし.",
+    "translation": "You're not a newcomer. How can you make such a simple mistake?",
+    "distractors": [
+     "ならでは",
+     "にしては",
+     "とあって"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "じゃあるまいし",
+      "note": "Casual form."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "にしては",
+      "why": "にしては = considering (that he's a newcomer, he's good): the opposite logic."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-naimademo",
+  "category": "grammar",
+  "level": "N1",
+  "title": "ないまでも",
+  "meaning": "even if not X, at least Y",
+  "formation": "Vない + までも",
+  "register": "Neutral",
+  "nuance": "Gives up the higher level X but asks for at least a lower level Y.",
+  "constraints": "Second half is the minimum (せめて, 〜くらいは).",
+  "commonMistakes": "Confusing with ないことには.",
+  "compareWith": [
+   "n1-dewaarumaishi",
+   "n1-bakoso",
+   "n1-tatokorode"
+  ],
+  "comparisonNotes": "ではあるまいし = it's not as if X, so. ないまでも = even if not X, at least Y. ばこそ = precisely because. たところで = even if you do it (it won't help).",
+  "examples": [
+   {
+    "ja": "優勝できないまでも、決勝には残りたい。",
+    "en": "Even if we can't win, I want us to at least reach the final."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-naimademo-1",
+    "sentence": "毎日とは言わ（　　）、週に一度は連絡してほしい。",
+    "hint": "even if not (every day), at least",
+    "answer": "ないまでも",
+    "explanation": "Not X, but at least Y → ないまでも.",
+    "translation": "I won't say every day, but I'd like you to get in touch at least once a week.",
+    "distractors": [
+     "ないことには",
+     "ないばかりか",
+     "ずじまいで"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "ないことには",
+      "why": "ないことには = unless X, (Y can't happen)."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-bakoso",
+  "category": "grammar",
+  "level": "N1",
+  "title": "ばこそ",
+  "meaning": "precisely because",
+  "formation": "Vば／Aければ + こそ",
+  "register": "Written; emphatic",
+  "nuance": "The reason is stressed: it's exactly because of X (often a good intention).",
+  "constraints": "Often ends with のだ.",
+  "commonMistakes": "Using it for bad reasons.",
+  "compareWith": [
+   "n1-dewaarumaishi",
+   "n1-naimademo",
+   "n1-tatokorode"
+  ],
+  "comparisonNotes": "ではあるまいし = it's not as if X, so. ないまでも = even if not X, at least Y. ばこそ = precisely because. たところで = even if you do it (it won't help).",
+  "examples": [
+   {
+    "ja": "健康であればこそ、仕事も楽しめる。",
+    "en": "It's precisely because you're healthy that you can enjoy work."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-bakoso-1",
+    "sentence": "君の将来を思え（　　）、厳しいことを言うのだ。",
+    "hint": "precisely because",
+    "answer": "ばこそ",
+    "explanation": "Precisely because I care → ばこそ.",
+    "translation": "It's precisely because I care about your future that I'm being strict.",
+    "distractors": [
+     "ばかりに",
+     "ども",
+     "ようが"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "ども",
+      "why": "ども = even though (written concession)."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-tatokorode",
+  "category": "grammar",
+  "level": "N1",
+  "title": "たところで",
+  "meaning": "even if (it's no use)",
+  "formation": "Vた + ところで",
+  "register": "Neutral",
+  "nuance": "Even if you do X, the result you want won't come.",
+  "constraints": "Followed by a negative or pointless result.",
+  "commonMistakes": "Using it for a positive result.",
+  "compareWith": [
+   "n1-dewaarumaishi",
+   "n1-naimademo",
+   "n1-bakoso"
+  ],
+  "comparisonNotes": "ではあるまいし = it's not as if X, so. ないまでも = even if not X, at least Y. ばこそ = precisely because. たところで = even if you do it (it won't help).",
+  "examples": [
+   {
+    "ja": "今から急いだところで、間に合わない。",
+    "en": "Even if we hurry now, we won't make it."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-tatokorode-1",
+    "sentence": "今さら謝っ（　　）、許してもらえないだろう。",
+    "hint": "even if (it won't help)",
+    "answer": "たところで",
+    "explanation": "Even if you do X, no use → たところで.",
+    "translation": "Even if you apologise now, they probably won't forgive you.",
+    "distractors": [
+     "たら最後",
+     "たとたん",
+     "た手前"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "ても",
+      "note": "謝っても is plainer and correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "たら最後",
+      "why": "たら最後 = once X happens, it's all over."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-nikatakunai",
+  "category": "grammar",
+  "level": "N1",
+  "title": "にかたくない",
+  "meaning": "it's easy to (imagine, understand)",
+  "formation": "N(想像・察する) + にかたくない",
+  "register": "Written",
+  "nuance": "Easy to imagine or guess.",
+  "constraints": "Almost only 想像にかたくない, 察するにかたくない.",
+  "commonMistakes": "Using it with other verbs.",
+  "compareWith": [
+   "n1-shikarubeki",
+   "n1-habakaranai",
+   "n1-dewasumanai",
+   "n1-bekarazu"
+  ],
+  "comparisonNotes": "にかたくない = easy to (imagine). てしかるべきだ = it's only right that. てはばからない = say openly, without hesitation. ではすまない = won't end with just X. べからず = must not (signs).",
+  "examples": [
+   {
+    "ja": "彼の苦労は想像にかたくない。",
+    "en": "It's easy to imagine how hard it was for him."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-nikatakunai-1",
+    "sentence": "家族を失った彼の悲しみは、想像に（　　）。",
+    "hint": "easy (to imagine)",
+    "answer": "かたくない",
+    "explanation": "Easy to imagine → 想像にかたくない.",
+    "translation": "It's not hard to imagine his grief at losing his family.",
+    "distractors": [
+     "足りない",
+     "及ばない",
+     "至らない"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "難くない",
+      "note": "Kanji spelling."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "足りない",
+      "why": "取るに足りない = trivial; it doesn't follow 想像に."
+     },
+     {
+      "answer": "及ばない",
+      "why": "には及ばない = no need to."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-shikarubeki",
+  "category": "grammar",
+  "level": "N1",
+  "title": "てしかるべきだ",
+  "meaning": "it's only right that; ought to",
+  "formation": "Vて + しかるべきだ",
+  "register": "Formal",
+  "nuance": "It would be natural or proper for X to happen (often: but it doesn't).",
+  "constraints": "Often passive (評価されてしかるべき).",
+  "commonMistakes": "Using it for the speaker's wish.",
+  "compareWith": [
+   "n1-nikatakunai",
+   "n1-habakaranai",
+   "n1-dewasumanai",
+   "n1-bekarazu"
+  ],
+  "comparisonNotes": "にかたくない = easy to (imagine). てしかるべきだ = it's only right that. てはばからない = say openly, without hesitation. ではすまない = won't end with just X. べからず = must not (signs).",
+  "examples": [
+   {
+    "ja": "被害者には十分な補償がされてしかるべきだ。",
+    "en": "Victims ought to receive proper compensation."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-shikarubeki-1",
+    "sentence": "これだけ成果を上げているのだから、もっと評価されて（　　）だ。",
+    "hint": "it's only right (that)",
+    "answer": "しかるべき",
+    "explanation": "Natural/proper → てしかるべきだ.",
+    "translation": "With results like these, he ought to be valued more.",
+    "distractors": [
+     "やまない",
+     "ならない",
+     "はばからない"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "然るべき",
+      "note": "Kanji spelling."
+     },
+     {
+      "answer": "当然",
+      "note": "評価されて当然だ is plainer."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-habakaranai",
+  "category": "grammar",
+  "level": "N1",
+  "title": "てはばからない",
+  "meaning": "openly (say), without hesitation",
+  "formation": "Vて + はばからない",
+  "register": "Written; often critical",
+  "nuance": "Says or does something bold openly, without minding others.",
+  "constraints": "With 言う・公言する.",
+  "commonMistakes": "Using it for actions done in secret.",
+  "compareWith": [
+   "n1-nikatakunai",
+   "n1-shikarubeki",
+   "n1-dewasumanai",
+   "n1-bekarazu"
+  ],
+  "comparisonNotes": "にかたくない = easy to (imagine). てしかるべきだ = it's only right that. てはばからない = say openly, without hesitation. ではすまない = won't end with just X. べからず = must not (signs).",
+  "examples": [
+   {
+    "ja": "彼は自分が一番だと公言してはばからない。",
+    "en": "He openly declares that he's the best."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-habakaranai-1",
+    "sentence": "彼は自分こそが天才だと言って（　　）。",
+    "hint": "openly, without hesitation",
+    "answer": "はばからない",
+    "explanation": "Says it openly → てはばからない.",
+    "translation": "He openly says that he alone is a genius.",
+    "distractors": [
+     "しかるべきだ",
+     "やまない",
+     "かなわない"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "憚らない",
+      "note": "Kanji spelling."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "やまない",
+      "why": "てやまない = wish strongly (願ってやまない)."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-dewasumanai",
+  "category": "grammar",
+  "level": "N1",
+  "title": "ではすまない",
+  "meaning": "won't end with just X",
+  "formation": "N／Vる + では済まない (formal: では済まされない)",
+  "register": "Neutral",
+  "nuance": "Something more serious will follow; X alone isn't enough.",
+  "constraints": "Often 〜だけでは済まない.",
+  "commonMistakes": "Confusing with ずにはすまない.",
+  "compareWith": [
+   "n1-nikatakunai",
+   "n1-shikarubeki",
+   "n1-habakaranai",
+   "n1-bekarazu"
+  ],
+  "comparisonNotes": "にかたくない = easy to (imagine). てしかるべきだ = it's only right that. てはばからない = say openly, without hesitation. ではすまない = won't end with just X. べからず = must not (signs).",
+  "examples": [
+   {
+    "ja": "これは冗談では済まない問題だ。",
+    "en": "This is no joking matter."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-dewasumanai-1",
+    "sentence": "会社のお金を勝手に使ったとなれば、謝るだけでは（　　）だろう。",
+    "hint": "won't end (with just apologising)",
+    "answer": "すまない",
+    "explanation": "X alone won't settle it → ではすまない.",
+    "translation": "If he used company money without permission, an apology alone won't settle it.",
+    "distractors": [
+     "かなわない",
+     "たまらない",
+     "おかない"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "済まない",
+      "note": "Kanji spelling."
+     },
+     {
+      "answer": "すまされない",
+      "note": "Formal; also correct."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-bekarazu",
+  "category": "grammar",
+  "level": "N1",
+  "title": "べからず／べからざる",
+  "meaning": "must not (notices); unacceptable",
+  "formation": "Vる + べからず (する → すべからず)",
+  "register": "Old-style written: signs, rules",
+  "nuance": "Strong prohibition on signs and rules. べからざる + N = unforgivable N.",
+  "constraints": "Signs, set phrases.",
+  "commonMistakes": "Using it in conversation.",
+  "compareWith": [
+   "n1-nikatakunai",
+   "n1-shikarubeki",
+   "n1-habakaranai",
+   "n1-dewasumanai"
+  ],
+  "comparisonNotes": "にかたくない = easy to (imagine). てしかるべきだ = it's only right that. てはばからない = say openly, without hesitation. ではすまない = won't end with just X. べからず = must not (signs).",
+  "examples": [
+   {
+    "ja": "関係者以外立ち入るべからず。",
+    "en": "No entry except for authorised persons."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-bekarazu-1",
+    "sentence": "芝生に入る（　　）。",
+    "hint": "must not (sign)",
+    "answer": "べからず",
+    "explanation": "Prohibition on a sign → べからず.",
+    "translation": "Keep off the grass.",
+    "distractors": [
+     "まじき",
+     "べく",
+     "べき"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "べき",
+      "why": "べき = should; on its own it can't end a prohibition."
+     },
+     {
+      "answer": "まじき",
+      "why": "まじき + N = unbecoming of (教師にあるまじき)."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-aimatte",
+  "category": "grammar",
+  "level": "N1",
+  "title": "と相まって",
+  "meaning": "combined with",
+  "formation": "N + と相まって",
+  "register": "Written",
+  "nuance": "Two factors work together to produce a stronger result.",
+  "constraints": "Usually a good or striking result.",
+  "commonMistakes": "Using it for a simple 'and'.",
+  "compareWith": [
+   "n1-nimomashite",
+   "n1-katawara",
+   "n1-tomonaku"
+  ],
+  "comparisonNotes": "と相まって = combined with X. にもまして = even more than X. かたわら = alongside one's main work. ともなく = without meaning to.",
+  "examples": [
+   {
+    "ja": "才能と努力が相まって、彼は成功した。",
+    "en": "Talent combined with hard work made him a success."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-aimatte-1",
+    "sentence": "美しい景色が料理のおいしさ（　　）、忘れられない旅になった。",
+    "hint": "combined with",
+    "answer": "と相まって",
+    "reading": "とあいまって",
+    "explanation": "Two factors combining → と相まって.",
+    "translation": "The beautiful scenery together with the delicious food made it an unforgettable trip.",
+    "distractors": [
+     "にもまして",
+     "を皮切りに",
+     "をよそに"
+    ],
+    "difficulty": 2
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-nimomashite",
+  "category": "grammar",
+  "level": "N1",
+  "title": "にもまして",
+  "meaning": "even more than",
+  "formation": "N + にもまして (疑問詞 + にもまして = more than anything)",
+  "register": "Written",
+  "nuance": "Even more than X (which is already high).",
+  "constraints": "何にもまして = above all.",
+  "commonMistakes": "Using it for a simple comparison.",
+  "compareWith": [
+   "n1-aimatte",
+   "n1-katawara",
+   "n1-tomonaku"
+  ],
+  "comparisonNotes": "と相まって = combined with X. にもまして = even more than X. かたわら = alongside one's main work. ともなく = without meaning to.",
+  "examples": [
+   {
+    "ja": "何にもまして健康が大切だ。",
+    "en": "Health matters above all."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-nimomashite-1",
+    "sentence": "今年の夏は、例年（　　）暑い。",
+    "hint": "even more than",
+    "answer": "にもまして",
+    "explanation": "Even more than (already hot) years → にもまして.",
+    "translation": "This summer is even hotter than usual.",
+    "distractors": [
+     "と相まって",
+     "をよそに",
+     "を皮切りに"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "以上に",
+      "note": "Plainer."
+     },
+     {
+      "answer": "より",
+      "note": "Plain comparison."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-katawara",
+  "category": "grammar",
+  "level": "N1",
+  "title": "かたわら",
+  "meaning": "alongside (main work)",
+  "formation": "Vる／Nの + かたわら",
+  "register": "Written",
+  "nuance": "Besides one's main occupation, one also does something else over a long period.",
+  "constraints": "Long-term activities, not one moment.",
+  "commonMistakes": "Using it for 'while' in a single moment (ながら).",
+  "compareWith": [
+   "n1-aimatte",
+   "n1-nimomashite",
+   "n1-tomonaku"
+  ],
+  "comparisonNotes": "と相まって = combined with X. にもまして = even more than X. かたわら = alongside one's main work. ともなく = without meaning to.",
+  "examples": [
+   {
+    "ja": "彼は教師として働くかたわら、絵を描いている。",
+    "en": "Besides working as a teacher, he paints."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-katawara-1",
+    "sentence": "彼女は会社勤めの（　　）、小説を書いている。",
+    "hint": "alongside (her job)",
+    "answer": "かたわら",
+    "explanation": "Main job + side activity → かたわら.",
+    "translation": "Alongside her office job, she writes novels.",
+    "distractors": [
+     "手前",
+     "ところを",
+     "そばから"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "傍ら",
+      "note": "Kanji spelling."
+     },
+     {
+      "answer": "一方で",
+      "note": "Plainer."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "そばから",
+      "why": "そばから = as soon as X, it gets undone (repeatedly)."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "n1-tomonaku",
+  "category": "grammar",
+  "level": "N1",
+  "title": "ともなく／ともなしに",
+  "meaning": "without meaning to",
+  "formation": "Vる + ともなく",
+  "register": "Written",
+  "nuance": "Did something casually, without intending to; often followed by noticing something.",
+  "constraints": "With 見る・聞く・言う etc.",
+  "commonMistakes": "Confusing with ことなく (without doing).",
+  "compareWith": [
+   "n1-aimatte",
+   "n1-nimomashite",
+   "n1-katawara"
+  ],
+  "comparisonNotes": "と相まって = combined with X. にもまして = even more than X. かたわら = alongside one's main work. ともなく = without meaning to.",
+  "examples": [
+   {
+    "ja": "聞くともなしにラジオを聞いていた。",
+    "en": "I was half-listening to the radio."
+   }
+  ],
+  "questions": [
+   {
+    "id": "n1-tomonaku-1",
+    "sentence": "見る（　　）テレビを見ていたら、昔の友人が映っていた。",
+    "hint": "without meaning to",
+    "answer": "ともなく",
+    "explanation": "Doing it casually → ともなく.",
+    "translation": "I was half-watching TV when an old friend of mine appeared on screen.",
+    "distractors": [
+     "ことなく",
+     "までもなく",
+     "なりに"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "ともなしに",
+      "note": "Same meaning."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "ことなく",
+      "why": "ことなく = without doing (休むことなく)."
+     },
+     {
+      "answer": "までもなく",
+      "why": "までもなく = no need to."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ }
+]

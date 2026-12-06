@@ -80,7 +80,27 @@ The 52 points are grouped as contrast sets:
 - ずくめ / まみれ / めく
 - …and others.
 
+## N1 collocations and similar words (c03, v06)
+
+The words come from a standard N1 vocabulary syllabus. The selection was checked against the word
+lists of the user's N1 vocabulary books (新完全マスター N1 語彙, 日本語総まとめ N1 語彙). Only the
+**choice of words** was used. Every sentence, explanation, accepted alternative and "why not" note
+is newly written, and no exercise was copied.
+
+- **Collocations (c03), 11 sets:** fixed noun + verb pairs that the exam tests, grouped by the
+  verb or noun they share. Examples: 拍車・歯止め・輪・磨き をかける; 反感・ひんしゅく・歓心 を買う;
+  汚名を返上 vs 名誉を挽回 (汚名挽回 is a classic mistake); 頭角を現す, 脚光を浴びる, 異彩を放つ;
+  物議を醸す, 波紋を広げる, 一石を投じる; 釘を刺す, 念を押す, 水を差す, 匙を投げる; 危機に瀕する,
+  窮地に陥る, 被害を被る.
+- **Similar words (v06), 11 sets:** 補う/償う/賄う/繕う, 煩わしい/紛らわしい/嘆かわしい/忌まわしい,
+  抜本的/画期的/飛躍的/致命的, ことごとく/くまなく/軒並み/一概に, 辛うじて/危うく/到底/依然として,
+  漠然/歴然/整然/騒然, 手際/手腕/手配/手分け, 携わる/臨む/挑む, 円滑/円満/綿密/精密,
+  打診/打開/打破/打算, てっきり/いかにも/あえて/さすが.
+
+Where a second word is also natural in a sentence, it is listed as an accepted answer or as a nuance
+answer, and it is never used as a multiple-choice distractor.
+
 ## Anki imports
 
-Decks imported through **Settings → Import from Anki** are stored only in the user's browser, and in
+Decks imported through **Anki → Import from Anki** are stored only in the user's browser, and in
 their private sync gist if sync is turned on. They are never added to this repository.

@@ -1,0 +1,1147 @@
+[
+ {
+  "id": "c-n1-wokakeru",
+  "category": "collocation",
+  "level": "N1",
+  "title": "拍車・歯止め・輪・磨き をかける",
+  "meaning": "spur on / put a brake on / even more so / polish",
+  "nuance": "Four fixed 〜をかける phrases. 拍車をかける = make something (usually bad) speed up. 歯止めをかける = stop a trend getting worse. 輪をかけて = to an even greater degree than X. 磨きをかける = refine a skill.",
+  "compareWith": [],
+  "comparisonNotes": "拍車 (spur) speeds a trend up; 歯止め (brake) stops it. 輪をかけて compares two people or things. 磨き is for skills and looks.",
+  "examples": [
+   {
+    "ja": "人手不足が、店の閉店に拍車をかけた。",
+    "en": "The labour shortage hastened the shop's closure."
+   }
+  ],
+  "questions": [
+   {
+    "id": "c-n1-wokakeru-1",
+    "sentence": "円安が、物価の上昇にさらに（　　）をかけた。",
+    "hint": "spur on (a trend)",
+    "answer": "拍車",
+    "reading": "はくしゃ",
+    "explanation": "Made an existing trend go faster → 拍車をかける.",
+    "translation": "The weak yen pushed prices up even faster.",
+    "distractors": [
+     "歯止め",
+     "磨き",
+     "輪"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "歯止め",
+      "why": "歯止めをかける = put a stop to a trend, the opposite of what the weak yen did."
+     },
+     {
+      "answer": "磨き",
+      "why": "磨きをかける = polish a skill, not speed up prices."
+     }
+    ]
+   },
+   {
+    "id": "c-n1-wokakeru-2",
+    "sentence": "政府は少子化に（　　）をかけるため、新たな対策を打ち出した。",
+    "hint": "put a brake on (a bad trend)",
+    "answer": "歯止め",
+    "reading": "はどめ",
+    "explanation": "Stop a worsening trend → 歯止めをかける.",
+    "translation": "To halt the falling birth rate, the government announced new measures.",
+    "distractors": [
+     "拍車",
+     "磨き",
+     "輪"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "拍車",
+      "why": "拍車をかける would mean speeding the falling birth rate up."
+     }
+    ]
+   },
+   {
+    "id": "c-n1-wokakeru-3",
+    "sentence": "兄も派手好きだが、弟はそれに（　　）をかけて派手だ。",
+    "hint": "even more so (than X)",
+    "answer": "輪",
+    "reading": "わ",
+    "explanation": "Xに輪をかけて = to an even greater degree than X.",
+    "translation": "My older brother loves flashy things, but my younger brother is even flashier.",
+    "distractors": [
+     "拍車",
+     "歯止め",
+     "磨き"
+    ],
+    "difficulty": 3,
+    "wrong": [
+     {
+      "answer": "拍車",
+      "why": "拍車をかける speeds up a process; to say 'even more than X' use 輪をかけて."
+     }
+    ]
+   },
+   {
+    "id": "c-n1-wokakeru-4",
+    "sentence": "彼女は留学して、英語の発音にさらに（　　）をかけた。",
+    "hint": "polish (a skill)",
+    "answer": "磨き",
+    "reading": "みがき",
+    "explanation": "Refine a skill → 磨きをかける.",
+    "translation": "She studied abroad and polished her English pronunciation even further.",
+    "distractors": [
+     "拍車",
+     "歯止め",
+     "輪"
+    ],
+    "difficulty": 1
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "c-n1-wokau",
+  "category": "collocation",
+  "level": "N1",
+  "title": "反感・ひんしゅく・歓心・一役 を買う",
+  "meaning": "provoke resentment / draw frowns / curry favour / play a part",
+  "nuance": "買う here means 'bring on yourself'. 反感を買う = make people resent you. ひんしゅく（顰蹙）を買う = be frowned on for bad manners. 歓心を買う = try to win someone's favour. 一役買う = play a part (no を).",
+  "compareWith": [],
+  "comparisonNotes": "反感 and ひんしゅく are bad reactions you cause; 歓心 is favour you try to win; 一役買う is helping.",
+  "examples": [
+   {
+    "ja": "彼は地域の清掃活動に一役買っている。",
+    "en": "He plays a part in the neighbourhood clean-up."
+   }
+  ],
+  "questions": [
+   {
+    "id": "c-n1-wokau-1",
+    "sentence": "電車の中で大声で電話をして、周りの乗客の（　　）を買った。",
+    "hint": "draw frowns (bad manners)",
+    "answer": "ひんしゅく",
+    "explanation": "Bad public manners that people frown on → ひんしゅくを買う.",
+    "translation": "He talked loudly on his phone on the train and drew frowns from the other passengers.",
+    "distractors": [
+     "歓心",
+     "一役",
+     "好評"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "顰蹙",
+      "note": "Kanji spelling."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "反感",
+      "note": "Possible, but 反感 is resentment at someone's attitude or opinions; rude public manners typically draw ひんしゅく."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "歓心",
+      "why": "歓心を買う = curry favour, which is the opposite of what happened."
+     },
+     {
+      "answer": "一役",
+      "why": "一役買う = play a helpful part, and takes no を."
+     }
+    ]
+   },
+   {
+    "id": "c-n1-wokau-2",
+    "sentence": "上から目線の発言が、若い社員たちの（　　）を買った。",
+    "hint": "provoke resentment",
+    "answer": "反感",
+    "reading": "はんかん",
+    "explanation": "An arrogant remark that makes people resent you → 反感を買う.",
+    "translation": "His condescending remarks made the young employees resent him.",
+    "distractors": [
+     "歓心",
+     "一役",
+     "好評"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "ひんしゅく",
+      "note": "Also used for a remark that people frown on."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "歓心",
+      "why": "歓心を買う = win someone's favour; it contradicts 上から目線."
+     }
+    ]
+   },
+   {
+    "id": "c-n1-wokau-3",
+    "sentence": "地元の商店街の再生に、大学生たちのアイデアが一役（　　）。",
+    "hint": "played a part",
+    "answer": "買った",
+    "reading": "かった",
+    "explanation": "一役買う = play a part in something's success.",
+    "translation": "The university students' ideas played a part in reviving the local shopping street.",
+    "distractors": [
+     "果たした",
+     "担った",
+     "取った"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "果たした",
+      "why": "役割を果たす uses 果たす, but the fixed phrase with 一役 is 一役買う."
+     },
+     {
+      "answer": "担った",
+      "why": "役割を担う exists, but 一役 always goes with 買う."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "c-n1-omei",
+  "category": "collocation",
+  "level": "N1",
+  "title": "汚名を返上する / 名誉を挽回する / 雪辱を果たす",
+  "meaning": "clear one's name / restore one's honour / get revenge (for a defeat)",
+  "nuance": "返上 = give back: you give back a bad name (汚名). 挽回 = win back: you win back something good (名誉・遅れ). 雪辱を果たす = make up for an earlier defeat by winning.",
+  "compareWith": [],
+  "comparisonNotes": "汚名挽回 is a famous mistake (it would mean 'win back the bad name'). Bad thing → 返上, good thing → 挽回.",
+  "examples": [
+   {
+    "ja": "次の試合で汚名を返上したい。",
+    "en": "I want to clear my name in the next match."
+   }
+  ],
+  "questions": [
+   {
+    "id": "c-n1-omei-1",
+    "sentence": "前回の失敗による汚名を（　　）するため、彼は人一倍努力した。",
+    "hint": "give back (a bad name)",
+    "answer": "返上",
+    "reading": "へんじょう",
+    "explanation": "Get rid of a bad name → 汚名を返上する.",
+    "translation": "To clear his name after the last failure, he worked harder than anyone.",
+    "distractors": [
+     "挽回",
+     "回復",
+     "撤回"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "挽回",
+      "why": "挽回 = win back something good (名誉を挽回する). 汚名挽回 is a well-known mistake."
+     },
+     {
+      "answer": "回復",
+      "why": "回復 goes with good things too: 名誉を回復する, 信用を回復する."
+     }
+    ]
+   },
+   {
+    "id": "c-n1-omei-2",
+    "sentence": "今度の大会で優勝して、名誉を（　　）したい。",
+    "hint": "win back (honour)",
+    "answer": "挽回",
+    "reading": "ばんかい",
+    "explanation": "Win back something good you lost → 名誉を挽回する.",
+    "translation": "I want to win the next tournament and restore my honour.",
+    "distractors": [
+     "返上",
+     "撤回",
+     "返還"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "回復",
+      "note": "名誉を回復する is also correct (common in legal or official contexts)."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "返上",
+      "why": "返上 = give back; you return a bad name (汚名), not honour."
+     }
+    ]
+   },
+   {
+    "id": "c-n1-omei-3",
+    "sentence": "昨年の決勝で敗れた相手に勝ち、見事に雪辱を（　　）。",
+    "hint": "got revenge (for a defeat)",
+    "answer": "果たした",
+    "reading": "はたした",
+    "explanation": "Make up for an earlier defeat → 雪辱を果たす.",
+    "translation": "They beat the team that defeated them in last year's final and got their revenge.",
+    "distractors": [
+     "晴らした",
+     "返した",
+     "取った"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "遂げた",
+      "note": "雪辱を遂げる also exists, though less common."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "晴らした",
+      "why": "晴らす goes with 恨み・疑い・無念 (恨みを晴らす), not 雪辱."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "c-n1-medatsu",
+  "category": "collocation",
+  "level": "N1",
+  "title": "頭角を現す / 脚光を浴びる / 異彩を放つ / 本領を発揮する",
+  "meaning": "stand out (talent) / be in the spotlight / stand out (unusual) / show one's true ability",
+  "nuance": "頭角を現す = a person's talent starts to stand out. 脚光を浴びる = get public attention. 異彩を放つ = stand out as unusual among others. 本領を発揮する = show what one is really capable of.",
+  "compareWith": [],
+  "comparisonNotes": "Each noun has one verb: 頭角→現す, 脚光→浴びる, 異彩→放つ, 本領→発揮する.",
+  "examples": [
+   {
+    "ja": "彼女は若手の中で頭角を現した。",
+    "en": "She stood out among the young players."
+   }
+  ],
+  "questions": [
+   {
+    "id": "c-n1-medatsu-1",
+    "sentence": "彼は入社3年目で早くも（　　）を現し、大きなプロジェクトを任された。",
+    "hint": "(talent) stand out",
+    "answer": "頭角",
+    "reading": "とうかく",
+    "explanation": "A person's talent becoming noticeable → 頭角を現す.",
+    "translation": "Only in his third year at the company, he already stood out and was put in charge of a big project.",
+    "distractors": [
+     "脚光",
+     "異彩",
+     "本領"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "脚光",
+      "why": "脚光 goes with 浴びる (be in the spotlight)."
+     },
+     {
+      "answer": "本領",
+      "why": "本領 goes with 発揮する."
+     }
+    ]
+   },
+   {
+    "id": "c-n1-medatsu-2",
+    "sentence": "地方の小さな町工場の技術が、世界から（　　）を浴びている。",
+    "hint": "be in the spotlight",
+    "answer": "脚光",
+    "reading": "きゃっこう",
+    "explanation": "Get wide attention → 脚光を浴びる.",
+    "translation": "The skills of a small local workshop are attracting attention worldwide.",
+    "distractors": [
+     "頭角",
+     "異彩",
+     "本領"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "注目",
+      "note": "注目を浴びる is also natural."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "頭角",
+      "why": "頭角 goes with 現す, and is about a person's talent."
+     }
+    ]
+   },
+   {
+    "id": "c-n1-medatsu-3",
+    "sentence": "応募作品の中で、彼女の絵はひときわ異彩を（　　）いた。",
+    "hint": "stood out (as unusual)",
+    "answer": "放って",
+    "reading": "はなって",
+    "explanation": "異彩を放つ = stand out as unusual among others.",
+    "translation": "Among all the entries, her painting stood out strikingly.",
+    "distractors": [
+     "浴びて",
+     "現して",
+     "発して"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "浴びて",
+      "why": "浴びる goes with 脚光 or 注目."
+     },
+     {
+      "answer": "現して",
+      "why": "現す goes with 頭角."
+     }
+    ]
+   },
+   {
+    "id": "c-n1-medatsu-4",
+    "sentence": "本番に強い彼は、決勝でついに本領を（　　）した。",
+    "hint": "show (one's true ability)",
+    "answer": "発揮",
+    "reading": "はっき",
+    "explanation": "本領を発揮する = show what one is really capable of.",
+    "translation": "He always rises to the occasion, and in the final he finally showed what he could do.",
+    "distractors": [
+     "披露",
+     "放出",
+     "発表"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "披露",
+      "why": "披露 = show something to an audience (腕前を披露する), not 本領."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "c-n1-sawagi",
+  "category": "collocation",
+  "level": "N1",
+  "title": "物議を醸す / 波紋を広げる / 一石を投じる",
+  "meaning": "cause controversy / send ripples / raise a question",
+  "nuance": "物議を醸す = cause public controversy. 波紋を広げる／呼ぶ = have spreading effects. 一石を投じる = raise a question about how things are done.",
+  "compareWith": [],
+  "comparisonNotes": "物議→醸す, 波紋→広げる・呼ぶ・投げかける, 一石→投じる.",
+  "examples": [
+   {
+    "ja": "その判決は社会に大きな波紋を広げた。",
+    "en": "The ruling sent ripples through society."
+   }
+  ],
+  "questions": [
+   {
+    "id": "c-n1-sawagi-1",
+    "sentence": "大臣の不用意な発言が（　　）を醸した。",
+    "hint": "controversy",
+    "answer": "物議",
+    "reading": "ぶつぎ",
+    "explanation": "Cause public controversy → 物議を醸す.",
+    "translation": "The minister's careless remark caused a controversy.",
+    "distractors": [
+     "波紋",
+     "一石",
+     "脚光"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "波紋",
+      "why": "波紋 goes with 呼ぶ・広げる・投げかける, not 醸す."
+     },
+     {
+      "answer": "一石",
+      "why": "一石 goes with 投じる."
+     }
+    ]
+   },
+   {
+    "id": "c-n1-sawagi-2",
+    "sentence": "その論文は、従来の学説に（　　）を投じるものだった。",
+    "hint": "raise a question (about)",
+    "answer": "一石",
+    "reading": "いっせき",
+    "explanation": "Raise a question about the accepted view → 一石を投じる.",
+    "translation": "The paper called the established theory into question.",
+    "distractors": [
+     "物議",
+     "脚光",
+     "一役"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "物議",
+      "why": "物議 goes with 醸す."
+     }
+    ]
+   },
+   {
+    "id": "c-n1-sawagi-3",
+    "sentence": "社長の突然の辞任は、業界に大きな（　　）を広げた。",
+    "hint": "ripples (spreading effects)",
+    "answer": "波紋",
+    "reading": "はもん",
+    "explanation": "Effects spreading outwards → 波紋を広げる.",
+    "translation": "The president's sudden resignation sent ripples through the industry.",
+    "distractors": [
+     "物議",
+     "一石",
+     "歯止め"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "物議",
+      "why": "物議 goes with 醸す, not 広げる."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "c-n1-reaction",
+  "category": "collocation",
+  "level": "N1",
+  "title": "難色を示す / 意表を突く / 二の足を踏む",
+  "meaning": "show reluctance / take by surprise / hesitate",
+  "nuance": "難色を示す = show disapproval or reluctance. 意表を突く = do what the other side doesn't expect. 二の足を踏む = hesitate to go ahead.",
+  "compareWith": [],
+  "comparisonNotes": "難色→示す, 意表→突く, 二の足→踏む. 地団駄を踏む = stamp one's feet in frustration.",
+  "examples": [
+   {
+    "ja": "相手の意表を突く作戦が成功した。",
+    "en": "The plan to catch the other side off guard worked."
+   }
+  ],
+  "questions": [
+   {
+    "id": "c-n1-reaction-1",
+    "sentence": "住民は工場の建設計画に（　　）を示している。",
+    "hint": "reluctance / disapproval",
+    "answer": "難色",
+    "reading": "なんしょく",
+    "explanation": "Show disapproval of a proposal → 難色を示す.",
+    "translation": "Residents are showing reluctance about the plan to build the factory.",
+    "distractors": [
+     "意表",
+     "異彩",
+     "頭角"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "意表",
+      "why": "意表 goes with 突く (take by surprise)."
+     }
+    ]
+   },
+   {
+    "id": "c-n1-reaction-2",
+    "sentence": "相手の（　　）を突いた作戦で、格上のチームに勝った。",
+    "hint": "(take) by surprise",
+    "answer": "意表",
+    "reading": "いひょう",
+    "explanation": "Do the unexpected → 意表を突く.",
+    "translation": "With a plan that caught them off guard, we beat a stronger team.",
+    "distractors": [
+     "難色",
+     "足元",
+     "物議"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "虚",
+      "note": "虚を突く = strike when the other side is off guard. Also natural."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "難色",
+      "why": "難色 goes with 示す."
+     },
+     {
+      "answer": "足元",
+      "why": "足元を見る = take advantage of someone's weak position."
+     }
+    ]
+   },
+   {
+    "id": "c-n1-reaction-3",
+    "sentence": "思った以上に値段が高く、購入に（　　）を踏んだ。",
+    "hint": "hesitate",
+    "answer": "二の足",
+    "reading": "にのあし",
+    "explanation": "Hesitate to go ahead → 二の足を踏む.",
+    "translation": "It was more expensive than I expected, so I hesitated to buy it.",
+    "distractors": [
+     "地団駄",
+     "足元",
+     "手"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "地団駄",
+      "why": "地団駄を踏む = stamp one's feet in frustration, not hesitate."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "c-n1-kugi",
+  "category": "collocation",
+  "level": "N1",
+  "title": "釘を刺す / 念を押す / 水を差す / 匙を投げる",
+  "meaning": "warn in advance / make sure / spoil (the mood) / give up as hopeless",
+  "nuance": "釘を刺す = warn someone beforehand so they don't do something. 念を押す = remind someone to make sure. 水を差す = spoil a good mood or plan. 匙を投げる = give up as hopeless.",
+  "compareWith": [],
+  "comparisonNotes": "釘→刺す, 念→押す, 水→差す, 匙→投げる. 念を入れる = be extra careful.",
+  "examples": [
+   {
+    "ja": "盛り上がっているところに水を差すようなことを言うな。",
+    "en": "Don't say things that kill the mood."
+   }
+  ],
+  "questions": [
+   {
+    "id": "c-n1-kugi-1",
+    "sentence": "母に「無駄遣いしないように」と（　　）を刺された。",
+    "hint": "warn in advance",
+    "answer": "釘",
+    "reading": "くぎ",
+    "explanation": "A warning given in advance → 釘を刺す.",
+    "translation": "My mother warned me not to waste money.",
+    "distractors": [
+     "念",
+     "水",
+     "匙"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "念",
+      "why": "念 goes with 押す (念を押す = make sure)."
+     },
+     {
+      "answer": "水",
+      "why": "水 goes with 差す (spoil the mood)."
+     }
+    ]
+   },
+   {
+    "id": "c-n1-kugi-2",
+    "sentence": "締め切りは金曜日だと、何度も念を（　　）。",
+    "hint": "made sure (reminded)",
+    "answer": "押した",
+    "reading": "おした",
+    "explanation": "Remind someone to make sure → 念を押す.",
+    "translation": "I reminded them again and again that the deadline was Friday.",
+    "distractors": [
+     "刺した",
+     "入れた",
+     "差した"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "入れた",
+      "why": "念を入れる = do something very carefully, not remind someone."
+     },
+     {
+      "answer": "刺した",
+      "why": "刺す goes with 釘."
+     }
+    ]
+   },
+   {
+    "id": "c-n1-kugi-3",
+    "sentence": "盛り上がっているところに（　　）を差すようで悪いけど、そろそろ帰らないと。",
+    "hint": "spoil (the mood)",
+    "answer": "水",
+    "reading": "みず",
+    "explanation": "Spoil a good mood → 水を差す.",
+    "translation": "Sorry to spoil the fun, but we should head home soon.",
+    "distractors": [
+     "釘",
+     "油",
+     "匙"
+    ],
+    "difficulty": 1,
+    "wrong": [
+     {
+      "answer": "釘",
+      "why": "釘 goes with 刺す (warn in advance)."
+     }
+    ]
+   },
+   {
+    "id": "c-n1-kugi-4",
+    "sentence": "どの医者も（　　）を投げた難病が、新しい治療法で治った。",
+    "hint": "give up as hopeless",
+    "answer": "匙",
+    "reading": "さじ",
+    "explanation": "Give up as hopeless → 匙を投げる.",
+    "translation": "A disease every doctor had given up on was cured by a new treatment.",
+    "distractors": [
+     "一石",
+     "水",
+     "釘"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "さじ",
+      "note": "Kana spelling."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "一石",
+      "why": "一石を投じる = raise a question, not give up."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "c-n1-te",
+  "category": "collocation",
+  "level": "N1",
+  "title": "手をこまねく / 手を焼く / 手を打つ",
+  "meaning": "stand by idly / have trouble with / take measures",
+  "nuance": "手をこまねく（拱く） = fold your arms and do nothing. 手を焼く = have a hard time dealing with someone. 手を打つ = take action (or strike a deal).",
+  "compareWith": [],
+  "comparisonNotes": "こまねく = do nothing, 焼く = struggle with, 打つ = act.",
+  "examples": [
+   {
+    "ja": "早めに手を打っておいたので、混乱はなかった。",
+    "en": "We took action early, so there was no confusion."
+   }
+  ],
+  "questions": [
+   {
+    "id": "c-n1-te-1",
+    "sentence": "被害が広がっているのに、手を（　　）見ているわけにはいかない。",
+    "hint": "stand by idly",
+    "answer": "こまねいて",
+    "explanation": "Stand by and do nothing → 手をこまねく.",
+    "translation": "The damage is spreading; we can't just stand by and watch.",
+    "distractors": [
+     "焼いて",
+     "打って",
+     "貸して"
+    ],
+    "difficulty": 3,
+    "accept": [
+     {
+      "answer": "拱いて",
+      "note": "Kanji spelling."
+     },
+     {
+      "answer": "こまぬいて",
+      "note": "Older form of the same verb."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "焼いて",
+      "why": "手を焼く = have trouble dealing with someone."
+     },
+     {
+      "answer": "打って",
+      "why": "手を打つ = take action, the opposite."
+     }
+    ]
+   },
+   {
+    "id": "c-n1-te-2",
+    "sentence": "反抗期の息子には、すっかり手を（　　）いる。",
+    "hint": "have trouble with",
+    "answer": "焼いて",
+    "reading": "やいて",
+    "explanation": "Struggle to deal with someone → 手を焼く.",
+    "translation": "I'm at my wits' end with my rebellious teenage son.",
+    "distractors": [
+     "こまねいて",
+     "打って",
+     "抜いて"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "こまねいて",
+      "why": "手をこまねく = do nothing about a problem."
+     }
+    ]
+   },
+   {
+    "id": "c-n1-te-3",
+    "sentence": "問題が大きくなる前に、早めに（　　）を打つべきだ。",
+    "hint": "take measures",
+    "answer": "手",
+    "reading": "て",
+    "explanation": "Take action → 手を打つ.",
+    "translation": "We should act early, before the problem grows.",
+    "distractors": [
+     "釘",
+     "念",
+     "水"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "先手",
+      "note": "先手を打つ = act first, before others do. Natural here."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "釘",
+      "why": "釘 goes with 刺す."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "c-n1-odoroki",
+  "category": "collocation",
+  "level": "N1",
+  "title": "舌を巻く / 目を見張る / 目を細める",
+  "meaning": "be amazed / be wide-eyed (at) / smile fondly",
+  "nuance": "舌を巻く = be amazed by someone's skill. 目を見張る = open your eyes wide in amazement (目を見張るほど = remarkably). 目を細める = smile fondly at something.",
+  "compareWith": [],
+  "comparisonNotes": "舌→巻く, 目→見張る (amazement) or 細める (fondness).",
+  "examples": [
+   {
+    "ja": "孫の成長に目を細める。",
+    "en": "She smiles fondly at how her grandchild has grown."
+   }
+  ],
+  "questions": [
+   {
+    "id": "c-n1-odoroki-1",
+    "sentence": "10歳の少年の見事な演奏に、観客は（　　）を巻いた。",
+    "hint": "be amazed (at skill)",
+    "answer": "舌",
+    "reading": "した",
+    "explanation": "Amazed at someone's skill → 舌を巻く.",
+    "translation": "The audience was amazed by the ten-year-old's brilliant playing.",
+    "distractors": [
+     "目",
+     "鼻",
+     "腕"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "目",
+      "why": "目 goes with 見張る (目を見張る)."
+     },
+     {
+      "answer": "腕",
+      "why": "腕 goes with 振るう or 上げる."
+     }
+    ]
+   },
+   {
+    "id": "c-n1-odoroki-2",
+    "sentence": "この数年で、町は目を（　　）ほど発展した。",
+    "hint": "be amazed (remarkably)",
+    "answer": "見張る",
+    "reading": "みはる",
+    "explanation": "目を見張るほど = remarkably.",
+    "translation": "In just a few years, the town has developed remarkably.",
+    "distractors": [
+     "巻く",
+     "細める",
+     "盗む"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "細める",
+      "why": "目を細める = smile fondly, not amazement."
+     },
+     {
+      "answer": "巻く",
+      "why": "巻く goes with 舌."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "c-n1-kiki",
+  "category": "collocation",
+  "level": "N1",
+  "title": "危機に瀕する / 窮地に陥る / 被害を被る",
+  "meaning": "face (extinction etc.) / be cornered / suffer damage",
+  "nuance": "瀕する = be on the brink of (written; 絶滅の危機に瀕する). 陥る = fall into a bad state (窮地・危機・パニックに陥る). 被る（こうむる） = suffer harm or loss (formal).",
+  "compareWith": [],
+  "comparisonNotes": "On the brink → 瀕する. Fell into → 陥る. Suffered → 被る.",
+  "examples": [
+   {
+    "ja": "会社は倒産の危機に瀕している。",
+    "en": "The company is on the verge of bankruptcy."
+   }
+  ],
+  "questions": [
+   {
+    "id": "c-n1-kiki-1",
+    "sentence": "この鳥は乱獲により、絶滅の危機に（　　）いる。",
+    "hint": "be on the brink of",
+    "answer": "瀕して",
+    "reading": "ひんして",
+    "explanation": "絶滅の危機に瀕する is the set phrase for 'facing extinction'.",
+    "translation": "Because of overhunting, this bird is facing extinction.",
+    "distractors": [
+     "面して",
+     "臨んで",
+     "迫って"
+    ],
+    "difficulty": 3,
+    "nuance": [
+     {
+      "answer": "陥って",
+      "note": "危機に陥る exists (経営危機に陥る), but 絶滅の危機 almost always takes 瀕する."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "面して",
+      "why": "面する = face (a street or the sea), not a danger."
+     },
+     {
+      "answer": "臨んで",
+      "why": "臨む = face a challenge you prepared for (試合に臨む)."
+     }
+    ]
+   },
+   {
+    "id": "c-n1-kiki-2",
+    "sentence": "資金繰りが悪化し、会社は窮地に（　　）。",
+    "hint": "fell into (a bad situation)",
+    "answer": "陥った",
+    "reading": "おちいった",
+    "explanation": "Fall into a tight spot → 窮地に陥る.",
+    "translation": "Its cash flow worsened and the company was driven into a corner.",
+    "distractors": [
+     "瀕した",
+     "落ちた",
+     "臨んだ"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "立たされた",
+      "note": "窮地に立たされる is also natural."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "瀕した",
+      "why": "瀕する takes 危機 or 死, not 窮地."
+     },
+     {
+      "answer": "落ちた",
+      "why": "落ちる isn't used with 窮地."
+     }
+    ]
+   },
+   {
+    "id": "c-n1-kiki-3",
+    "sentence": "台風で、農作物は大きな被害を（　　）。",
+    "hint": "suffered (damage)",
+    "answer": "被った",
+    "reading": "こうむった",
+    "explanation": "Suffer damage (formal) → 被害を被る.",
+    "translation": "Crops suffered heavy damage in the typhoon.",
+    "distractors": [
+     "与えた",
+     "及ぼした",
+     "加えた"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "受けた",
+      "note": "被害を受ける is the everyday version."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "与えた",
+      "why": "与える is for causing the damage, the wrong direction."
+     },
+     {
+      "answer": "及ぼした",
+      "why": "及ぼす = bring an effect onto something else (影響を及ぼす)."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "c-n1-formal",
+  "category": "collocation",
+  "level": "N1",
+  "title": "支障をきたす / 異議を唱える / 一線を画す / 事態を収拾する",
+  "meaning": "interfere with / raise an objection / be clearly distinct from / bring under control",
+  "nuance": "支障をきたす（来す） = cause trouble for. 異議を唱える = formally object. 一線を画す = be clearly different from. 事態を収拾する = bring a situation under control.",
+  "compareWith": [],
+  "comparisonNotes": "収拾 (bring order) and 収集 (collect) share the reading しゅうしゅう. 一線を引く = draw a line (keep a distance); 一線を越える = cross a line.",
+  "examples": [
+   {
+    "ja": "その決定に異議を唱える者はいなかった。",
+    "en": "No one objected to the decision."
+   }
+  ],
+  "questions": [
+   {
+    "id": "c-n1-formal-1",
+    "sentence": "睡眠不足が続くと、仕事に（　　）をきたす。",
+    "hint": "trouble / hindrance",
+    "answer": "支障",
+    "reading": "ししょう",
+    "explanation": "Cause trouble for something → 支障をきたす.",
+    "translation": "If you keep going short of sleep, it will interfere with your work.",
+    "distractors": [
+     "迷惑",
+     "被害",
+     "苦労"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "迷惑",
+      "why": "迷惑 goes with かける."
+     },
+     {
+      "answer": "被害",
+      "why": "被害 goes with 受ける・被る."
+     }
+    ]
+   },
+   {
+    "id": "c-n1-formal-2",
+    "sentence": "委員の一人が、その決定に異議を（　　）。",
+    "hint": "raised (an objection)",
+    "answer": "唱えた",
+    "reading": "となえた",
+    "explanation": "Formally object → 異議を唱える.",
+    "translation": "One of the committee members objected to the decision.",
+    "distractors": [
+     "叫んだ",
+     "掲げた",
+     "投じた"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "申し立てた",
+      "note": "異議を申し立てる = lodge a formal objection (legal or official). Also correct."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "叫んだ",
+      "why": "叫ぶ = shout; it doesn't go with 異議."
+     }
+    ]
+   },
+   {
+    "id": "c-n1-formal-3",
+    "sentence": "彼の作品は、ほかの若手作家とは一線を（　　）いる。",
+    "hint": "be clearly distinct",
+    "answer": "画して",
+    "reading": "かくして",
+    "explanation": "Be clearly different from others → 一線を画す.",
+    "translation": "His work is clearly a cut above other young writers'.",
+    "distractors": [
+     "越えて",
+     "守って",
+     "描いて"
+    ],
+    "difficulty": 3,
+    "nuance": [
+     {
+      "answer": "引いて",
+      "note": "一線を引く = draw a line between yourself and others (keep a distance). Not 'clearly different from'."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "越えて",
+      "why": "一線を越える = cross a line you shouldn't cross."
+     }
+    ]
+   },
+   {
+    "id": "c-n1-formal-4",
+    "sentence": "混乱した事態を（　　）するため、政府は対策本部を設けた。",
+    "hint": "bring under control",
+    "answer": "収拾",
+    "reading": "しゅうしゅう",
+    "explanation": "Bring a confused situation under control → 事態を収拾する.",
+    "translation": "To bring the chaotic situation under control, the government set up a task force.",
+    "distractors": [
+     "収集",
+     "回収",
+     "修復"
+    ],
+    "difficulty": 3,
+    "wrong": [
+     {
+      "answer": "収集",
+      "why": "収集 = collecting (data, stamps, rubbish). Same reading, different kanji."
+     },
+     {
+      "answer": "回収",
+      "why": "回収 = take back or collect in (回収する: products, forms)."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ }
+]

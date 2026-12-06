@@ -1,0 +1,1080 @@
+[
+ {
+  "id": "v-n1-oginau",
+  "category": "confusable",
+  "level": "N1",
+  "title": "補う / 償う / 賄う / 繕う",
+  "meaning": "make up for / atone for / cover (costs) / mend",
+  "nuance": "補う = fill a shortfall. 償う = pay for a wrong you did. 賄う = cover costs or supply needs from some source. 繕う = mend clothes, or smooth over appearances (取り繕う).",
+  "compareWith": [],
+  "comparisonNotes": "Shortfall → 補う, wrongdoing → 償う, money or supplies → 賄う, torn cloth or appearances → 繕う.",
+  "examples": [
+   {
+    "ja": "食費は自分のアルバイト代で賄っている。",
+    "en": "I cover my food costs with my part-time wages."
+   }
+  ],
+  "questions": [
+   {
+    "id": "v-n1-oginau-1",
+    "sentence": "睡眠不足を昼寝で（　　）。",
+    "hint": "make up for (a shortfall)",
+    "answer": "補う",
+    "reading": "おぎなう",
+    "explanation": "Fill a shortfall → 補う.",
+    "translation": "I make up for lack of sleep by napping.",
+    "distractors": [
+     "償う",
+     "賄う",
+     "繕う"
+    ],
+    "difficulty": 1
+   },
+   {
+    "id": "v-n1-oginau-2",
+    "sentence": "事故を起こした以上、罪を（　　）べきだ。",
+    "hint": "atone for (a wrong)",
+    "answer": "償う",
+    "reading": "つぐなう",
+    "explanation": "Pay for a wrong you did → 償う.",
+    "translation": "Having caused the accident, he should atone for it.",
+    "distractors": [
+     "補う",
+     "賄う",
+     "繕う"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "v-n1-oginau-3",
+    "sentence": "留学の費用は、すべて奨学金で（　　）つもりだ。",
+    "hint": "cover (costs)",
+    "answer": "賄う",
+    "reading": "まかなう",
+    "explanation": "Cover costs from a source → 賄う.",
+    "translation": "I plan to cover all my study-abroad costs with a scholarship.",
+    "distractors": [
+     "補う",
+     "償う",
+     "繕う"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "補う",
+      "why": "補う fills part of a gap (不足分を補う); paying for all the costs is 賄う."
+     }
+    ]
+   },
+   {
+    "id": "v-n1-oginau-4",
+    "sentence": "母は破れたシャツを丁寧に（　　）くれた。",
+    "hint": "mended",
+    "answer": "繕って",
+    "reading": "つくろって",
+    "explanation": "Mend torn cloth → 繕う.",
+    "translation": "My mother carefully mended my torn shirt.",
+    "distractors": [
+     "補って",
+     "償って",
+     "賄って"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "縫って",
+      "note": "縫う = sew. Also natural."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "v-n1-wazurawashii",
+  "category": "confusable",
+  "level": "N1",
+  "title": "煩わしい / 紛らわしい / 嘆かわしい / 忌まわしい",
+  "meaning": "troublesome / confusing / deplorable / horrible (to remember)",
+  "nuance": "煩わしい = a hassle. 紛らわしい = easy to mix up. 嘆かわしい = deplorable, makes you sigh. 忌まわしい = horrible, something you want to forget.",
+  "compareWith": [],
+  "comparisonNotes": "All 〜わしい adjectives. Hassle → 煩, mix-up → 紛, deplorable → 嘆, horrible memory → 忌.",
+  "examples": [
+   {
+    "ja": "紛らわしい表現は避けてください。",
+    "en": "Please avoid wording that can be misread."
+   }
+  ],
+  "questions": [
+   {
+    "id": "v-n1-wazurawashii-1",
+    "sentence": "書類の手続きが多くて（　　）。",
+    "hint": "a hassle",
+    "answer": "煩わしい",
+    "reading": "わずらわしい",
+    "explanation": "Lots of bothersome procedures → 煩わしい.",
+    "translation": "There's so much paperwork; it's a real hassle.",
+    "distractors": [
+     "紛らわしい",
+     "嘆かわしい",
+     "忌まわしい"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "面倒だ",
+      "note": "Everyday equivalent."
+     }
+    ]
+   },
+   {
+    "id": "v-n1-wazurawashii-2",
+    "sentence": "この二つの薬は名前が似ていて（　　）。",
+    "hint": "easy to mix up",
+    "answer": "紛らわしい",
+    "reading": "まぎらわしい",
+    "explanation": "Similar names that you could confuse → 紛らわしい.",
+    "translation": "These two medicines have similar names, so they're easy to mix up.",
+    "distractors": [
+     "煩わしい",
+     "嘆かわしい",
+     "忌まわしい"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "v-n1-wazurawashii-3",
+    "sentence": "公の場で平気でうそをつく政治家が多いのは、（　　）ことだ。",
+    "hint": "deplorable",
+    "answer": "嘆かわしい",
+    "reading": "なげかわしい",
+    "explanation": "Something that makes you sigh with disapproval → 嘆かわしい.",
+    "translation": "It's deplorable how many politicians lie in public without a second thought.",
+    "distractors": [
+     "煩わしい",
+     "紛らわしい",
+     "忌まわしい"
+    ],
+    "difficulty": 3
+   },
+   {
+    "id": "v-n1-wazurawashii-4",
+    "sentence": "あの（　　）事件のことは、二度と思い出したくない。",
+    "hint": "horrible (memory)",
+    "answer": "忌まわしい",
+    "reading": "いまわしい",
+    "explanation": "A horrible event you want to forget → 忌まわしい.",
+    "translation": "I never want to remember that horrible incident again.",
+    "distractors": [
+     "煩わしい",
+     "紛らわしい",
+     "嘆かわしい"
+    ],
+    "difficulty": 3
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "v-n1-batsuhon",
+  "category": "confusable",
+  "level": "N1",
+  "title": "抜本的 / 画期的 / 飛躍的 / 致命的",
+  "meaning": "fundamental / epoch-making / dramatic (growth) / fatal",
+  "nuance": "抜本的 = tackles the root of a problem (改革・対策). 画期的 = opens a new era (発明・発見). 飛躍的 = by leaps and bounds (に伸びる・向上する). 致命的 = fatal, decisive (ミス・欠陥).",
+  "compareWith": [],
+  "comparisonNotes": "Reform → 抜本的, invention → 画期的, increase → 飛躍的, mistake → 致命的.",
+  "examples": [
+   {
+    "ja": "技術が飛躍的に進歩した。",
+    "en": "Technology made dramatic progress."
+   }
+  ],
+  "questions": [
+   {
+    "id": "v-n1-batsuhon-1",
+    "sentence": "赤字が続く財政を立て直すには、（　　）な改革が必要だ。",
+    "hint": "fundamental (to the root)",
+    "answer": "抜本的",
+    "reading": "ばっぽんてき",
+    "explanation": "A reform that tackles the root of the problem → 抜本的.",
+    "translation": "Fixing the long-running deficit will take fundamental reform.",
+    "distractors": [
+     "飛躍的",
+     "致命的",
+     "一時的"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "根本的",
+      "note": "Same meaning."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "画期的",
+      "note": "Grammatical, but 画期的 praises something as groundbreaking; the point here is going to the root."
+     }
+    ]
+   },
+   {
+    "id": "v-n1-batsuhon-2",
+    "sentence": "この発明は、医療の歴史において（　　）な出来事だった。",
+    "hint": "epoch-making",
+    "answer": "画期的",
+    "reading": "かっきてき",
+    "explanation": "An invention that opened a new era → 画期的.",
+    "translation": "This invention was an epoch-making event in the history of medicine.",
+    "distractors": [
+     "抜本的",
+     "飛躍的",
+     "致命的"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "v-n1-batsuhon-3",
+    "sentence": "インターネットの普及で、手に入る情報の量は（　　）に増えた。",
+    "hint": "by leaps and bounds",
+    "answer": "飛躍的",
+    "reading": "ひやくてき",
+    "explanation": "A dramatic increase → 飛躍的に増える.",
+    "translation": "With the spread of the internet, the amount of available information grew by leaps and bounds.",
+    "distractors": [
+     "抜本的",
+     "画期的",
+     "致命的"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "爆発的",
+      "note": "爆発的に増える = explosively. Also natural."
+     }
+    ]
+   },
+   {
+    "id": "v-n1-batsuhon-4",
+    "sentence": "試合終了直前に（　　）なミスを犯し、チームは敗れた。",
+    "hint": "fatal",
+    "answer": "致命的",
+    "reading": "ちめいてき",
+    "explanation": "A decisive mistake → 致命的なミス.",
+    "translation": "He made a fatal mistake just before the final whistle, and the team lost.",
+    "distractors": [
+     "抜本的",
+     "画期的",
+     "飛躍的"
+    ],
+    "difficulty": 1
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "v-n1-kotogotoku",
+  "category": "confusable",
+  "level": "N1",
+  "title": "ことごとく / くまなく / 軒並み / 一概に",
+  "meaning": "every single one / every corner / across the board / sweepingly (+ negative)",
+  "nuance": "ことごとく = every single one (often failures). くまなく = every corner of a place. 軒並み = across the board, all of a group in the same way. 一概に〜ない = can't say sweepingly.",
+  "compareWith": [],
+  "comparisonNotes": "Things → ことごとく, places → くまなく, a group of similar members → 軒並み, generalisations → 一概に + negative.",
+  "examples": [
+   {
+    "ja": "台風で、店は軒並み休業した。",
+    "en": "Because of the typhoon, the shops all closed."
+   }
+  ],
+  "questions": [
+   {
+    "id": "v-n1-kotogotoku-1",
+    "sentence": "立てた計画が（　　）失敗に終わった。",
+    "hint": "every single one",
+    "answer": "ことごとく",
+    "explanation": "Every single plan failed → ことごとく.",
+    "translation": "Every single plan we made ended in failure.",
+    "distractors": [
+     "くまなく",
+     "一概に",
+     "一向に"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "すべて",
+      "note": "Plainer equivalent."
+     },
+     {
+      "answer": "悉く",
+      "note": "Kanji spelling."
+     }
+    ],
+    "nuance": [
+     {
+      "answer": "軒並み",
+      "note": "Possible, but 軒並み suits a row of similar members (stores, companies, prices)."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "くまなく",
+      "why": "くまなく = every corner of a place."
+     }
+    ]
+   },
+   {
+    "id": "v-n1-kotogotoku-2",
+    "sentence": "部屋中を（　　）探したが、鍵は見つからなかった。",
+    "hint": "every corner",
+    "answer": "くまなく",
+    "explanation": "Searched every corner of a place → くまなく.",
+    "translation": "I searched every corner of the room, but couldn't find the key.",
+    "distractors": [
+     "ことごとく",
+     "軒並み",
+     "一概に"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "隈なく",
+      "note": "Kanji spelling."
+     }
+    ]
+   },
+   {
+    "id": "v-n1-kotogotoku-3",
+    "sentence": "原料費の高騰で、食品メーカー各社が（　　）値上げに踏み切った。",
+    "hint": "across the board",
+    "answer": "軒並み",
+    "reading": "のきなみ",
+    "explanation": "All the companies, one after another → 軒並み.",
+    "translation": "With raw material costs soaring, food makers raised prices across the board.",
+    "distractors": [
+     "くまなく",
+     "一概に",
+     "一向に"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "一斉に",
+      "note": "Also natural (all at the same time)."
+     }
+    ]
+   },
+   {
+    "id": "v-n1-kotogotoku-4",
+    "sentence": "若者は本を読まないとは、（　　）言えない。",
+    "hint": "(can't say) sweepingly",
+    "answer": "一概に",
+    "reading": "いちがいに",
+    "explanation": "一概に〜ない = can't generalise.",
+    "translation": "You can't say across the board that young people don't read.",
+    "distractors": [
+     "ことごとく",
+     "くまなく",
+     "軒並み"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "必ずしも",
+      "note": "必ずしも〜ない is also natural."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "v-n1-karoujite",
+  "category": "confusable",
+  "level": "N1",
+  "title": "辛うじて / 危うく / 到底 / 依然として",
+  "meaning": "barely (managed) / nearly (something bad) / (not) at all / still",
+  "nuance": "辛うじて = just barely managed (good result). 危うく = nearly happened (bad result avoided): 危うく〜ところだった. 到底〜ない = absolutely cannot. 依然として = still, unchanged.",
+  "compareWith": [],
+  "comparisonNotes": "Barely made it → 辛うじて. Nearly went wrong → 危うく. Impossible → 到底 + negative. Still the same → 依然として.",
+  "examples": [
+   {
+    "ja": "危うく電車に乗り遅れるところだった。",
+    "en": "I nearly missed the train."
+   }
+  ],
+  "questions": [
+   {
+    "id": "v-n1-karoujite-1",
+    "sentence": "走りに走って、最終電車に（　　）間に合った。",
+    "hint": "barely (made it)",
+    "answer": "辛うじて",
+    "reading": "かろうじて",
+    "explanation": "Just barely managed → 辛うじて.",
+    "translation": "I ran and ran, and barely made the last train.",
+    "distractors": [
+     "危うく",
+     "到底",
+     "依然として"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "なんとか",
+      "note": "Also natural."
+     },
+     {
+      "answer": "ぎりぎり",
+      "note": "Also natural (casual)."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "危うく",
+      "why": "危うく is for a bad thing that nearly happened (危うく乗り遅れるところだった)."
+     }
+    ]
+   },
+   {
+    "id": "v-n1-karoujite-2",
+    "sentence": "居眠り運転で、（　　）事故を起こすところだった。",
+    "hint": "nearly (something bad)",
+    "answer": "危うく",
+    "reading": "あやうく",
+    "explanation": "危うく〜ところだった = nearly did something bad.",
+    "translation": "I dozed off at the wheel and nearly caused an accident.",
+    "distractors": [
+     "辛うじて",
+     "到底",
+     "依然として"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "もう少しで",
+      "note": "Everyday equivalent."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "辛うじて",
+      "why": "辛うじて = barely managed something good."
+     }
+    ]
+   },
+   {
+    "id": "v-n1-karoujite-3",
+    "sentence": "こんな難しい問題は、私には（　　）解けない。",
+    "hint": "(not) at all",
+    "answer": "到底",
+    "reading": "とうてい",
+    "explanation": "到底〜ない = absolutely cannot.",
+    "translation": "There's no way I could solve such a difficult problem.",
+    "distractors": [
+     "辛うじて",
+     "危うく",
+     "依然として"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "とても",
+      "note": "とても〜ない also works."
+     }
+    ]
+   },
+   {
+    "id": "v-n1-karoujite-4",
+    "sentence": "景気は回復したと言われるが、失業率は（　　）高いままだ。",
+    "hint": "still (unchanged)",
+    "answer": "依然として",
+    "reading": "いぜんとして",
+    "explanation": "Still unchanged → 依然として.",
+    "translation": "The economy is said to have recovered, but unemployment is still high.",
+    "distractors": [
+     "到底",
+     "辛うじて",
+     "危うく"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "相変わらず",
+      "note": "Also natural."
+     },
+     {
+      "answer": "依然",
+      "note": "Also used alone."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "v-n1-bakuzen",
+  "category": "confusable",
+  "level": "N1",
+  "title": "漠然 / 歴然 / 整然 / 騒然",
+  "meaning": "vague / obvious / orderly / in an uproar",
+  "nuance": "〜とした・〜としている adjectives. 漠然 = vague. 歴然 = plain for all to see. 整然 = neatly ordered. 騒然 = noisy and agitated.",
+  "compareWith": [],
+  "comparisonNotes": "Vague worry → 漠然, clear difference → 歴然, neat rows → 整然, a crowd in uproar → 騒然.",
+  "examples": [
+   {
+    "ja": "両者の差は歴然としている。",
+    "en": "The gap between the two is obvious."
+   }
+  ],
+  "questions": [
+   {
+    "id": "v-n1-bakuzen-1",
+    "sentence": "将来に対して（　　）とした不安を抱いている。",
+    "hint": "vague",
+    "answer": "漠然",
+    "reading": "ばくぜん",
+    "explanation": "A vague, shapeless worry → 漠然とした不安.",
+    "translation": "I have a vague sense of anxiety about the future.",
+    "distractors": [
+     "歴然",
+     "整然",
+     "騒然"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "v-n1-bakuzen-2",
+    "sentence": "プロとアマチュアの実力の差は（　　）としていた。",
+    "hint": "obvious",
+    "answer": "歴然",
+    "reading": "れきぜん",
+    "explanation": "A difference plain for all to see → 歴然.",
+    "translation": "The gap in ability between the pros and the amateurs was obvious.",
+    "distractors": [
+     "漠然",
+     "整然",
+     "騒然"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "v-n1-bakuzen-3",
+    "sentence": "図書館の本棚には、本が（　　）と並べられている。",
+    "hint": "neatly ordered",
+    "answer": "整然",
+    "reading": "せいぜん",
+    "explanation": "Neat, orderly rows → 整然と.",
+    "translation": "The library shelves have books lined up in neat order.",
+    "distractors": [
+     "漠然",
+     "歴然",
+     "騒然"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "v-n1-bakuzen-4",
+    "sentence": "事件の知らせが入ると、会場は一時（　　）となった。",
+    "hint": "in an uproar",
+    "answer": "騒然",
+    "reading": "そうぜん",
+    "explanation": "A crowd suddenly agitated → 騒然となる.",
+    "translation": "When news of the incident came in, the hall was briefly in an uproar.",
+    "distractors": [
+     "漠然",
+     "歴然",
+     "整然"
+    ],
+    "difficulty": 2
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "v-n1-tegiwa",
+  "category": "confusable",
+  "level": "N1",
+  "title": "手際 / 手腕 / 手配 / 手分け",
+  "meaning": "skill in handling a task / ability (in a role) / arrangements / dividing the work",
+  "nuance": "手際 = how deftly you handle a task (手際がいい). 手腕 = proven ability in a role (経営手腕・手腕を発揮する). 手配 = make arrangements (tickets, rooms). 手分け = split the work among people.",
+  "compareWith": [],
+  "comparisonNotes": "Quick hands → 手際, leadership skill → 手腕, booking → 手配, splitting up → 手分け.",
+  "examples": [
+   {
+    "ja": "チケットの手配はもう済んだ。",
+    "en": "The tickets are already arranged."
+   }
+  ],
+  "questions": [
+   {
+    "id": "v-n1-tegiwa-1",
+    "sentence": "彼女は料理の（　　）がよく、30分で5品も作った。",
+    "hint": "deftness (handling a task)",
+    "answer": "手際",
+    "reading": "てぎわ",
+    "explanation": "Handling a task quickly and well → 手際がいい.",
+    "translation": "She's so deft in the kitchen that she made five dishes in thirty minutes.",
+    "distractors": [
+     "手腕",
+     "手配",
+     "手分け"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "段取り",
+      "note": "段取りがいい = well organised. Also natural."
+     }
+    ]
+   },
+   {
+    "id": "v-n1-tegiwa-2",
+    "sentence": "新社長は、経営（　　）を高く評価されている。",
+    "hint": "ability (in a role)",
+    "answer": "手腕",
+    "reading": "しゅわん",
+    "explanation": "Proven ability as a manager → 経営手腕.",
+    "translation": "The new president is highly regarded for her management ability.",
+    "distractors": [
+     "手際",
+     "手配",
+     "手分け"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "v-n1-tegiwa-3",
+    "sentence": "会議室とお弁当の（　　）は、私がしておきます。",
+    "hint": "arrangements",
+    "answer": "手配",
+    "reading": "てはい",
+    "explanation": "Booking a room and ordering lunches → 手配.",
+    "translation": "I'll arrange the meeting room and the lunches.",
+    "distractors": [
+     "手際",
+     "手腕",
+     "手分け"
+    ],
+    "difficulty": 1,
+    "accept": [
+     {
+      "answer": "準備",
+      "note": "Also natural."
+     },
+     {
+      "answer": "用意",
+      "note": "Also natural."
+     }
+    ]
+   },
+   {
+    "id": "v-n1-tegiwa-4",
+    "sentence": "時間がないので、みんなで（　　）して探そう。",
+    "hint": "split up (the work)",
+    "answer": "手分け",
+    "reading": "てわけ",
+    "explanation": "Split the work among people → 手分けする.",
+    "translation": "We don't have much time, so let's split up and search.",
+    "distractors": [
+     "手際",
+     "手腕",
+     "手配"
+    ],
+    "difficulty": 1
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "v-n1-tazusawaru",
+  "category": "confusable",
+  "level": "N1",
+  "title": "携わる / 臨む / 挑む",
+  "meaning": "be involved in (work) / face (an occasion) / challenge",
+  "nuance": "携わる = work in a field or on a project (〜に携わる). 臨む = face an important occasion you prepared for (試験・会議に臨む). 挑む = take on a challenge or opponent (記録・強敵に挑む).",
+  "compareWith": [],
+  "comparisonNotes": "Your job → 携わる, the big day → 臨む, a challenge → 挑む.",
+  "examples": [
+   {
+    "ja": "彼は30年間教育に携わってきた。",
+    "en": "He has worked in education for thirty years."
+   }
+  ],
+  "questions": [
+   {
+    "id": "v-n1-tazusawaru-1",
+    "sentence": "父は30年間、橋の設計に（　　）きた。",
+    "hint": "has worked on",
+    "answer": "携わって",
+    "reading": "たずさわって",
+    "explanation": "Long involvement in a kind of work → 携わる.",
+    "translation": "My father has worked on bridge design for thirty years.",
+    "distractors": [
+     "臨んで",
+     "陥って",
+     "及んで"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "関わって",
+      "note": "Also natural, more general."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "臨んで",
+      "why": "臨む is for facing one occasion (試験に臨む), not years of work."
+     }
+    ]
+   },
+   {
+    "id": "v-n1-tazusawaru-2",
+    "sentence": "万全の準備をして、面接に（　　）。",
+    "hint": "faced (the occasion)",
+    "answer": "臨んだ",
+    "reading": "のぞんだ",
+    "explanation": "Facing an important occasion you prepared for → 臨む.",
+    "translation": "I went into the interview fully prepared.",
+    "distractors": [
+     "携わった",
+     "陥った",
+     "及んだ"
+    ],
+    "difficulty": 2,
+    "nuance": [
+     {
+      "answer": "挑んだ",
+      "note": "Possible if you mean taking on the interview as a challenge; 臨む is the standard verb."
+     }
+    ],
+    "wrong": [
+     {
+      "answer": "携わった",
+      "why": "携わる = work in a field, not attend one event."
+     }
+    ]
+   },
+   {
+    "id": "v-n1-tazusawaru-3",
+    "sentence": "彼は世界記録に（　　）が、あと一歩及ばなかった。",
+    "hint": "challenged",
+    "answer": "挑んだ",
+    "reading": "いどんだ",
+    "explanation": "Take on a record → 挑む.",
+    "translation": "He went for the world record but fell just short.",
+    "distractors": [
+     "携わった",
+     "臨んだ",
+     "陥った"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "挑戦した",
+      "note": "Same meaning."
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "v-n1-enkatsu",
+  "category": "confusable",
+  "level": "N1",
+  "title": "円滑 / 円満 / 綿密 / 精密",
+  "meaning": "smooth (running) / amicable / meticulous (planning) / precise (machines)",
+  "nuance": "円滑 = runs smoothly without friction (業務・交渉が円滑に進む). 円満 = harmonious, settled peacefully (円満な家庭・円満に解決). 綿密 = carefully detailed (計画・調査). 精密 = precise (機械・検査).",
+  "compareWith": [],
+  "comparisonNotes": "Process → 円滑, relationship → 円満, plan → 綿密, machine or test → 精密.",
+  "examples": [
+   {
+    "ja": "精密検査を受けることになった。",
+    "en": "I'm going to have a detailed medical examination."
+   }
+  ],
+  "questions": [
+   {
+    "id": "v-n1-enkatsu-1",
+    "sentence": "話し合いの結果、問題は（　　）に解決した。",
+    "hint": "amicably",
+    "answer": "円満",
+    "reading": "えんまん",
+    "explanation": "A dispute settled with everyone on good terms → 円満に解決.",
+    "translation": "After talking it over, the problem was settled amicably.",
+    "distractors": [
+     "綿密",
+     "精密",
+     "厳密"
+    ],
+    "difficulty": 2,
+    "nuance": [
+     {
+      "answer": "円滑",
+      "note": "円滑 = without friction (of a process). It's used, but for a dispute ending on good terms 円満 is the word."
+     }
+    ]
+   },
+   {
+    "id": "v-n1-enkatsu-2",
+    "sentence": "新しいシステムの導入で、業務が（　　）に進むようになった。",
+    "hint": "smoothly",
+    "answer": "円滑",
+    "reading": "えんかつ",
+    "explanation": "A process running without friction → 円滑に進む.",
+    "translation": "Since the new system came in, work runs smoothly.",
+    "distractors": [
+     "円満",
+     "綿密",
+     "精密"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "スムーズ",
+      "note": "Same meaning."
+     }
+    ]
+   },
+   {
+    "id": "v-n1-enkatsu-3",
+    "sentence": "事前に（　　）な計画を立てておいたので、旅行はトラブルなく終わった。",
+    "hint": "meticulous",
+    "answer": "綿密",
+    "reading": "めんみつ",
+    "explanation": "A carefully detailed plan → 綿密な計画.",
+    "translation": "We'd made a meticulous plan beforehand, so the trip went without a hitch.",
+    "distractors": [
+     "円満",
+     "円滑",
+     "精密"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "緻密",
+      "note": "緻密な計画 is also used."
+     }
+    ]
+   },
+   {
+    "id": "v-n1-enkatsu-4",
+    "sentence": "この時計は、小さな（　　）部品を数百個組み合わせて作られている。",
+    "hint": "precision (parts)",
+    "answer": "精密",
+    "reading": "せいみつ",
+    "explanation": "Precise machine parts → 精密部品.",
+    "translation": "This watch is made from hundreds of tiny precision parts.",
+    "distractors": [
+     "円満",
+     "円滑",
+     "綿密"
+    ],
+    "difficulty": 2
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "v-n1-dashin",
+  "category": "confusable",
+  "level": "N1",
+  "title": "打診 / 打開 / 打破 / 打算",
+  "meaning": "sounding out / breakthrough (of a deadlock) / breaking down (old ways) / self-interested calculation",
+  "nuance": "打診 = sound someone out informally. 打開 = find a way out of a deadlock (打開策). 打破 = smash something that holds you back (現状打破・慣習を打破する). 打算 = calculating what's in it for you (打算的).",
+  "compareWith": [],
+  "comparisonNotes": "Ask quietly → 打診, way out → 打開, break down → 打破, self-interest → 打算.",
+  "examples": [
+   {
+    "ja": "現状を打破するには、思い切った改革が必要だ。",
+    "en": "Breaking out of the status quo needs bold reform."
+   }
+  ],
+  "questions": [
+   {
+    "id": "v-n1-dashin-1",
+    "sentence": "先方に、来月の訪問が可能かどうか（　　）してみた。",
+    "hint": "sound out",
+    "answer": "打診",
+    "reading": "だしん",
+    "explanation": "Ask informally whether something is possible → 打診.",
+    "translation": "I sounded the other side out about whether a visit next month would be possible.",
+    "distractors": [
+     "打開",
+     "打破",
+     "打算"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "v-n1-dashin-2",
+    "sentence": "両国の代表が、行き詰まった状況の（　　）策を話し合った。",
+    "hint": "(way out of a) deadlock",
+    "answer": "打開",
+    "reading": "だかい",
+    "explanation": "A way out of a deadlock → 打開策.",
+    "translation": "Representatives of both countries discussed ways to break the deadlock.",
+    "distractors": [
+     "打診",
+     "打破",
+     "打算"
+    ],
+    "difficulty": 2
+   },
+   {
+    "id": "v-n1-dashin-3",
+    "sentence": "古い慣習を（　　）しなければ、この会社は変わらない。",
+    "hint": "break down (old ways)",
+    "answer": "打破",
+    "reading": "だは",
+    "explanation": "Smash something that holds you back → 打破.",
+    "translation": "Unless we break with old customs, this company won't change.",
+    "distractors": [
+     "打診",
+     "打開",
+     "打算"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "打開",
+      "why": "打開 is for getting out of a stuck situation (局面・状況を打開する), not for customs."
+     }
+    ]
+   },
+   {
+    "id": "v-n1-dashin-4",
+    "sentence": "彼の親切は、（　　）的なものにすぎなかった。",
+    "hint": "calculating (self-interest)",
+    "answer": "打算",
+    "reading": "ださん",
+    "explanation": "Kindness with an ulterior motive → 打算的.",
+    "translation": "His kindness was nothing more than self-interested calculation.",
+    "distractors": [
+     "打診",
+     "打開",
+     "打破"
+    ],
+    "difficulty": 2
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ },
+ {
+  "id": "v-n1-tekkiri",
+  "category": "confusable",
+  "level": "N1",
+  "title": "てっきり / いかにも / あえて / さすが",
+  "meaning": "(wrongly) assumed / truly, just like / deliberately / as expected of",
+  "nuance": "てっきり〜と思った = I was sure (but I was wrong). いかにも〜らしい = typically, exactly like. あえて = deliberately, despite reasons not to. さすが（に） = as you'd expect from someone so good.",
+  "compareWith": [],
+  "comparisonNotes": "Wrong assumption → てっきり, typical → いかにも, on purpose → あえて, living up to reputation → さすが.",
+  "examples": [
+   {
+    "ja": "さすがプロだ。仕上がりが違う。",
+    "en": "That's a pro for you. The finish is something else."
+   }
+  ],
+  "questions": [
+   {
+    "id": "v-n1-tekkiri-1",
+    "sentence": "彼女は（　　）来ないものと思っていたので、姿を見て驚いた。",
+    "hint": "(wrongly) assumed",
+    "answer": "てっきり",
+    "explanation": "A firm assumption that turned out wrong → てっきり.",
+    "translation": "I was sure she wasn't coming, so I was surprised to see her.",
+    "distractors": [
+     "いかにも",
+     "あえて",
+     "さすが"
+    ],
+    "difficulty": 2,
+    "wrong": [
+     {
+      "answer": "いかにも",
+      "why": "いかにも = typically, exactly like (いかにも〜らしい)."
+     }
+    ]
+   },
+   {
+    "id": "v-n1-tekkiri-2",
+    "sentence": "彼は（　　）学者らしい、慎重な話し方をする。",
+    "hint": "truly / just like",
+    "answer": "いかにも",
+    "explanation": "いかにも〜らしい = just what you'd expect of.",
+    "translation": "He talks carefully, just like a scholar.",
+    "distractors": [
+     "てっきり",
+     "あえて",
+     "まさか"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "如何にも",
+      "note": "Kanji spelling."
+     }
+    ]
+   },
+   {
+    "id": "v-n1-tekkiri-3",
+    "sentence": "反対されるのは承知の上で、（　　）その道を選んだ。",
+    "hint": "deliberately",
+    "answer": "あえて",
+    "explanation": "Doing something despite reasons not to → あえて.",
+    "translation": "I knew people would object, but I chose that path anyway.",
+    "distractors": [
+     "てっきり",
+     "いかにも",
+     "さすが"
+    ],
+    "difficulty": 2,
+    "accept": [
+     {
+      "answer": "敢えて",
+      "note": "Kanji spelling."
+     }
+    ]
+   },
+   {
+    "id": "v-n1-tekkiri-4",
+    "sentence": "一流ホテルだけあって、サービスも（　　）だ。",
+    "hint": "as expected (of top quality)",
+    "answer": "さすが",
+    "explanation": "Living up to a reputation → さすが.",
+    "translation": "As you'd expect of a top hotel, the service is excellent.",
+    "distractors": [
+     "てっきり",
+     "いかにも",
+     "あえて"
+    ],
+    "difficulty": 1
+   }
+  ],
+  "tags": [
+   "n1-syllabus"
+  ]
+ }
+]

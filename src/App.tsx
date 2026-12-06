@@ -7,6 +7,7 @@ import { Browse, ItemDetail } from './ui/Browse'
 import { Add } from './ui/Add'
 import { Settings } from './ui/Settings'
 import { AnkiImport } from './ui/AnkiImport'
+import { Flashcards } from './ui/Flashcards'
 
 function useHash() {
   const [h, setH] = useState(location.hash.slice(2) || 'review')
@@ -24,6 +25,7 @@ function useHash() {
 const TABS = [
   { path: 'review', label: 'Review', icon: '⟳' },
   { path: 'test', label: 'Test', icon: '✎' },
+  { path: 'anki', label: 'Anki', icon: '❐' },
   { path: 'stats', label: 'Stats', icon: '▤' },
   { path: 'browse', label: 'Browse', icon: '☰' },
   { path: 'add', label: 'Add', icon: '＋' },
@@ -56,7 +58,7 @@ export function App() {
       page = <Settings />
       break
     case 'anki':
-      page = <AnkiImport />
+      page = arg === 'import' ? <AnkiImport /> : <Flashcards />
       break
     default:
       page = <Review />

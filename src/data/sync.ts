@@ -40,7 +40,7 @@ export function mergeDB(a: DB, b: DB): DB {
   const personal = [...items.values()].filter((it) => !(tombstones[it.id] && tombstones[it.id] >= (it.updatedAt ?? 0)))
   const kept = new Set(personal.map((p) => p.id))
   const deletedQs = new Set<string>()
-  for (const it of [...a.personal, ...b.personal]) if (!kept.has(it.id)) for (const q of it.questions) deletedQs.add(q.id)
+  for (const it of [...a.personal, ...b.personal]) if (!kept.has(it.id)) for (const id of [it.id, ...it.questions.map((q) => q.id)]) deletedQs.add(id)
 
   const cards: Record<string, CardState> = {}
   for (const id of new Set([...Object.keys(a.cards), ...Object.keys(b.cards)])) {

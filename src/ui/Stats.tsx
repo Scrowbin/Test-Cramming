@@ -1,4 +1,4 @@
-import { catalog, db, useApp } from '../state'
+import { catalog, db, studyLogs, useApp } from '../state'
 import { categoryStats, confusionPairs, lastDays, mostMissedItems } from '../stats/weakness'
 import { examEnd } from '../srs/scheduler'
 import { CATEGORY_LABEL } from '../types'
@@ -8,15 +8,17 @@ const pct = (x: number | null) => (x === null ? '—' : `${Math.round(x * 100)}%
 
 export function Stats() {
   useApp()
-  const cats = categoryStats(db.logs)
-  const recent = categoryStats(db.logs, Date.now() - 3 * 86_400_000)
-  const missed = mostMissedItems(db.logs)
-  const conf = confusionPairs(db.logs)
-  const days = lastDays(db.logs)
+  const cats = categoryStats(studyLogs())
+  const recent = categoryStats(studyLogs(), Date.now() - 3 * 86_400_000)
+  const missed = mostMissedItems(studyLogs())
+  const conf = confusionPairs(studyLogs())
+  const days = lastDays(studyLogs())
   const maxDay = Math.max(1, ...days.map((d) => d.attempts))
-  const seen = Object.keys(db.cards).length
+  // question schedules only (Anki flashcards are counted in their own tab)
+  const qCards = Object.entries(db.cards).filter(([id]) => catalog.qById.has(id)).map(([, c]) => c)
+  const seen = qCards.length
   const now = Date.now()
-  const due = Object.values(db.cards).filter((c) => new Date(c.dueAt).getTime() <= now).length
+  const due = qCards.filter((c) => new Date(c.dueAt).getTime() <= now).length
   const end = examEnd(db.settings)
   const daysLeft = end ? Math.ceil((end.getTime() - now) / 86_400_000) - 1 : null
 
@@ -38,7 +40,7 @@ export function Stats() {
           <small>due now</small>
         </div>
         <div>
-          <b>{db.logs.length}</b>
+          <b>{studyLogs().length}</b>
           <small>answers logged</small>
         </div>
       </div>

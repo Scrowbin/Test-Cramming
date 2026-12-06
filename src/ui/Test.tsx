@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'preact/hooks'
-import { catalog, db, markTestAnswerCorrect, recordTest, useApp, type TestAnswer } from '../state'
+import { catalog, db, studyLogs, markTestAnswerCorrect, recordTest, useApp, type TestAnswer } from '../state'
 import type { CardState } from '../data/store'
 import { grade, isCorrect } from '../grading/grade'
 import { categoryStats, weaknessScores } from '../stats/weakness'
@@ -30,8 +30,8 @@ function buildTest(cfg: TestConfig): Entry[] {
       (q.difficulty ?? 2) <= cfg.maxDifficulty,
   )
   if (cfg.source === 'weak') {
-    const scores = weaknessScores(db.logs, db.cards)
-    const weakCats = categoryStats(db.logs)
+    const scores = weaknessScores(studyLogs(), db.cards)
+    const weakCats = categoryStats(studyLogs())
       .filter((c) => c.accuracy !== null)
       .sort((a, b) => (a.accuracy ?? 1) - (b.accuracy ?? 1))
       .map((c) => c.category)
@@ -100,7 +100,7 @@ export function Test() {
     const correct = res.filter((r) => r.correct).length
     const s = await recordTest(res, { id: String(now), ts: now, total: res.length, correct, config: runCfg })
     // log entries got their own timestamps; look them up so self-judging can find them
-    const tsByQ = new Map(db.logs.filter((l) => l.source === 'test' && l.ts >= now).map((l) => [l.qid, l.ts]))
+    const tsByQ = new Map(studyLogs().filter((l) => l.source === 'test' && l.ts >= now).map((l) => [l.qid, l.ts]))
     setResults(res.map((r) => ({ ...r, ts: tsByQ.get(r.q.id) ?? now })))
     setSnap(s)
     setFixed(new Set())

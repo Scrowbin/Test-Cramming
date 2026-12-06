@@ -1,13 +1,16 @@
-import type { Item, Level, Question } from '../types'
+import type { Item, Level } from '../types'
 import type { AnkiCard, AnkiCollection, AnkiNote, AnkiReview } from './apkg'
 
-/** Pure conversion of Anki notes into this app's items/questions. No I/O, no globals. */
+/**
+ * Pure conversion of Anki notes into this app's items. No I/O, no globals.
+ * Imported notes are flashcards (front: the word; back: reading, meaning, example), studied in the
+ * Anki tab and scheduled by FSRS under the note id. They make no test questions.
+ */
 
 const GAP = '（　　）'
 const KANJI = /[㐀-鿿々〆ヶ]/
 const HIRA_TAIL = /[ぁ-ゖ]+$/
 
-export const NO_EXAM_TAG = 'no-exam'
 export const ANKI_TAG = 'anki'
 
 /** Which note field holds what (-1 = none). */
@@ -26,14 +29,7 @@ export interface ImportOptions {
   /** notetype id → field map */
   maps: Record<string, FieldMap>
   level: Level
-  /** fill-the-gap question from the note's example sentence */
-  sentenceQ: boolean
-  /** kanji → kana reading question (strict) */
-  readingQ: boolean
-  /** English meaning → word, only for notes without a usable sentence */
-  meaningQ: boolean
   skipSuspended: boolean
-  inExam: boolean
 }
 
 export interface Review {
@@ -42,7 +38,7 @@ export interface Review {
 }
 export interface Converted {
   items: Item[]
-  /** item id → Anki review history (oldest first), to be replayed through FSRS */
+  /** item id → Anki review history (oldest first), replayed through FSRS into the flashcard */
   history: Record<string, Review[]>
   skipped: number
 }
@@ -228,62 +224,25 @@ export function convertNote(n: AnkiNote, map: FieldMap, opts: ImportOptions, dec
   if (!reading && isKana(word)) reading = word
   if (reading && !isKana(reading)) reading = '' // not a usable reading
   const meaningHtml = field(n, map.meaning)
-  const short = shortMeaning(meaningHtml)
-  const long = shortMeaning(meaningHtml, 4, 4)
+  const meaning = shortMeaning(meaningHtml, 4, 4) || shortMeaning(meaningHtml)
   const sentenceHtml = field(n, map.sentence)
   const sentence = plain(sentenceHtml)
   const translation = plain(field(n, map.sentenceMeaning)) || undefined
-  const id = `anki-${n.id}`
-  const gloss = `${word}${reading && reading !== word ? `（${reading}）` : ''}${short ? `: ${short}` : ''}`
-
-  const questions: Question[] = []
-  const gap = opts.sentenceQ ? makeGap(sentenceHtml, word, reading || undefined) : null
-  if (gap) {
-    questions.push({
-      id: `${id}-s`,
-      sentence: gap.sentence,
-      hint: short || undefined,
-      answer: gap.answer,
-      reading: gap.reading,
-      accept: gap.answer !== word ? [{ answer: word, reading: reading || undefined, note: 'Dictionary form of the word' }] : undefined,
-      explanation: gloss,
-      translation,
-    })
-  }
-  if (opts.readingQ && KANJI.test(word) && reading && reading !== word) {
-    questions.push({
-      id: `${id}-r`,
-      sentence: `「${word}」の読み方：${GAP}`,
-      hint: 'Reading in kana',
-      answer: reading,
-      explanation: gloss,
-      strict: true,
-    })
-  }
-  if (opts.meaningQ && !gap && short) {
-    questions.push({
-      id: `${id}-m`,
-      sentence: `${short}：${GAP}`,
-      answer: word,
-      reading: reading && reading !== word ? reading : undefined,
-      explanation: gloss,
-    })
-  }
-
+  // the word inside the example, for highlighting on the card
+  const gap = makeGap(sentenceHtml, word, reading || undefined)
   const tags = [ANKI_TAG, deckTag(deckName), ...n.tags.filter((t) => t !== ANKI_TAG && !t.startsWith('deck:'))]
-  if (!opts.inExam) tags.push(NO_EXAM_TAG)
   return {
-    id,
+    id: `anki-${n.id}`,
     category: 'vocab',
     level: opts.level,
     title: word,
     reading: reading && reading !== word ? reading : undefined,
-    meaning: long || short || '(no meaning in the Anki note)',
-    examples: sentence ? [{ ja: sentence, en: translation }] : undefined,
+    meaning: meaning || '(no meaning in the Anki note)',
+    examples: sentence ? [{ ja: gap ? gap.sentence.replace(GAP, `【${gap.answer}】`) : sentence, en: translation }] : undefined,
     notes: `Imported from Anki deck “${deckName}”.`,
     tags,
     personal: true,
-    questions,
+    questions: [],
   }
 }
 
@@ -316,7 +275,7 @@ export function convertCollection(col: AnkiCollection, opts: ImportOptions): Con
       continue
     }
     const item = convertNote(n, map, opts, deckName.get(card.did) ?? 'Anki')
-    if (!item || !item.questions.length) {
+    if (!item) {
       skipped++
       continue
     }

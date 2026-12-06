@@ -62,6 +62,8 @@ export function Settings() {
         </div>
         <label>New cards per day</label>
         <input type="number" min={0} max={500} value={s.newPerDay} onChange={(e) => saveSettings({ ...s, newPerDay: Number((e.target as HTMLInputElement).value) || 0 })} />
+        <label>New Anki flashcards per day</label>
+        <input type="number" min={0} max={500} value={s.ankiNewPerDay} onChange={(e) => saveSettings({ ...s, ankiNewPerDay: Number((e.target as HTMLInputElement).value) || 0 })} />
         <label>Target retention ({Math.round(s.desiredRetention * 100)}%)</label>
         <input
           type="range"
@@ -78,7 +80,7 @@ export function Settings() {
       <div class="card">
         <h3>Anki</h3>
         <p class="muted">Bring in an Anki deck (.apkg). It's read on this device and can be removed again.</p>
-        <a class="button secondary" href="#/anki">
+        <a class="button secondary" href="#/anki/import">
           Import from Anki
         </a>
       </div>

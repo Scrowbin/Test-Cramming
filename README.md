@@ -25,27 +25,26 @@ Each `content/*.json` file is an array of items. **New files are picked up autom
 `npm run validate-content` checks ids, gap markers and cross-references, and runs on every build.
 See `src/types.ts` for the schema, and `content/SOURCES.md` for where content came from.
 
-## Importing Anki decks
+## Anki decks (the Anki tab)
 
-**Settings → Import from Anki** reads an `.apkg` export in the browser. It uses SQLite compiled
-to WebAssembly (`sql.js`) and handles both the old and the new (`collection.anki21b`, zstd) formats.
-Nothing is uploaded. The parsing is pure code in `src/anki/`:
+**Anki → Import from Anki** (also linked from Settings) reads an `.apkg` export in the browser. It uses
+SQLite compiled to WebAssembly (`sql.js`) and handles both the old and the new
+(`collection.anki21b`, zstd) formats. Nothing is uploaded. The parsing is pure code in `src/anki/`:
 
 - `apkg.ts` turns the file's bytes into notes, cards and the review log.
-- `convert.ts` turns those notes into app items.
+- `convert.ts` turns each note into a flashcard: the word on the front; the reading, meaning and
+  example sentence (word highlighted) on the back.
 
-Each note gets up to three questions:
+Imported decks stay **flashcards**: they are studied only in the Anki tab (show answer, then
+Again / Hard / Good / Easy). They don't appear in Review, Test, the Exam, Browse or the weakness stats.
 
-- **Fill the gap** in the example sentence. Inflected words work: 出払う → （　　）っている.
-- **Kanji reading**, in exact kana.
-- **Meaning → word**, only when the note has no usable sentence.
+Scheduling uses the app's FSRS (`ts-fsrs`), with Anki-style learning steps (1 min, 10 min). FSRS is
+the algorithm current Anki versions offer in place of the older SM-2, and it predicts forgetting
+better. Your Anki review history is replayed through it, so cards you already know aren't new
+here. New flashcards per day is a separate setting (default 20).
 
-Fields are mapped by name, and you can change the mapping before importing. Your Anki review history
-is replayed through FSRS, so cards you already know aren't new here.
-
-Imported cards are stored only on this device as your own entries, never in this public repo. You can
-delete a whole deck again later. Imported decks are left out of the full-bank Exam unless you tick
-“In the Exam”.
+Fields are mapped by name, and you can change the mapping before importing. Imported cards are
+stored as your own entries, never in this public repo. You can delete a whole deck again later.
 
 ## Sync between phone and laptop
 

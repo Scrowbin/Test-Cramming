@@ -5,7 +5,6 @@ import type { SqlJsStatic } from 'sql.js'
 import { zipSync } from 'fflate'
 import { readCollection, unpackApkg } from '../src/anki/apkg'
 import {
-  NO_EXAM_TAG,
   convertCollection,
   deckTag,
   guessFieldMap,
@@ -16,7 +15,6 @@ import {
   shortMeaning,
 } from '../src/anki/convert'
 import type { ImportOptions } from '../src/anki/convert'
-import { grade } from '../src/grading/grade'
 import * as S from '../src/state'
 
 let SQL: SqlJsStatic
@@ -87,11 +85,7 @@ const opts = (over: Partial<ImportOptions> = {}): ImportOptions => ({
   decks: ['5'],
   maps: { '7': guessFieldMap(FIELDS) },
   level: 'N1',
-  sentenceQ: true,
-  readingQ: true,
-  meaningQ: true,
   skipSuspended: true,
-  inExam: false,
   ...over,
 })
 
@@ -170,33 +164,24 @@ describe('text helpers', () => {
 describe('converting notes', () => {
   const col = () => readCollection(SQL, schema11())
 
-  it('makes gap, reading and meaning questions that grade correctly', () => {
+  it('makes one flashcard per note, with no test questions', () => {
     const r = convertCollection(col(), opts())
     expect(r.items.map((i) => i.title)).toEqual(['出払う', '顛末', '互角']) // 哨戒 is suspended
     expect(r.skipped).toBe(1)
     const [dep, ten, gok] = r.items
     expect(dep.category).toBe('vocab')
     expect(dep.level).toBe('N1')
-    expect(dep.tags).toEqual(['anki', deckTag('N1::Tango'), 'n1', 'verb', NO_EXAM_TAG])
-    expect(dep.questions.map((q) => q.id)).toEqual(['anki-101-s', 'anki-101-r'])
-    const [gap, rd] = dep.questions
-    expect(grade(gap, '出払って').kind).toBe('correct')
-    expect(grade(gap, '出払う').kind).toBe('alternative')
-    expect(grade(rd, 'ではらう').kind).toBe('correct')
-    expect(grade(rd, '出払う').kind).not.toBe('correct') // reading questions are strict kana
-    expect(ten.questions[0].sentence).toBe('事件の（　　）を話す。')
-    // no sentence: meaning → word instead
-    expect(gok.questions.map((q) => q.id)).toEqual(['anki-103-r', 'anki-103-m'])
-    expect(gok.questions[1].sentence).toBe('evenly matched：（　　）')
-    expect(grade(gok.questions[1], 'ごかく').kind).toBe('correct')
-    for (const it of r.items) for (const q of it.questions) expect(q.sentence.split('（　　）')).toHaveLength(2)
+    expect(dep.tags).toEqual(['anki', deckTag('N1::Tango'), 'n1', 'verb'])
+    expect(dep.reading).toBe('ではらう')
+    for (const it of r.items) expect(it.questions).toEqual([])
+    expect(ten.examples?.[0].ja).toBe('事件の【顛末】を話す。') // the word is marked for the card
+    expect(gok.examples).toBeUndefined()
+    expect(gok.meaning).toBe('evenly matched')
   })
 
-  it('respects deck choice and question options', () => {
+  it('respects deck choice and suspended cards', () => {
     expect(convertCollection(col(), opts({ decks: ['1'] })).items).toHaveLength(0)
-    const r = convertCollection(col(), opts({ readingQ: false, meaningQ: false, skipSuspended: false, inExam: true }))
-    expect(r.items.map((i) => i.title)).toEqual(['出払う', '顛末']) // 互角/哨戒 have nothing left to ask
-    expect(r.items[0].tags).not.toContain(NO_EXAM_TAG)
+    expect(convertCollection(col(), opts({ skipSuspended: false })).items).toHaveLength(4)
   })
 
   it('keeps the review history of reviewed notes', () => {
@@ -207,27 +192,31 @@ describe('converting notes', () => {
 })
 
 describe('importing into the app', () => {
-  it('stores items, replays history, keeps them out of the exam, and can delete the deck', async () => {
+  it('stores flashcards, replays history, keeps them out of review/tests, and can delete the deck', async () => {
     await S.resetAll()
     const r = convertCollection(readCollection(SQL, schema11()), opts())
     const scheduled = await S.importAnki(r.items, r.history)
-    expect(scheduled).toBe(2) // both questions of 出払う
-    const card = S.db.cards['anki-101-s']
+    expect(scheduled).toBe(1)
+    const card = S.db.cards['anki-101']
     expect(card.reps).toBe(3)
     expect(new Date(card.dueAt).getTime()).toBeGreaterThan(Date.UTC(2026, 9, 4))
-    expect(S.catalog.qById.has('anki-102-s')).toBe(true)
+    expect(S.catalog.questions.some(({ item }) => item.id.startsWith('anki-'))).toBe(false)
     expect(S.examPool().some(({ item }) => item.id.startsWith('anki-'))).toBe(false)
 
-    await S.setTaggedInExam(deckTag('N1::Tango'), true)
-    expect(S.examPool().some(({ item }) => item.id === 'anki-101')).toBe(true)
+    // rating a flashcard schedules it and logs it apart from the study stats
+    await S.recordFlash(S.catalog.itemById.get('anki-102')!, 3)
+    expect(S.db.cards['anki-102'].reps).toBe(1)
+    expect(S.db.logs.at(-1)?.source).toBe('flash')
+    expect(S.studyLogs()).toHaveLength(0)
 
     // re-importing replaces items and leaves existing progress alone
     await S.importAnki(r.items, r.history)
     expect(S.db.personal.filter((p) => p.id === 'anki-101')).toHaveLength(1)
-    expect(S.db.cards['anki-101-s'].reps).toBe(3)
+    expect(S.db.cards['anki-101'].reps).toBe(3)
 
     await S.removeTagged(deckTag('N1::Tango'))
     expect(S.db.personal).toHaveLength(0)
-    expect(S.db.cards['anki-101-s']).toBeUndefined()
+    expect(S.db.cards['anki-101']).toBeUndefined()
+    expect(S.db.cards['anki-102']).toBeUndefined()
   })
 })

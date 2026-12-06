@@ -1,10 +1,11 @@
 import { useMemo, useState } from 'preact/hooks'
-import { db, importAnki, removeTagged, setTaggedInExam, useApp } from '../state'
+import { db, importAnki, removeTagged, useApp } from '../state'
 import type { AnkiCollection } from '../anki/apkg'
 import type { FieldMap, ImportOptions } from '../anki/convert'
-import { ANKI_TAG, FIELD_ROLES, NO_EXAM_TAG, convertCollection, deckCounts, guessFieldMap } from '../anki/convert'
+import { FIELD_ROLES, convertCollection, deckCounts, guessFieldMap } from '../anki/convert'
 import type { Level } from '../types'
-import { Sentence } from './common'
+import { Ja } from './common'
+import { ankiDecks } from './Flashcards'
 
 const ROLE_LABEL: Record<keyof FieldMap, string> = {
   word: 'Word',
@@ -41,11 +42,7 @@ export function AnkiImport() {
         decks: c.decks.filter((d) => counts.get(d.id)).map((d) => d.id),
         maps: Object.fromEntries(c.notetypes.filter((t) => usedTypes.has(t.id)).map((t) => [t.id, guessFieldMap(t.fields)])),
         level: 'N1',
-        sentenceQ: true,
-        readingQ: true,
-        meaningQ: true,
         skipSuspended: true,
-        inExam: false,
       })
     } catch (err) {
       setMsg(`Couldn't read that file: ${(err as Error).message}`)
@@ -57,7 +54,6 @@ export function AnkiImport() {
 
   const counts = useMemo(() => (col ? deckCounts(col) : new Map<string, number>()), [col])
   const result = useMemo(() => (col && opts ? convertCollection(col, opts) : null), [col, opts])
-  const nQuestions = result?.items.reduce((s, i) => s + i.questions.length, 0) ?? 0
 
   async function go() {
     if (!result) return
@@ -65,9 +61,9 @@ export function AnkiImport() {
     try {
       const scheduled = await importAnki(result.items, history ? result.history : {})
       setMsg(
-        `Imported ${result.items.length} words (${nQuestions} questions).` +
-          (scheduled ? ` ${scheduled} questions kept their Anki progress.` : '') +
-          (result.skipped ? ` Skipped ${result.skipped} notes (suspended, or nothing to ask).` : ''),
+        `Imported ${result.items.length} flashcards.` +
+          (scheduled ? ` ${scheduled} kept their Anki progress.` : '') +
+          (result.skipped ? ` Skipped ${result.skipped} notes (suspended, or no word).` : ''),
       )
       setCol(null)
       setOpts(null)
@@ -81,8 +77,8 @@ export function AnkiImport() {
       <h2>Import from Anki</h2>
       <p class="muted">
         In Anki: <b>File → Export</b>, choose “Anki Deck Package (.apkg)” and tick <b>Include scheduling information</b>.
-        Then pick the file here. It's read on this device; nothing is uploaded, and the cards are saved only in this
-        browser (they're included in your backup file).
+        Then pick the file here. It's read on this device; nothing is uploaded. The notes become flashcards in the{' '}
+        <a href="#/anki">Anki tab</a>, scheduled like the rest of the app, and travel with sync and backups.
       </p>
 
       {!col && (
@@ -144,19 +140,7 @@ export function AnkiImport() {
             ))}
 
           <div class="card form">
-            <h3>Questions to make</h3>
-            <label class="check">
-              <input type="checkbox" checked={opts.sentenceQ} onChange={(e) => setOpts({ ...opts, sentenceQ: (e.target as HTMLInputElement).checked })} />
-              Fill the gap in the example sentence
-            </label>
-            <label class="check">
-              <input type="checkbox" checked={opts.readingQ} onChange={(e) => setOpts({ ...opts, readingQ: (e.target as HTMLInputElement).checked })} />
-              Kanji reading (exact kana, like N1 問題1)
-            </label>
-            <label class="check">
-              <input type="checkbox" checked={opts.meaningQ} onChange={(e) => setOpts({ ...opts, meaningQ: (e.target as HTMLInputElement).checked })} />
-              Meaning → word, when the note has no usable sentence
-            </label>
+            <h3>Options</h3>
             <label>Level</label>
             <div class="seg">
               {(['N1', 'N2', 'N3'] as Level[]).map((l) => (
@@ -173,26 +157,21 @@ export function AnkiImport() {
               <input type="checkbox" checked={opts.skipSuspended} onChange={(e) => setOpts({ ...opts, skipSuspended: (e.target as HTMLInputElement).checked })} />
               Skip suspended cards
             </label>
-            <label class="check">
-              <input type="checkbox" checked={opts.inExam} onChange={(e) => setOpts({ ...opts, inExam: (e.target as HTMLInputElement).checked })} />
-              Include in the full-bank Exam
-            </label>
           </div>
 
           {result && (
             <div class="card">
               <h3>Preview</h3>
               <p class="muted">
-                {result.items.length} words → {nQuestions} questions
+                {result.items.length} flashcards
                 {result.skipped ? `, ${result.skipped} notes skipped` : ''}, {Object.keys(result.history).length} with Anki history.
               </p>
               {result.items.slice(0, 3).map((it) => (
                 <div class="removed-row">
                   <div>
-                    <b lang="ja">{it.title}</b> <span class="muted">{it.meaning.slice(0, 60)}</span>
-                    {it.questions.map((q) => (
-                      <Sentence text={q.sentence} fill={q.answer} />
-                    ))}
+                    <b lang="ja">{it.title}</b> {it.reading && <span lang="ja">（{it.reading}）</span>}{' '}
+                    <span class="muted">{it.meaning.slice(0, 60)}</span>
+                    {it.examples?.[0] && <Ja>{it.examples[0].ja}</Ja>}
                   </div>
                 </div>
               ))}
@@ -201,7 +180,7 @@ export function AnkiImport() {
                   Cancel
                 </button>
                 <button class="primary" disabled={!result.items.length || !!busy} onClick={go}>
-                  {busy || `Import ${result.items.length} words`}
+                  {busy || `Import ${result.items.length} cards`}
                 </button>
               </div>
             </div>
@@ -215,38 +194,25 @@ export function AnkiImport() {
 }
 
 function ImportedDecks() {
-  const groups = new Map<string, { n: number; q: number; inExam: boolean; name: string }>()
-  for (const p of db.personal) {
-    if (!p.tags?.includes(ANKI_TAG)) continue
-    const tag = p.tags.find((t) => t.startsWith('deck:')) ?? ANKI_TAG
-    const g = groups.get(tag) ?? { n: 0, q: 0, inExam: false, name: p.notes?.match(/“(.*)”/)?.[1] ?? tag }
-    g.n++
-    g.q += p.questions.length
-    g.inExam ||= !p.tags.includes(NO_EXAM_TAG)
-    groups.set(tag, g)
-  }
-  if (!groups.size) return null
+  const decks = ankiDecks(db.personal)
+  if (!decks.size) return null
   return (
     <div class="card">
       <h3>Imported decks</h3>
-      {[...groups].map(([tag, g]) => (
+      {[...decks].map(([tag, d]) => (
         <div class="removed-row">
           <div>
-            <b>{g.name}</b>
-            <span class="muted">
-              {' '}
-              {g.n} words, {g.q} questions
-            </span>
-            <label class="check">
-              <input type="checkbox" checked={g.inExam} onChange={(e) => setTaggedInExam(tag, (e.target as HTMLInputElement).checked)} />
-              In the Exam
-            </label>
+            <b>{d.name}</b>
+            <span class="muted"> {d.n} cards</span>
           </div>
-          <button class="link" onClick={() => confirm(`Delete “${g.name}” and its progress from this app? (Anki itself is untouched.)`) && removeTagged(tag)}>
+          <button class="link" onClick={() => confirm(`Delete “${d.name}” and its progress from this app? (Anki itself is untouched.)`) && removeTagged(tag)}>
             Delete
           </button>
         </div>
       ))}
+      <a class="button secondary" href="#/anki">
+        Study flashcards
+      </a>
     </div>
   )
 }

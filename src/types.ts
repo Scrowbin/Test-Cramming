@@ -94,7 +94,8 @@ export interface LogEntry {
   itemId: string
   category: Category
   ts: number
-  source: 'review' | 'test' | 'exam'
+  /** flash = an Anki flashcard rating (not a typed answer) */
+  source: 'review' | 'test' | 'exam' | 'flash'
   given: string
   kind: GradeKind
   correct: boolean
@@ -124,6 +125,8 @@ export interface Settings {
   examDate: string // YYYY-MM-DD
   examCap: boolean
   newPerDay: number
+  /** new Anki flashcards per day */
+  ankiNewPerDay: number
   desiredRetention: number
   /** item ids the user already knows: skipped in review and tests */
   known: string[]
@@ -135,6 +138,7 @@ export const DEFAULT_SETTINGS: Settings = {
   examDate: '2027-07-04',
   examCap: true,
   newPerDay: 60,
+  ankiNewPerDay: 20,
   desiredRetention: 0.9,
   known: [],
   focusLevel: 'N1',

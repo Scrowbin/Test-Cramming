@@ -1,5 +1,6 @@
 import { useState } from 'preact/hooks'
 import { catalog, db, deletePersonal, isKnown, useApp } from '../state'
+import { isFlashcard } from '../srs/flash'
 import type { Category } from '../types'
 import { CATEGORIES, CATEGORY_LABEL } from '../types'
 import { CatTag, Ja, KnownToggle, Sentence } from './common'
@@ -9,8 +10,10 @@ export function Browse() {
   const [qs, setQs] = useState('')
   const [cat, setCat] = useState<Category | 'all' | 'mine' | 'known'>('all')
   const term = qs.trim().toLowerCase()
+  // Anki flashcards live in the Anki tab
   const items = catalog.items.filter(
     (i) =>
+      !isFlashcard(i) &&
       (cat === 'all' || (cat === 'mine' ? i.personal : cat === 'known' ? isKnown(i.id) : i.category === cat)) &&
       (!term ||
         i.title.toLowerCase().includes(term) ||

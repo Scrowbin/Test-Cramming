@@ -6,6 +6,7 @@ import { Stats } from './ui/Stats'
 import { Browse, ItemDetail } from './ui/Browse'
 import { Add } from './ui/Add'
 import { Settings } from './ui/Settings'
+import { AnkiImport } from './ui/AnkiImport'
 
 function useHash() {
   const [h, setH] = useState(location.hash.slice(2) || 'review')
@@ -54,13 +55,16 @@ export function App() {
     case 'settings':
       page = <Settings />
       break
+    case 'anki':
+      page = <AnkiImport />
+      break
     default:
       page = <Review />
   }
   return (
     <>
       <header class="top">
-        <span class="brand">N2 Cram</span>
+        <span class="brand">JLPT Cram</span>
         <a href="#/settings" class="gear" aria-label="Settings">
           ⚙
         </a>

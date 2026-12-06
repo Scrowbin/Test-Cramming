@@ -1,4 +1,4 @@
-# N2 Cram: personal JLPT N2 revision app
+# JLPT Cram: personal JLPT revision app (N2 done, now N1)
 
 A mobile-first study app (it can also be installed as an offline web app):
 
@@ -24,6 +24,28 @@ A mobile-first study app (it can also be installed as an offline web app):
 Each `content/*.json` file is an array of items. **New files are picked up automatically.**
 `npm run validate-content` checks ids, gap markers and cross-references, and runs on every build.
 See `src/types.ts` for the schema, and `content/SOURCES.md` for where content came from.
+
+## Importing Anki decks
+
+**Settings → Import from Anki** reads an `.apkg` export in the browser. It uses SQLite compiled
+to WebAssembly (`sql.js`) and handles both the old and the new (`collection.anki21b`, zstd) formats.
+Nothing is uploaded. The parsing is pure code in `src/anki/`:
+
+- `apkg.ts` turns the file's bytes into notes, cards and the review log.
+- `convert.ts` turns those notes into app items.
+
+Each note gets up to three questions:
+
+- **Fill the gap** in the example sentence. Inflected words work: 出払う → （　　）っている.
+- **Kanji reading**, in exact kana.
+- **Meaning → word**, only when the note has no usable sentence.
+
+Fields are mapped by name, and you can change the mapping before importing. Your Anki review history
+is replayed through FSRS, so cards you already know aren't new here.
+
+Imported cards are stored only on this device as your own entries, never in this public repo. You can
+delete a whole deck again later. Imported decks are left out of the full-bank Exam unless you tick
+“In the Exam”.
 
 ## How grading works
 

@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url'
 
 const dir = join(dirname(fileURLToPath(import.meta.url)), '..', 'content')
 const GAP = '（　　）'
-const CATS = ['grammar', 'collocation', 'confusable', 'vowel', 'formation']
+const CATS = ['grammar', 'collocation', 'confusable', 'vowel', 'formation', 'vocab']
 const LEVELS = ['N3', 'N2', 'N1']
 const KANA = /^[぀-ゟ゠-ヿー]+$/
 const errors = []

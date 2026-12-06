@@ -4,7 +4,7 @@ import type { Catalog } from '../data/content'
 import { weaknessScores } from '../stats/weakness'
 
 /** Weakest-first category order for introducing new cards. */
-export const NEW_ORDER: Category[] = ['grammar', 'collocation', 'confusable', 'vowel', 'formation']
+export const NEW_ORDER: Category[] = ['grammar', 'collocation', 'confusable', 'vowel', 'formation', 'vocab']
 
 export interface QueueEntry {
   q: Question
@@ -58,7 +58,10 @@ export function buildQueue(
     const bd = b.due <= nowMs ? 0 : 1
     return ad - bd || b.score - a.score || a.due - b.due
   })
-  fresh.sort((a, b) => NEW_ORDER.indexOf(a.item.category) - NEW_ORDER.indexOf(b.item.category))
+  // focus level first (e.g. N1 after passing N2), then weakest category first
+  const focus = settings.focusLevel
+  const lvl = (e: QueueEntry) => (focus && e.item.level !== focus ? 1 : 0)
+  fresh.sort((a, b) => lvl(a) - lvl(b) || NEW_ORDER.indexOf(a.item.category) - NEW_ORDER.indexOf(b.item.category))
   // stable sort keeps content order inside a category, so contrast sets stay together
   const remaining = Math.max(0, settings.newPerDay - newIntroducedToday(logs, cards, now))
   return { due, fresh: fresh.slice(0, remaining), nextDue }

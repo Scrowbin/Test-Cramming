@@ -6,6 +6,8 @@ import { clearDB, loadDB, save } from './data/store'
 import { rate } from './srs/scheduler'
 import type { ExamRun, GradeResult, Item, LogEntry, Question, Settings, TestRecord } from './types'
 import { DEFAULT_SETTINGS, EMPTY_EXAM } from './types'
+import type { Review as AnkiReview } from './anki/convert'
+import { NO_EXAM_TAG } from './anki/convert'
 
 export let db: DB = { cards: {}, logs: [], tests: [], personal: [], settings: DEFAULT_SETTINGS, exam: EMPTY_EXAM }
 export let catalog: Catalog = buildCatalog([])
@@ -125,6 +127,59 @@ export async function deletePersonal(id: string) {
   emit()
 }
 
+// ---------------------------------------------------------------- Anki import
+
+/**
+ * Add converted Anki notes as personal items (re-importing replaces them by id).
+ * Anki review history is replayed through FSRS, but only for questions that have no progress here yet.
+ * Returns how many questions got a schedule from Anki.
+ */
+export async function importAnki(items: Item[], history: Record<string, AnkiReview[]>): Promise<number> {
+  const byId = new Map(db.personal.map((p) => [p.id, p]))
+  for (const it of items) byId.set(it.id, it)
+  db.personal = [...byId.values()]
+  let scheduled = 0
+  for (const it of items) {
+    const h = history[it.id]
+    if (!h?.length) continue
+    for (const q of it.questions) {
+      if (db.cards[q.id]) continue
+      let card: CardState | undefined
+      for (const r of h) card = await rate(db.settings, card, r.rating, new Date(r.ts))
+      if (card) {
+        db.cards[q.id] = card
+        scheduled++
+      }
+    }
+  }
+  catalog = buildCatalog(db.personal)
+  await save(db, 'personal', 'cards')
+  emit()
+  return scheduled
+}
+
+/** Delete every item carrying the tag (an imported deck), with its progress. */
+export async function removeTagged(tag: string) {
+  const gone = db.personal.filter((p) => p.tags?.includes(tag))
+  for (const it of gone) for (const q of it.questions) delete db.cards[q.id]
+  db.personal = db.personal.filter((p) => !p.tags?.includes(tag))
+  catalog = buildCatalog(db.personal)
+  await save(db, 'personal', 'cards')
+  emit()
+}
+
+/** Include or leave out the items carrying the tag from the full-bank exam. */
+export async function setTaggedInExam(tag: string, inExam: boolean) {
+  db.personal = db.personal.map((p) => {
+    if (!p.tags?.includes(tag)) return p
+    const tags = p.tags.filter((t) => t !== NO_EXAM_TAG)
+    return { ...p, tags: inExam ? tags : [...tags, NO_EXAM_TAG] }
+  })
+  catalog = buildCatalog(db.personal)
+  await save(db, 'personal')
+  emit()
+}
+
 export async function toggleKnown(itemId: string) {
   const s = new Set(db.settings.known ?? [])
   if (s.has(itemId)) s.delete(itemId)
@@ -148,11 +203,13 @@ export async function saveSettings(s: Settings) {
 export const EXAM_RIGHT_FACTOR = 0.5
 export const EXAM_MIN_WEIGHT = 0.1
 
-/** Questions eligible for the exam: not removed, not in a "known" item. */
+/** Questions eligible for the exam: not removed, not in a "known" item, not in a deck left out of exams. */
 export function examPool() {
   const removed = new Set(db.exam.removed)
   const known = new Set(db.settings.known ?? [])
-  return catalog.questions.filter(({ q, item }) => !removed.has(q.id) && !known.has(item.id))
+  return catalog.questions.filter(
+    ({ q, item }) => !removed.has(q.id) && !known.has(item.id) && !item.tags?.includes(NO_EXAM_TAG),
+  )
 }
 
 export const examWeight = (qid: string) => db.exam.weights[qid] ?? 1

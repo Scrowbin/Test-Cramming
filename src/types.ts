@@ -1,13 +1,14 @@
-export type Category = 'grammar' | 'collocation' | 'confusable' | 'vowel' | 'formation'
+export type Category = 'grammar' | 'collocation' | 'confusable' | 'vowel' | 'formation' | 'vocab'
 export type Level = 'N3' | 'N2' | 'N1'
 
-export const CATEGORIES: Category[] = ['grammar', 'collocation', 'confusable', 'vowel', 'formation']
+export const CATEGORIES: Category[] = ['grammar', 'collocation', 'confusable', 'vowel', 'formation', 'vocab']
 export const CATEGORY_LABEL: Record<Category, string> = {
   grammar: 'Grammar',
   collocation: 'Collocations',
   confusable: 'Similar words',
   vowel: 'Long/short vowels',
   formation: 'Word formation',
+  vocab: 'Vocabulary',
 }
 
 /** A valid alternative answer (accepted, or accepted with a nuance change). */
@@ -124,14 +125,17 @@ export interface Settings {
   desiredRetention: number
   /** item ids the user already knows: skipped in review and tests */
   known: string[]
+  /** level whose new cards are introduced first */
+  focusLevel: Level
 }
 
 export const DEFAULT_SETTINGS: Settings = {
-  examDate: '2026-12-06',
+  examDate: '2027-07-04',
   examCap: true,
   newPerDay: 60,
   desiredRetention: 0.9,
   known: [],
+  focusLevel: 'N1',
 }
 
 /** Full-bank exam: every question once, in waves. Weights only change when a whole run is finished. */

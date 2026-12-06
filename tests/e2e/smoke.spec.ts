@@ -6,7 +6,10 @@ const SHOTS = process.env.SHOTS_DIR
 test('review → persist → test → stats → backup round trip (mobile)', async ({ page }) => {
   page.on('dialog', (d) => d.accept())
   await page.setViewportSize({ width: 390, height: 844 })
-  await page.goto('/')
+  // these checks expect the N2 contrast sets first, so switch the focus level from N1
+  await page.goto('/#/settings')
+  await page.getByRole('button', { name: 'N2', exact: true }).click()
+  await page.goto('/#/review')
 
   // Review: first new card is the first grammar contrast question
   await expect(page.locator('.sentence')).toContainText('大雨警報')

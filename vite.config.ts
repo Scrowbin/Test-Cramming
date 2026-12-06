@@ -11,12 +11,12 @@ export default defineConfig({
       includeAssets: ['apple-touch-icon.png'],
       workbox: {
         // precache everything, including lazily-loaded FSRS model chunks, so review works offline
-        globPatterns: ['**/*.{js,css,html,png,svg}'],
+        globPatterns: ['**/*.{js,css,html,png,svg,wasm}'],
       },
       manifest: {
-        name: 'N2 Cram',
-        short_name: 'N2 Cram',
-        description: 'Personal JLPT N2 revision: grammar contrasts, collocations, vocabulary',
+        name: 'JLPT Cram',
+        short_name: 'JLPT Cram',
+        description: 'Personal JLPT revision: grammar contrasts, collocations, vocabulary',
         start_url: './',
         scope: './',
         display: 'standalone',

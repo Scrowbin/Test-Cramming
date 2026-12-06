@@ -51,6 +51,14 @@ export function Settings() {
           <input type="checkbox" checked={s.examCap} onChange={(e) => saveSettings({ ...s, examCap: (e.target as HTMLInputElement).checked })} />
           Don't schedule reviews after the exam (current max interval: {maxIntervalFor(s)} days)
         </label>
+        <label>Focus level (its new cards come first)</label>
+        <div class="seg">
+          {(['N1', 'N2', 'N3'] as const).map((l) => (
+            <button class={s.focusLevel === l ? 'on' : ''} onClick={() => saveSettings({ ...s, focusLevel: l })}>
+              {l}
+            </button>
+          ))}
+        </div>
         <label>New cards per day</label>
         <input type="number" min={0} max={500} value={s.newPerDay} onChange={(e) => saveSettings({ ...s, newPerDay: Number((e.target as HTMLInputElement).value) || 0 })} />
         <label>Target retention ({Math.round(s.desiredRetention * 100)}%)</label>
@@ -62,6 +70,14 @@ export function Settings() {
           value={s.desiredRetention}
           onChange={(e) => saveSettings({ ...s, desiredRetention: Number((e.target as HTMLInputElement).value) })}
         />
+      </div>
+
+      <div class="card">
+        <h3>Anki</h3>
+        <p class="muted">Bring in an Anki deck (.apkg). It's read on this device and can be removed again.</p>
+        <a class="button secondary" href="#/anki">
+          Import from Anki
+        </a>
       </div>
 
       <div class="card">

@@ -21,6 +21,8 @@ function migrateSettings(raw: (Partial<Settings> & { starred?: string[] }) | und
   const { starred, ...rest } = raw ?? {}
   const s: Settings = { ...DEFAULT_SETTINGS, ...rest }
   if (starred?.length) s.known = [...new Set([...(s.known ?? []), ...starred])]
+  // the N2 exam (6 Dec 2026) is over: move on to the July 2027 N1 sitting
+  if (s.examDate === '2026-12-06') s.examDate = DEFAULT_SETTINGS.examDate
   return s
 }
 

@@ -7,6 +7,7 @@ import { readCollection, unpackApkg } from '../src/anki/apkg'
 import {
   convertCollection,
   deckTag,
+  dropDuplicates,
   guessFieldMap,
   historyOf,
   kana,
@@ -186,6 +187,39 @@ describe('converting notes', () => {
     const r = convertCollection(col(), opts())
     expect(Object.keys(r.history)).toEqual(['anki-101'])
     expect(r.history['anki-101'].map((x) => x.rating)).toEqual([1, 3, 3])
+  })
+})
+
+describe('duplicates', () => {
+  const card = (id: string, title: string, reading?: string) => ({
+    id, category: 'vocab' as const, level: 'N1' as const, title, reading, meaning: 'm', tags: ['anki', 'deck:x'], personal: true, questions: [],
+  })
+  const rev = (n: number) => Array.from({ length: n }, (_, i) => ({ ts: i, rating: 3 }))
+
+  it('skips words that are already flashcards, but updates the same note in place', () => {
+    const existing = [card('anki-1', '顛末', 'てんまつ'), card('anki-2', '互角', 'ごかく')]
+    const conv = { items: [card('anki-1', '顛末', 'てんまつ'), card('anki-9', '互角', 'ごかく'), card('anki-8', '出払う', 'ではらう')], history: { 'anki-9': rev(2) }, skipped: 0 }
+    const r = dropDuplicates(conv, existing)
+    expect(r.items.map((i) => i.id)).toEqual(['anki-1', 'anki-8'])
+    expect(r.history).toEqual({})
+    expect(r.duplicates).toBe(1)
+  })
+
+  it('inside one file keeps the note with more Anki history; different readings are different words', () => {
+    const conv = {
+      items: [card('anki-1', '生', 'なま'), card('anki-2', '生', 'なま'), card('anki-3', '生', 'せい')],
+      history: { 'anki-1': rev(1), 'anki-2': rev(4) },
+      skipped: 0,
+    }
+    const r = dropDuplicates(conv, [])
+    expect(r.items.map((i) => i.id)).toEqual(['anki-2', 'anki-3'])
+    expect(Object.keys(r.history)).toEqual(['anki-2'])
+    expect(r.duplicates).toBe(1)
+  })
+
+  it('ignores own (non-Anki) entries with the same word', () => {
+    const own = { ...card('p-1', '顛末', 'てんまつ'), tags: [] }
+    expect(dropDuplicates({ items: [card('anki-1', '顛末', 'てんまつ')], history: {}, skipped: 0 }, [own]).items).toHaveLength(1)
   })
 })
 

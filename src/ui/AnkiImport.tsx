@@ -2,7 +2,7 @@ import { useMemo, useState } from 'preact/hooks'
 import { db, importAnki, removeTagged, useApp } from '../state'
 import type { AnkiCollection } from '../anki/apkg'
 import type { FieldMap, ImportOptions } from '../anki/convert'
-import { FIELD_ROLES, convertCollection, deckCounts, guessFieldMap } from '../anki/convert'
+import { FIELD_ROLES, convertCollection, dropDuplicates, deckCounts, guessFieldMap } from '../anki/convert'
 import { Ja } from './common'
 import { ankiDecks } from './Flashcards'
 
@@ -51,7 +51,7 @@ export function AnkiImport() {
   }
 
   const counts = useMemo(() => (col ? deckCounts(col) : new Map<string, number>()), [col])
-  const result = useMemo(() => (col && opts ? convertCollection(col, opts) : null), [col, opts])
+  const result = useMemo(() => (col && opts ? dropDuplicates(convertCollection(col, opts), db.personal) : null), [col, opts])
 
   async function go() {
     if (!result) return
@@ -61,7 +61,8 @@ export function AnkiImport() {
       setMsg(
         `Imported ${result.items.length} flashcards.` +
           (scheduled ? ` ${scheduled} kept their Anki progress.` : '') +
-          (result.skipped ? ` Skipped ${result.skipped} notes (suspended, or no word).` : ''),
+          (result.skipped ? ` Skipped ${result.skipped} notes (suspended, or no word).` : '') +
+          (result.duplicates ? ` Skipped ${result.duplicates} duplicates.` : ''),
       )
       setCol(null)
       setOpts(null)
@@ -154,7 +155,9 @@ export function AnkiImport() {
               <h3>Preview</h3>
               <p class="muted">
                 {result.items.length} flashcards
-                {result.skipped ? `, ${result.skipped} notes skipped` : ''}, {Object.keys(result.history).length} with Anki history.
+                {result.skipped ? `, ${result.skipped} notes skipped` : ''}
+                {result.duplicates ? `, ${result.duplicates} duplicates skipped (word already a flashcard, or in the file twice)` : ''},{' '}
+                {Object.keys(result.history).length} with Anki history.
               </p>
               {result.items.slice(0, 3).map((it) => (
                 <div class="removed-row">

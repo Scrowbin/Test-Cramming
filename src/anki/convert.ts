@@ -40,6 +40,8 @@ export interface Converted {
   /** item id → Anki review history (oldest first), replayed through FSRS into the flashcard */
   history: Record<string, Review[]>
   skipped: number
+  /** notes left out because the same word is already a flashcard (or appears twice in the file) */
+  duplicates?: number
 }
 
 // ------------------------------------------------------------------ text helpers
@@ -283,6 +285,31 @@ export function convertCollection(col: AnkiCollection, opts: ImportOptions): Con
     if (h.length) history[item.id] = h
   }
   return { items, history, skipped }
+}
+
+/** Same word = same written form and reading (so 生 read せい and 生 read なま stay apart). */
+export const wordKey = (it: Item) => `${it.title}|${it.reading ?? ''}`
+
+/**
+ * Drop notes whose word is already a flashcard, or appears more than once in this import.
+ * - Against existing flashcards: the existing card wins (it may have progress in this app). A note
+ *   with the same id is not a duplicate: re-importing it updates it in place.
+ * - Inside the import: the note with the longer Anki history wins, else the first one.
+ */
+export function dropDuplicates(conv: Converted, existing: Item[]): Converted {
+  const ids = new Set(conv.items.map((i) => i.id))
+  const taken = new Set(existing.filter((e) => e.tags?.includes(ANKI_TAG) && !ids.has(e.id)).map(wordKey))
+  const best = new Map<string, Item>()
+  for (const it of conv.items) {
+    const k = wordKey(it)
+    if (taken.has(k)) continue
+    const prev = best.get(k)
+    if (!prev || (conv.history[it.id]?.length ?? 0) > (conv.history[prev.id]?.length ?? 0)) best.set(k, it)
+  }
+  const keep = new Set([...best.values()].map((i) => i.id))
+  const items = conv.items.filter((i) => keep.has(i.id))
+  const history = Object.fromEntries(Object.entries(conv.history).filter(([id]) => keep.has(id)))
+  return { items, history, skipped: conv.skipped, duplicates: conv.items.length - items.length }
 }
 
 /** Note count per deck (by each note's main card). */

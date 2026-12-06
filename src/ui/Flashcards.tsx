@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'preact/hooks'
 import { catalog, db, deleteItems, recordFlash, saveSettings, useApp } from '../state'
 import { buildFlashQueue, isFlashcard, newFlashToday } from '../srs/flash'
-import { fmtInterval, previewIntervals } from '../srs/scheduler'
+import { FLASH_EASY_CAP_DAYS, fmtInterval, previewIntervals } from '../srs/scheduler'
 import type { Item } from '../types'
 import { Ja } from './common'
 
@@ -73,7 +73,7 @@ export function Flashcards() {
   function show() {
     if (!current || shown) return
     setShown(true)
-    previewIntervals(db.settings, db.cards[current.id]).then(setPreview)
+    previewIntervals(db.settings, db.cards[current.id], new Date(), FLASH_EASY_CAP_DAYS).then(setPreview)
   }
 
   async function doRate(r: number) {

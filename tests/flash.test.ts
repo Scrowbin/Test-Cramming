@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { buildFlashQueue, migrateFlashcards, newFlashToday } from '../src/srs/flash'
 import { mergeDB } from '../src/data/sync'
+import { FLASH_EASY_CAP_DAYS, previewIntervals, rate } from '../src/srs/scheduler'
 import type { DB } from '../src/data/store'
 import { DEFAULT_SETTINGS, EMPTY_EXAM } from '../src/types'
 import type { Item, LogEntry } from '../src/types'
@@ -60,5 +61,32 @@ describe('moving old imports to flashcards', () => {
     const m = mergeDB(phone, laptop)
     expect(m.personal).toHaveLength(0)
     expect(m.cards['anki-1']).toBeUndefined()
+  })
+})
+
+describe('Easy cap on flashcards that have not graduated', () => {
+  const s = { ...DEFAULT_SETTINGS, examCap: false }
+  const t0 = new Date('2026-01-01T09:00:00')
+  const days = (d: Date) => (d.getTime() - t0.getTime()) / 86_400_000
+
+  it('caps Easy on a new card (preview and rating agree); other buttons and plain FSRS untouched', async () => {
+    const capped = await previewIntervals(s, undefined, t0, FLASH_EASY_CAP_DAYS)
+    const plain = await previewIntervals(s, undefined, t0)
+    expect(days(plain[4])).toBeGreaterThan(FLASH_EASY_CAP_DAYS)
+    expect(days(capped[4])).toBeCloseTo(FLASH_EASY_CAP_DAYS)
+    expect(capped[3]).toEqual(plain[3])
+    const c = await rate(s, undefined, 4, t0, FLASH_EASY_CAP_DAYS)
+    expect(days(new Date(c.dueAt))).toBeCloseTo(FLASH_EASY_CAP_DAYS)
+  })
+
+  it('caps Easy on a learning-step card, not on a graduated one', async () => {
+    const learning = await rate(s, undefined, 3, t0)
+    expect(learning.state).toBe(1)
+    const p = await previewIntervals(s, learning, t0, FLASH_EASY_CAP_DAYS)
+    expect(days(p[4])).toBeLessThanOrEqual(FLASH_EASY_CAP_DAYS + 0.01)
+    const grad = await rate(s, undefined, 4, t0)
+    const later = new Date(grad.dueAt)
+    const pg = await previewIntervals(s, grad, later, FLASH_EASY_CAP_DAYS)
+    expect((pg[4].getTime() - later.getTime()) / 86_400_000).toBeGreaterThan(FLASH_EASY_CAP_DAYS)
   })
 })

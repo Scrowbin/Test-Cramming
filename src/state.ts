@@ -3,7 +3,7 @@ import type { Catalog } from './data/content'
 import { buildCatalog } from './data/content'
 import type { CardState, DB } from './data/store'
 import { clearDB, loadDB, save, saveAll } from './data/store'
-import { rate } from './srs/scheduler'
+import { FLASH_EASY_CAP_DAYS, rate } from './srs/scheduler'
 import type { ExamRun, GradeResult, Item, LogEntry, Question, Settings, TestRecord } from './types'
 import { DEFAULT_SETTINGS, EMPTY_EXAM } from './types'
 import type { Review as AnkiReview } from './anki/convert'
@@ -187,7 +187,7 @@ export async function importAnki(items: Item[], history: Record<string, AnkiRevi
     const h = history[it.id]
     if (!h?.length || db.cards[it.id]) continue
     let card: CardState | undefined
-    for (const r of h) card = await rate(db.settings, card, r.rating, new Date(r.ts))
+    for (const r of h) card = await rate(db.settings, card, r.rating, new Date(r.ts), FLASH_EASY_CAP_DAYS)
     if (card) {
       db.cards[it.id] = card
       scheduled++
@@ -201,7 +201,7 @@ export async function importAnki(items: Item[], history: Record<string, AnkiRevi
 
 /** Rate a flashcard (1..4) with the app's FSRS scheduler. */
 export async function recordFlash(item: Item, rating: number) {
-  db.cards[item.id] = await rate(db.settings, db.cards[item.id], rating)
+  db.cards[item.id] = await rate(db.settings, db.cards[item.id], rating, new Date(), FLASH_EASY_CAP_DAYS)
   db.logs.push({
     qid: item.id,
     itemId: item.id,

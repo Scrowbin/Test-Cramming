@@ -47,17 +47,35 @@ export async function newCard(settings: Settings, now = new Date()): Promise<Car
   return s.newCard({ now }) as unknown as CardState
 }
 
+/**
+ * Easy on a card that hasn't graduated yet (new or on a learning step) skips the steps, and FSRS's
+ * starting guess for it is ~8 weeks. Anki-style, cap that first interval (flashcards use this).
+ */
+export const FLASH_EASY_CAP_DAYS = 4
+
+export function capFirstEasy(before: CardState | undefined, after: CardState, rating: number, now: Date, capDays: number): CardState {
+  if (rating !== 4 || (before && before.state !== 0 && before.state !== 1)) return after
+  const cap = now.getTime() + capDays * DAY
+  if (new Date(after.dueAt).getTime() <= cap) return after
+  const out: CardState = { ...after, dueAt: new Date(cap) }
+  if ('scheduled_days' in out) out.scheduled_days = capDays
+  if ('scheduledDays' in out) out.scheduledDays = capDays
+  return out
+}
+
 /** Apply a rating (1..4) to a card (creating it if new). Returns the next card state. */
 export async function rate(
   settings: Settings,
   card: CardState | undefined,
   rating: number,
   now = new Date(),
+  easyCapDays?: number,
 ): Promise<CardState> {
   const s = await getScheduler(settings, now)
   const base = card ?? (s.newCard({ now }) as any)
   const res = s.review({ card: base, grade: rating as any, now })
-  return res.card as unknown as CardState
+  const next = res.card as unknown as CardState
+  return easyCapDays ? capFirstEasy(card, next, rating, now, easyCapDays) : next
 }
 
 /** Preview of next due date per rating, for button labels. */
@@ -65,11 +83,15 @@ export async function previewIntervals(
   settings: Settings,
   card: CardState | undefined,
   now = new Date(),
+  easyCapDays?: number,
 ): Promise<Record<number, Date>> {
   const s = await getScheduler(settings, now)
   const base = card ?? (s.newCard({ now }) as any)
   const out: Record<number, Date> = {}
-  for (const r of s.preview({ card: base, now }) as any) out[r.grade] = new Date(r.card.dueAt)
+  for (const r of s.preview({ card: base, now }) as any) {
+    const next = easyCapDays ? capFirstEasy(card, r.card, r.grade, now, easyCapDays) : r.card
+    out[r.grade] = new Date(next.dueAt)
+  }
   return out
 }
 

@@ -41,7 +41,8 @@ Again / Hard / Good / Easy). They don't appear in Review, Test, the Exam, Browse
 Scheduling uses the app's FSRS (`ts-fsrs`), with Anki-style learning steps (1 min, 10 min). FSRS is
 the algorithm current Anki versions offer in place of the older SM-2, and it predicts forgetting
 better. Your Anki review history is replayed through it, so cards you already know aren't new
-here. New flashcards per day is a separate setting (default 20), adjustable with − / + on the
+here. Easy on a card that hasn't graduated yet (new, or on a learning step) schedules it 4 days out,
+as in Anki; plain FSRS would start it at about 8 weeks. New flashcards per day is a separate setting (default 20), adjustable with − / + on the
 Anki tab itself or in Settings.
 
 Removing cards: **Remove card** on a flashcard while studying, or **Decks → Edit** to search a deck,
